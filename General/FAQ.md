@@ -12,10 +12,10 @@ Install [Olympus](https://everestapi.github.io/#installing-everest) (the install
 ### Where do I get mods?
 Most people host their mods on [GameBanana](https://gamebanana.com/games/6460), but you can also find finished and work-in-progress mods posted in the `#modding_showcase` and `#modding_wip` channels of the [Celeste Discord](https://discord.gg/6qjaePQ).
 
-### Can I mod my Nintendo Switch?
+### Can I mod my Nintendo Switch? <a id="switch"></a>
 No. See [here](Nintendo-Switch-Modding) for more information.
 
-### Which PC versions can be modded?
+### Which PC versions can be modded? <a id="pc"></a>
 At the time of writing, the Steam, Epic Games, and itch.io versions **can** be modded. The only PC version that **cannot** be modded is from the Microsoft Store, as part of the Xbox Game Pass.  
 For more information see [this post](https://discord.com/channels/403698615446536203/683777712115941407/774671383828496514) from the [Celeste Discord](https://discord.gg/6qjaePQ) (Paraphrased here):
 >- **The game is encrypted** on a per-user license basis, meaning **no mods without cracking the game, even to just replace maps or text**.
@@ -37,7 +37,7 @@ Ahorn can be installed through [Olympus](https://everestapi.github.io/#olympus) 
 Once you have Everest installed, you can play your map simply by saving the `.bin` file from Ahorn into the Mods folder inside your Celeste install folder.  
 *However*, it is recommended to follow the [Mod Structure](Mod-Structure) guide, since it allows you to do things like add custom assets, change your map's name in-game, and much more.
 
-### Why do I have to include my nickname and modname in my folders?
+### Why do I have to include my nickname and modname in my folders? <a id="conflicts"></a>
 While Celeste loads, Everest merges all custom assets with the ones from the base game. When it does, *it does not keep track of the mod that the assets came from*.  
 This means that if two mods have a file in the same location *relative to the mod folder*, one will overwrite the other. This also applies to vanilla assets, and it is heavily discouraged to overwrite vanilla assets (textures, maps, dialog, etc) because it can be difficult to pin down which mod is overwriting them.  
 :information_source: Some files are handled specially by Everest, and conflicting ones will be merged together rather than overwritten. This includes dialog files and top-level spritebanks.
@@ -58,7 +58,7 @@ Read the [Stylegrounds](Adding-Stylegrounds) guide.
 3. Look for an existing [custom entity](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog) that does what you want
 4. Ask in the `#modding_help` channel on the [Celeste Discord](https://discord.gg/6qjaePQ)
 
-### What are "Flags"?
+### What are "Flags"? <a id="flags"></a>
 In short, a session flag is something that can be enabled or disabled.  
 When starting a level, all flags start disabled and can be turned on/off with flag triggers, some custom entities, and within [Lua Cutscenes](https://gamebanana.com/gamefiles/10788).  
 Flags are particularly useful for two things: 
