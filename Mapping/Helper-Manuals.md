@@ -45,7 +45,7 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Lua Documentation](https://www.lua.org/pil/1.html)
 
 ## MaxHelpingHand
-- [Flag Touch Switch documentation](https://github.com/max4805/MaxHelpingHand/blob/master/README.md)
+- [Flag Touch Switch setup](https://github.com/max4805/MaxHelpingHand/blob/master/README.md#more-details-about-the-flag-touch-switch-and-flag-switch-gates)
 
 ## SkinModHelper
 - [Documentation](https://github.com/bigkahuna443/SkinModHelper/blob/master/README.md)
