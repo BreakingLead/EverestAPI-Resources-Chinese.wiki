@@ -47,7 +47,7 @@ To add layers to your custom music:
 
       ![](https://cdn.discordapp.com/attachments/711541942554722325/845207963370258432/unknown.png)
 
-    * Click on the layer1 tab, and click the small white triangle underneath the name of your first Audio Track. This should bring up the Volume tab and a straight, dotted red line.
+    * Click on the _layer1_ tab, and click the small white triangle underneath the name of your first Audio Track. This should bring up the Volume tab and a straight, dotted red line.
 
       ![](https://cdn.discordapp.com/attachments/711541942554722325/845208280992972810/unknown.png)
 
@@ -87,7 +87,7 @@ One thing to note is that once you edit the seek speed of a particular _layerX_ 
 
 **Progression** should be used when you have a singular audio track with multiple sections that loop within themselves and will also seamlessly transition to the next section, and you’d like to make these transitions occur as the player moves through the map. Progression to the next section only occurs after the current section’s loop is finished, so if you increase the music progress to Section 2 in the current room, you will only start to hear that section’s music once Section 1 finishes its loop, and once the track has progressed to the next section, decreasing the progress value will not cause the track to move backwards.
 
-A vanilla example of this is the music used in the Reconciliation checkpoint of Farewell, where there are 4 sections in total that seamlessly blend into each other as you progress through the level. This is also a good event to reference to make sure you’re doing things correctly, and can be found at ``new_content/music/lvl10/final_run``. The use of progression is actually fairly simple here, and much easier to follow ] compared to what is used in the `clean` event for the Huge Mess checkpoint in Resort. Ignore the _toodamnfast_ parameter and the Intro/Transition Cymbal tracks, focus on the Main Loops.
+A vanilla example of this is the music used in the Reconciliation checkpoint of Farewell, where there are 4 sections in total that seamlessly blend into each other as you progress through the level. This is also a good event to reference to make sure you’re doing things correctly, and can be found at ``new_content/music/lvl10/final_run``. The use of progression is actually fairly simple here, and much easier to follow compared to what is used in the `clean` event for the Huge Mess checkpoint in Resort. Ignore the _toodamnfast_ parameter and the Intro/Transition Cymbal tracks, focus on the Main Loops.
 
 To add progression to your custom music:
 
