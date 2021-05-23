@@ -13,13 +13,13 @@ A vanilla example of this is the Forsaken City music, where there are three laye
 
 A good event to reference to make sure you’re doing things correctly is ``music/lvl6/main``, i.e. the track that plays during the first few checkpoints of Reflection before the Badeline fight.
 
-<img src="https://cdn.discordapp.com/attachments/711541942554722325/845190163050528799/unknown.png" width="80%">
+<img src="https://cdn.discordapp.com/attachments/711541942554722325/845190163050528799/unknown.png" width="85%">
 
 To add layers to your custom music:
 
 1. Start by separating each of your audio files into Audio Tracks, with each Track containing all the audio files you want for a certain layer. Here, I have three audio files that I want to act as layers, so I’ve split them into _Layer 1 - base_, _Layer 2 - percussion_, and _Layer 3 - peak_.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845190320358817792/unknown.png" width="65%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845190320358817792/unknown.png" width="70%">
 
 2. Create _layer_ parameters:
 
@@ -27,33 +27,33 @@ To add layers to your custom music:
 
     * Select New Folder at the bottom of the window to create a new preset folder for your project. Use a unique name like `yournickname_mapname`. 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845199832587304970/unknown.png" width="30%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845199832587304970/unknown.png" width="35%">
 
         * You can also create subfolders in here if you would like to apply layers to separate pieces of custom music in your map and have them all housed under the one project folder.
 
     * Select New Parameter at the bottom of the window to begin creating _layerX_ parameters in the `yournickname_mapname` folder, where _X_ is the layer number. Copy the values and syntax exactly as in the screenshot below. You need a _layerX_ parameter for each Audio Track that you created previously, so repeat this process for as many as you need.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845202185372696586/unknown.png" width="35%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845202185372696586/unknown.png" width="40%">
       
    _Note: while you can re-use_ layer _parameters from vanilla or from other projects/events, these layer parameters may apply slightly different effects to what you're looking for, so it is recommended to create a fresh set of_ layer _parameters for each project and for each event in that project. If you'd like to use a vanilla set, I recommend using the ones in ``music > lvl6 > main > layer1/layer2/layer3``._
 
 3. Add the _layer_ parameters to your event by clicking the plus sign in the tabs at the top (next to Timeline) to open the parameter selection menu. Scroll to the preset folder you setup in the previous step, and add all of the _layerX_ parameters you created.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845205378819031101/unknown.png" width="40%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845205378819031101/unknown.png" width="45%">
     
 4. Add Volume Automation to the appropriate layer:
 
     * Right click the volume knobs on each Audio Track and select Add Automation. Don’t mess with the volume just yet.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845207963370258432/unknown.png" width="30%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845207963370258432/unknown.png" width="35%">
 
     * Click on the _layer1_ tab, and click the small white triangle underneath the name of your first Audio Track. This should bring up the Volume tab and a straight, dotted red line.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845208280992972810/unknown.png" width="75%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845208280992972810/unknown.png" width="80%">
 
     * Click on this line to create a point, and drag that point all the way down to the bottom left corner at -∞ dB. Then, click on the line to create another point, and drag that point all the way to the top right corner at 0 dB (if you would like to increase/decrease the peak volume of the audio track, use this point to set the peak). 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845522273065893919/unknown.png" width="75%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845522273065893919/unknown.png" width="80%">
 
         * You can leave the curve straight, or move the diamond in the middle to make the curve steeper/shallower, which will affect the rate at which the music increases in volume as the parameter value for this layer increases in-game. Nearly all vanilla tracks have a steeper curve, as it makes music changes a little bit smoother and less jarring.
 
@@ -61,7 +61,7 @@ To add layers to your custom music:
 
 5. Repeat Step 4 for the other Audio Tracks to set them up as their own layers, i.e. in _layer2_, adjust the volume curve for your Layer 2 Audio Track, etc. Don’t touch the volume curve of an Audio Track outside of its _layerX_ parameter, they should remain dotted (this just means that the volume is being controlled by something elsewhere).
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845523993314197534/unknown.png" width="60%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845523993314197534/unknown.png" width="65%">
 
 And that should be it! An easy way to confirm that the layers are set up correctly without going in-game is by turning the _layer1/layer2/etc_ knobs above the parameter list while the event is playing. Higher values should increase the volume of a particular layer and vice versa, while not affecting the volume of other layers.
 
@@ -75,7 +75,7 @@ To implement this in your own layer parameters:
 
 2. When you select one of your _layerX_ parameters, some extra settings will appear at the bottom of the window. The dial labelled Seek Speed is what we're looking to adjust. The lower the value, the longer it takes for the layer volume to move along the volume curve you set out previously (both up and down the curve), and vice versa. Most vanilla layers have a seek speed of 0.25/s.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845533337485312021/unknown.png" width="30%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845533337485312021/unknown.png" width="40%">
 
    _Optional_: you can set different values for seek speed up and down the volume curve by turning on Asymmetric, where _Ascending_ affects the speed at which the volume increases, and _Descending_ affects the speed at which the volume decreases. This may be useful if, for example, you would like a layer to swiftly rise in volume when triggered, but fade out at a much slower rate when turned off. An example of this can be found in _layer3_ of the vanilla event ``music/lvl4/main`` - turn the knob up on layer3 and you will see it takes around 6 seconds to increase to full volume, but when turning the knob back down, it takes well over 10 seconds to fully turn off. This layer3 parameter has an Ascending seek speed of 0.20/s and a Descending seek speed of 0.11/s.
 
@@ -93,15 +93,15 @@ To add progression to your custom music:
 
 1. Start with making the loop regions for each progression section of your track. Hopefully your music will loop nicely within each progression point as well as transition nicely into the next, as you need to be mindful of both scenarios when it comes for it to actually play in game. Here, I have seven audio files that make up the whole song, and I'd like to loop the files named ``2``, ``4``, ``5``, ``6``, and ``7`` while having `1` act as an intro and `3` act as a non-looping transition (I've staggered the loop regions in the Logic Track section for visual clarity, but this is not strictly necessary).
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845550363989508116/unknown.png" width="60%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845550363989508116/unknown.png" width="65%">
 
 2. Set down Destination Markers at the exact points that you want the playhead to move towards when the progression value is increased and the previous loop is finished. Right click the upper black region to add them. Call them whatever you want, but it's probably best to keep things simple and just refer to them as Section 1, 2, etc. I've created five sections - Section 1 contains the intro (`1`) and the first loop (`2`), Section 2 contains the non-looping transition (`3`) and the second loop (`4`), Section 3 contains the third loop (`5`) and so on.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845552790926524446/unknown.png" width="60%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845552790926524446/unknown.png" width="65%">
 
 3. Once your Destination Markers are set, right click the upper black region once more, and use `Add Transition To` to add Transitions to each of those Destination Markers. The Transition to Section 1 should be placed right at the beginning of the event, with the other Transitions placed just after that (they can be in-line horizontally, but they all must be after the initial Transition). Do not use Transition Regions, they serve a different and more niche purpose.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845553067642716180/unknown.png" width="60%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845553067642716180/unknown.png" width="65%">
 
 4. Create a _progress_ parameter:
 
@@ -109,34 +109,34 @@ To add progression to your custom music:
 
     * Select New Folder at the bottom of the window to create a new preset folder for your project. Use a unique name like `yournickname_mapname`. 
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845554706898092072/unknown.png" width="30%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845554706898092072/unknown.png" width="35%">
 
         * You can also create subfolders in here if you would like to apply progress to separate pieces of custom music in your map and have them all housed under the one project folder.
 
     * Select New Parameter at the bottom of the window to create a _progress_ parameter in the `yournickname_mapname` folder. You want the `Maximum` value to be 1 less than the number of Sections you set previously, so since I set 5 Sections in total, my maximum value is 4. Copy the rest of the values and syntax exactly as in the screenshot below. You only need one _progress_ parameter for the whole Event.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845555247514124308/unknown.png" width="35%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845555247514124308/unknown.png" width="40%">
       
    _Note: while you can re-use_ progress _parameters from vanilla or from other projects/events, these_ progress _parameters may not have a sufficient maximum value for your needs and may also apply certain effects that you do not want, so it is recommended to create a fresh_ progress _parameter for each project and for each event in that project._
 
 5. Add the _progress_ parameter you just created to your Event by clicking the plus sign in the tabs at the top (next to Timeline) to open the parameter selection menu, scroll to the preset folder you set-up in the previous step, and add select that _progress_ parameter.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845557665089454090/unknown.png" width="60%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845557665089454090/unknown.png" width="65%">
 
 6. Specify the progression value for each Transition:
 
     * Go back to the Timeline, and select a Transition. The box at the bottom with _Add trigger conditions_ will appear. Select Add Condition, Add Parameter Condition, and then select that _progress_ parameter you just added to your Event.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845558388766933052/unknown.png" width="30%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845558388766933052/unknown.png" width="35%">
 
     * You can now set the progression value for this specific Section of music here by moving the slider. Section 1 should have a progression value of 0.00-0.00 because it comes first, Section 2 should have a progression value of 1.00-1.00, etc.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845559688443068426/unknown.png" width="30%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845559688443068426/unknown.png" width="35%">
 
     * Repeat the above steps for all Transitions.
 
 7. Similarly to Step 6, select a Loop Region and the same box at the bottom will appear. Follow the same process to add the _progress_ parameter as a condition for the Loop Regions, __however__, the value you set must encompass the entire range of progress values for that particular Section. This means that for the Loop Region in Section 1, the value range should be set to 0.00-0.95, for Section 2 set it to 1.00-1.95, etc. The Loop Region in the last Section does not need to have the _progress_ parameter applied to it, so you can leave that one as is.
 
-   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845561505416347658/unknown.png" width="30%">
+   <img src="https://cdn.discordapp.com/attachments/711541942554722325/845561505416347658/unknown.png" width="35%">
 
 And that should be it! Use those progression values in the Ahorn room config window, and the music should now progress according to the logic you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing to mimic how the progression value would increase in-game.
