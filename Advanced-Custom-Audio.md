@@ -127,13 +127,15 @@ To add progression to your custom music:
 
       <img src="https://cdn.discordapp.com/attachments/711541942554722325/845558388766933052/unknown.png" width="40%">
 
-    * You can now set the progression value for this specific Section of music here by moving the slider. Section 1 should have a progression value of 0.00-0.00 because it comes first, Section 2 should have a progression value of 1.00-1.00, etc.
+    * You can now set the progression value for this specific Section of music here by moving the slider. Section 1 should have a progression value of 0.00-0.05 because it comes first, Section 2 should have a progression value of 1.00-1.05 and so on. The Transition to your last Section should have a value of _max-max_, where _max_ is the Maximum value you set when creating the progress parameter, e.g. in my Event the progression value for the Transition to Section 5 is 4.00-4.00.
 
-      <img src="https://cdn.discordapp.com/attachments/711541942554722325/845559688443068426/unknown.png" width="40%">
+      <img src="https://cdn.discordapp.com/attachments/711541942554722325/851016301526646824/unknown.png" width="40%">
+
+       _Note: while you can use values like 0.00-0.00 or 1.00-1.00, the extra .05 on the slider acts as a buffer in the case of occasional rounding errors. This buffer is not needed for the final Transition._
 
     * Repeat the above steps for all Transitions.
 
-7. Similarly to Step 6, select a Loop Region and the same box at the bottom will appear. Follow the same process to add the _progress_ parameter as a condition for the Loop Regions, __however__, the value you set must encompass the entire range of progress values for that particular Section. This means that for the Loop Region in Section 1, the value range should be set to 0.00-0.95, for Section 2 set it to 1.00-1.95, etc. The Loop Region in the last Section does not need to have the _progress_ parameter applied to it, so you can leave that one as is.
+7. Similarly to Step 6, select a Loop Region and the same box at the bottom will appear. Follow the same process to add the _progress_ parameter as a condition for the Loop Regions, __however__, the value you set must encompass the entire range of progress values for that particular Section. This means that for the Loop Region in Section 1, the value range should be set to 0.00-0.95, for Section 2 set it to 1.00-1.95, etc. The Loop Region in the last Section does not need to have the _progress_ parameter applied to it as there are no further sections of the track to progress to, so you can leave that one as is.
 
    <img src="https://cdn.discordapp.com/attachments/711541942554722325/845561505416347658/unknown.png" width="40%">
 
