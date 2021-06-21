@@ -229,7 +229,7 @@ Save data and session classes are very similar, but inherit from `EverestModuleS
 <h5>NOTE</h5>
 <p>
 
-**All entries must be properties**, unless you're overriding `LoadSettings` and `SaveSettings` / `LoadSaveData` and `SaveSaveData` / `LoadSession` and `SaveSession` to bypass YamlDotNet's restrictions.
+**All entries must be properties**, unless you're overriding `Load/SaveSettings`, `Read/Write/Deserialize/SerializeSaveData` and `Read/Write/Deserialize/SerializeSession` to bypass YamlDotNet's restrictions.
 
 This example only shows a subset of Everest's capabilities.  
 [**See `ExampleMod/ExampleModuleSettings` for more of what Everest can do.**](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModuleSettings.cs)
