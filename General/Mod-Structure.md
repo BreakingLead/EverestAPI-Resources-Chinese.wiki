@@ -113,7 +113,7 @@ yourname_campaignname_dialogid=
 	[MADELINE left normal]
 	Yay it works!
 ```
-Keep in mind that all your dialog IDs should start with `yourmodname_campaignname_` to be sure they are unique.
+Keep in mind that all your dialog IDs should start with `yourname_campaignname_` to be sure they are unique.
 
 You can also add more languages (for example, `Mods/yourmod/Dialog/French.txt`). If a language does not exist, the game will use English instead.
 
