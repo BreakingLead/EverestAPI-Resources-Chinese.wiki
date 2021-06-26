@@ -109,7 +109,7 @@ So, if a mod depends on YourMod 1.3:
 
 To add dialogue, just edit `Mods/yourmod/Dialog/English.txt` and add more lines to it:
 ```
-yourmodname_campaignname_dialogid=
+yourname_campaignname_dialogid=
 	[MADELINE left normal]
 	Yay it works!
 ```
