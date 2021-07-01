@@ -35,7 +35,8 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Documentation](https://github.com/acsBenceTamas/Kayden-Fox-Celeste-Mods/blob/master/FactoryHelper/Readme.md)
 
 ## FrostHelper
-- [Documentation](https://github.com/JaThePlayer/FrostHelper/blob/master/README.md)
+- [Feature list](https://github.com/JaThePlayer/FrostHelper/blob/master/README.md)
+- [Wiki](https://github.com/JaThePlayer/FrostHelper/wiki)
 
 ## Hyperline
 - [Hair Trigger documentation](https://github.com/lordseanington/Hyperline/wiki/Modding-Support#hair-trigger)
