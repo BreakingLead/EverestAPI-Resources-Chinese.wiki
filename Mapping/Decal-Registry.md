@@ -42,4 +42,48 @@ The red channel controls the horizontal offset of the reflection, and the green 
   * `alpha`: Sets the opacity of the light, default value is full opacity (1.0)
   * `startFade` and `endFade`: The alpha of the light stays at (alpha) from radius 0 to startFade and then fades from (alpha) to 0 from radius startFade to endFade. 
 
- 
+### Applying properties to multiple decals at once
+If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
+
+* Using `/` at the of the `path` attribute will select every decal that is located in the specified directory. Example:
+  ```xml
+  <decal path="catapillie/clouds/">
+  ```
+  This will affect: `catapillie/clouds/big`, `catapillie/clouds/small`, etc... But will not affect: `catapillie/clouds/blue/big`, etc...
+
+* Using `*` at the of the `path` attribute will select every decal whose path starts with the specified one, only if they are located in the same directory. Example:
+  ```xml
+  <decal path="catapillie/cloud*">
+  ```
+  This will affect: `catapillie/cloud_a`, `catapillie/cloudB`, etc... But will not affect: `catapillie/cloud`, `catapillie/clouds/custom`, etc...
+
+Note that `<decal>` elements **are sorted before being applied depending on their type of selection**, and not in order inside the file. The order is:
+- Folders (`/`)
+- Matching paths (`*`)
+- Regular single decal
+
+For instance:
+```xml
+<decals>
+	<decal path="catapillie/plant*">
+		<!--properties-->
+	</decal>
+	<decal path="catapillie/gem">
+		<!--properties-->
+	</decal>
+	<decal path="catapillie/clouds/">
+		<!--properties-->
+	</decal>
+	<decal path="catapillie/plant_b*">
+		<!--properties-->
+	</decal>
+</decals>
+```
+will, before being applied, be sorted to:
+- `catapillie/clouds/`
+- `catapillie/plant*`
+- `catapillie/plant_b*`
+- `catapillie/gem`
+
+Note also that if two (or more) paths ending with `*` match the same decal, the most precise ones will always be applied last (see above).
+If any issue is encountered, or if you have feedback about this, feel free to mention @catapillie on the [Celeste Discord](https://discord.com/invite/6qjaePQ).
