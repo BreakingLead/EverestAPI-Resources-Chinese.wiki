@@ -3,6 +3,7 @@
 <div class="table-of-contents">
 
 *   [Map Name](#map-name)
+*   [Map Banner](#map-banner)
 *   [Map Icon](#map-icon)
 *   [Map Icon background ("scarf")](#map-icon-background-scarf)
 *   [Chapter Card](#chapter-card)
@@ -46,6 +47,9 @@ blah_blah= some text
 
 (If you feel like translating your map name in other languages, you can create other files in the Dialog directory, for example `French.txt`.
 All non-existing languages will fall back to English.)
+
+## Map Banner
+You can define the base and accent colours for your maps banner in Ahorn, in the "Title Banner Colour" and "Title Accent Colour" fields respectively, inside the Map > Metadata menu. If you don't specify a colour, it will default to grey
 
 ## Map Icon
 
