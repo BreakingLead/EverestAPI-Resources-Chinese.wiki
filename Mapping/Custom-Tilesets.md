@@ -1,65 +1,78 @@
-## Creating a custom tileset
+## Designing a tileset
+When creating a tileset, you can either use the vanilla template or the improved template by 0x0ade. If you're creating a tileset from scratch it is recommended you use 0x0ade's template. If you're editing an existing tileset you may have to use the vanilla template.
 
-### Step 1
-
-* Go to your Celeste folder -> Content -> Graphics
-* Copy the `ForegroundTiles.xml` file
-* Go back to your Celeste folder, and go to Mods -> YourModFolder -> Graphics
-* Create new folders there (for example yournickname -> campaignname)
-* Paste the `ForegroundTiles.xml` file in that new folder
-
-It is recommended to create 2 subfolders with your nickname _and_ your map / campaign name, to avoid conflicting with maps from other people but also to prevent your maps from conflicting with each other.
-
-### Step 2
-
-Make a copy of a tileset template, then edit it with any image editor to make your tileset.  
-If you want to create your own custom template, read [this page](Tileset-Format-Reference).
+It is also possible to [create your own template](https://github.com/EverestAPI/Resources/wiki/Tileset-Format-Reference), though that won't be discussed here.
 
 #### Using the improved template by 0x0ade
 
-![template](https://i.imgur.com/jUq838l.png)
+The template below can be copied and edited in a standard image editor. Note that it must be saved as a png, and it cannot be resized.
 
-To set up this template, open the `ForegroundTiles.xml` file you just copied. Just below `<Data>` at the beginning of the file, copy-paste the entirety of [this XML file](https://gist.github.com/0x0ade/3beb5eb3008f3f25be0b3204d1ee585a).
+![jade template](https://i.imgur.com/jUq838l.png)
 
-#### Using other tileset templates
+Here is an annotated version of the template:
 
-Other custom tileset templates can be used similarly to the improved tileset above, by copying the template xml into the beginning of your `ForegroundTiles.xml` file.  
-:warning: *You must also include the template image at the location specified in the template xml*.  
-If you are unsure of where this should go, or if you have any other questions related to the template you are using, please contact the creator of the template that you are using.
+![annotated jade template](https://cdn.discordapp.com/attachments/477074702662369280/861229502225973258/unknown.png)
 
 #### Using the vanilla template
 
-You can find this template in [the graphics dump](https://drive.google.com/file/d/1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet/view), in `Graphics/Atlases/Gameplay/tilesets/template.png`.
+Because of this tileset's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here](https://cdn.discordapp.com/attachments/477074702662369280/861241706715283467/template.png).
 
-Here is an annotated version of this template:
+Here is an annotated version of the template:
 
 ![annotated vanilla template](https://cdn.discordapp.com/attachments/663507492529111057/664207894480289792/unknown.png)
 
-### Step 3
 
-At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, add the following line:
+ 
+
+
+
+## Getting the tileset to appear ingame
+
+Celeste stores information about each tileset in an xml file, which can be opened/edited with a regular text editor. By default your map will get tileset information from the vanilla xml, however using ahorn you can assign it a custom one.
+
+
+
+### Step 1 - Making your own xml
+* [Download the vanilla ForegroundTiles.xml](https://cdn.discordapp.com/attachments/477074702662369280/861244263076462642/ForegroundTiles.xml) (alternatively find it in your Celeste folder -> Content -> Graphics) 
+* Go to `YourModFolder/Graphics`
+* Create new folders there (for example yournickname -> campaignname) to avoid naming conflicts
+* Paste the `ForegroundTiles.xml` file into the new folder
+
+:warning: *Note when adding custom files, it is usually recommended to place it in 2 subfolders with your nickname _and_ your map / campaign name, to avoid conflicting with maps from other people but also to prevent your maps from conflicting with each other.*
+
+### Step 2 - Enabling 0x0ade's custom template
+
+If you are using [0x0ade's template](#Using-the-improved-template-by-0x0ade) you will need to add some lines to your xml. If you are using the vanilla template, skip this step.
+
+Open the `ForegroundTiles.xml` file you just downloaded. Just below `<Data>` at the beginning of the file, copy-paste the entirety of [this text](https://gist.github.com/0x0ade/3beb5eb3008f3f25be0b3204d1ee585a).
+
+
+
+### Step 3 - Adding a tileset to the xml
+
+At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, copy-paste the following line:
 ```xml
-<Tileset id="w" copy="y" path="yournickname/campaignname/tilesetname" sound="8"/>
+<Tileset id="w" copy="z" path="yournickname/campaignname/tilesetname" sound="8"/>
 ```
 * Replace `w` by the id you want, that is not one already used (so do not use 1, 3 to 9, a to o, y and z). **This id has to be 1 character long.**
-* Replace `y` with `z` if using the vanilla template.
-* Replace `yournickname/campaignname/tilesetname` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them later.
-* Replace `8` by whatever sound you want (see [bottom of page](#Tileset-sound-IDs) for the list).
+* The `copy` value sets which template the tileset uses. **Use `y` for 0x0ade's template**, or use `z` for the vanilla template.
+* Replace `yournickname/campaignname/tilesetName` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them in the next step.
+* Replace `8` by whatever sound you want (see [below](#Tileset-sound-IDs) for the list).
 
 Then, save and close the file.
 
-### Step 4
-* Go back to your Graphics folder (the one in your mod folder) -> Atlases -> Gameplay
-* Create a `tilesets` folder, then a `yournickname` and a `campaignname` folder in them (the names should match what you used in `ForegroundTiles.xml` earlier)
-* Copy your tileset there, and name it the same thing you put in ForegroundTiles.xml (`tilesetname.png` in this exemple)
+### Step 4 - Adding the tileset image to your mod
+* Go back to `YourModName/Graphics/Atlases/Gameplay`
+* Create a `tilesets` folder, then a `yournickname` and a `campaignname` folder in them (the names should match what you used in `ForegroundTiles.xml` in the previous step)
+* Copy your tileset there, and name it the same thing you put in ForegroundTiles.xml (`tilesetName.png` in this example)
 
-### Step 5
+### Step 5 - Linking the xml to your map
 * Open Ahorn and load your map
 * Go to Map -> Metadata
-* In the Foreground Tiles field, copy the path to your `ForegroundTiles.xml`: in this tutorial, it is `Graphics/yournickname/campaignname/ForegroundTiles.xml` (replace `yournickname/campaignname` by the name of the folders you created in step 2)
+* In the Foreground Tiles field, copy the path to your `ForegroundTiles.xml`: in this tutorial, it is `Graphics/yournickname/campaignname/ForegroundTiles.xml` (replace `yournickname/campaignname` by the name of the folders you created in step 1)
 * Click Update. Save and reload your map.
 
-_Thanks Xaphan for the tutorial!_
+_Thanks Xaphan and Coffe for the tutorial!_
 
 ## Adding custom debris
 
@@ -131,3 +144,26 @@ Entries marked as (unused) don't have any sound associated to them.
 42. internet café
 43. cloud
 44. moon
+
+
+## FAQ and common errors
+
+#### My tileset won't appear in ahorn!
+Double check the ForegroundTiles.xml you put in ahorn is correct. 
+
+#### My tileset appears, but it's just a pink texture!
+Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
+
+#### When I enter the xml path into ahorn, it comes up with an error!
+Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `Data` you deleted. If you can't find the error, try starting with a fresh xml.
+
+#### My tileset connects to other tiles, and it looks weird!
+Note the `ignores` tag in the tileset below:
+```xml
+<Tileset id="1" copy="z" path="dirt" ignores="g"/>
+```
+If you add this tag to your tileset, it will not connect to tilesets of given tileset id's.
+
+You may list several id's as follows: `ignores="a,b,c"`
+
+If you want to ignore every possible tile you can add: `ignores="*"`
