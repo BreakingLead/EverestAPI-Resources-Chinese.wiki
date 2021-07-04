@@ -15,7 +15,7 @@ Here is an annotated version of the template:
 
 #### Using the vanilla template
 
-Because of this tileset's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here](https://cdn.discordapp.com/attachments/477074702662369280/861241706715283467/template.png).
+Because of this template's relative complexity, it is only recommended you use it if you are editing an existing tileset. If for some reason you do wish to make a custom tileset with it, the template can be found [here](https://cdn.discordapp.com/attachments/477074702662369280/861241706715283467/template.png).
 
 Here is an annotated version of the template:
 
