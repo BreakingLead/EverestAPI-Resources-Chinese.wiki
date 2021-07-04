@@ -91,6 +91,28 @@ debrisTexture02.png
 ...
 ```
 
+## Making your tileset ignore other tiles
+
+Note the `ignores` tag in the tileset below:
+```xml
+<Tileset id="1" copy="z" path="dirt" ignores="g"/>
+```
+If you add this tag to your tileset, it will not connect to tilesets of given tileset id's.
+
+You may list several id's as follows: `ignores="a,b,c"`
+
+If you want to ignore every possible tile you can add: `ignores="*"`
+
+## FAQ and common errors
+
+#### My tileset won't appear in ahorn!
+Double check the ForegroundTiles.xml you put in ahorn is correct. 
+
+#### My tileset appears, but it's just a pink texture!
+Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
+
+#### When I enter the xml path into ahorn, it comes up with an error!
+Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
 
 ## Tileset sound IDs
 
@@ -144,26 +166,3 @@ Entries marked as (unused) don't have any sound associated to them.
 42. internet café
 43. cloud
 44. moon
-
-
-## FAQ and common errors
-
-#### My tileset won't appear in ahorn!
-Double check the ForegroundTiles.xml you put in ahorn is correct. 
-
-#### My tileset appears, but it's just a pink texture!
-Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
-
-#### When I enter the xml path into ahorn, it comes up with an error!
-Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
-
-#### My tileset connects to other tiles, and it looks weird!
-Note the `ignores` tag in the tileset below:
-```xml
-<Tileset id="1" copy="z" path="dirt" ignores="g"/>
-```
-If you add this tag to your tileset, it will not connect to tilesets of given tileset id's.
-
-You may list several id's as follows: `ignores="a,b,c"`
-
-If you want to ignore every possible tile you can add: `ignores="*"`
