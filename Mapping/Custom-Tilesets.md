@@ -155,7 +155,7 @@ Double check the ForegroundTiles.xml you put in ahorn is correct.
 Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
 
 #### When I enter the xml path into ahorn, it comes up with an error!
-Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `Data` you deleted. If you can't find the error, try starting with a fresh xml.
+Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
 
 #### My tileset connects to other tiles, and it looks weird!
 Note the `ignores` tag in the tileset below:
