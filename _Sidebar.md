@@ -10,7 +10,7 @@
 
 ## Map Making
 [**Ahorn Installation**](Ahorn-Installation-Help)  
-[**Maps on PC**](Mapping-on-PC)  
+[**Mapping FAQ**](Mapping-FAQ)  
 [**Stylegrounds**](Adding-Stylegrounds)  
 [**Map Metadata**](Map-Metadata)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
