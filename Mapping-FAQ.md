@@ -1,4 +1,4 @@
-To make maps, first make sure you've done everything in [[Installing-Mods-on-PC]]. Next, you'll need Ahorn. For up-to-date Ahorn documentation, including installation, see https://github.com/CelestialCartographers/Ahorn.
+To make maps, you must have Everest (the mod loader), and Ahorn (the map editor) installed. Both of these can conveniently be installed using a program called [Olympus](https://everestapi.github.io/). For up-to-date Ahorn documentation, including installation information, see https://github.com/CelestialCartographers/Ahorn.
 
 ## Map-Making FAQ
 ### How do I save maps?
