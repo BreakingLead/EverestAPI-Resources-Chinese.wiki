@@ -38,7 +38,7 @@ Celeste stores information about each tileset in an xml file, which can be opene
 * Create new folders there (for example yournickname -> campaignname) to avoid naming conflicts
 * Paste the `ForegroundTiles.xml` file into the new folder
 
-:warning: *Note when adding custom files, it is usually recommended to place it in 2 subfolders with your nickname _and_ your map / campaign name, to avoid conflicting with maps from other people but also to prevent your maps from conflicting with each other.*
+:warning: *Note when adding custom files, it is usually recommended to place them in 2 subfolders with your nickname _and_ your map / campaign name, to avoid conflicting with maps from other people but also to prevent your maps from conflicting with each other.*
 
 ### Step 2 - Enabling 0x0ade's custom template
 
@@ -106,7 +106,7 @@ If you want to ignore every possible tile you can add: `ignores="*"`
 ## FAQ and common errors
 
 #### My tileset won't appear in ahorn!
-Double check the ForegroundTiles.xml you put in ahorn is correct. 
+Double check the ForegroundTiles.xml path you put in ahorn is correct. 
 
 #### My tileset appears, but it's just a pink texture!
 Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
