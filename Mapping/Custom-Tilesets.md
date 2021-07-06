@@ -61,6 +61,8 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 
 Then, save and close the file.
 
+:warning: _When entering file paths in Ahorn be sure to use forward slash (`/`) and not back slash (`\`)_
+
 ### Step 4 - Adding the tileset image to your mod
 * Go back to `YourModName/Graphics/Atlases/Gameplay`
 * Create a `tilesets` folder, then a `yournickname` and a `campaignname` folder in them (the names should match what you used in `ForegroundTiles.xml` in the previous step)
