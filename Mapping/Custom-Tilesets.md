@@ -61,7 +61,6 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 
 Then, save and close the file.
 
-:warning: _When entering file paths in Ahorn be sure to use forward slash (`/`) and not back slash (`\`)_
 
 ### Step 4 - Adding the tileset image to your mod
 * Go back to `YourModName/Graphics/Atlases/Gameplay`
@@ -75,6 +74,9 @@ Then, save and close the file.
 * Click Update. Save and reload your map.
 
 _Thanks Xaphan and Coffe for the tutorial!_
+
+:warning: _When entering file paths in Ahorn be sure to use forward slash (`/`) and not back slash (`\`)_
+
 
 ## Adding custom debris
 
