@@ -8,8 +8,7 @@
 [**Common Crashes**](common-crashes)   
 [**everest.yaml validator**](https://max480-random-stuff.appspot.com/celeste/everest-yaml-validator)
 
-## Map Making
-[**Ahorn Installation**](Ahorn-Installation-Help)  
+## Map Making 
 [**Mapping FAQ**](Mapping-FAQ)  
 [**Stylegrounds**](Adding-Stylegrounds)  
 [**Map Metadata**](Map-Metadata)  
