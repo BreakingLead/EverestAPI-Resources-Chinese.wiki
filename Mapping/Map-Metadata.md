@@ -3,6 +3,7 @@
 <div class="table-of-contents">
 
 *   [Map Name](#map-name)
+*   [Heart Poem Text](#heart-poem-text)
 *   [Map Banner](#map-banner)
 *   [Map Icon](#map-icon)
 *   [Map Icon background ("scarf")](#map-icon-background-scarf)
@@ -47,6 +48,15 @@ blah_blah= some text
 
 (If you feel like translating your map name in other languages, you can create other files in the Dialog directory, for example `French.txt`.
 All non-existing languages will fall back to English.)
+
+## Heart Poem Text
+To specify the text that appears when collecting a heart in your map, head back to your English.txt and add the following line below the ones denoting your map name.
+
+```
+poem_yournickname_campaigname_mapname_mapside= HeartText
+```
+
+Replace the nickname and campaign name as you did above, the mapname with your maps .bin name minus the extension, and the mapside with either A, B, or C, before entering the text you want to display to the right, before saving and reloading your map. 
 
 ## Map Banner
 You can define the base and accent colours for your maps banner in Ahorn, in the "Title Banner Colour" and "Title Accent Colour" fields respectively, inside the Map > Metadata menu. If you don't specify a colour, it will default to grey
