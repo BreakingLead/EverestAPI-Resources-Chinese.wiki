@@ -56,7 +56,7 @@ To specify the text that appears when collecting a heart in your map, head back 
 poem_yournickname_campaigname_mapname_mapside= HeartText
 ```
 
-Replace the nickname and campaign name as you did above, the mapname with your maps .bin name minus the extension, and the mapside with either A, B, or C, before entering the text you want to display to the right, before saving and reloading your map. 
+Replace the nickname and campaign name as you did above, the mapname with your maps .bin name minus the extension, and the mapside with either A, B, or C, before entering the text you want to display to the right, and then saving and reloading your map. 
 
 ## Map Banner
 You can define the base and accent colours for your maps banner in Ahorn, in the "Title Banner Colour" and "Title Accent Colour" fields respectively, inside the Map > Metadata menu. If you don't specify a colour, it will default to grey
