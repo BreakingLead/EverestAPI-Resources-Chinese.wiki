@@ -3,11 +3,12 @@
 <div class="table-of-contents">
 
 *   [Map Name](#map-name)
-*   [Heart Poem Text](#heart-poem-text)
+*   [Heart Text](#heart-text)
 *   [Map Banner](#map-banner)
 *   [Map Icon](#map-icon)
-*   [Map Icon background ("scarf")](#map-icon-background-scarf)
+*   [Map Icon Scarf](#map-icon-scarf)
 *   [Chapter Card](#chapter-card)
+*   [Checkpoint Images](#checkpoint-images)
 *   [Map Position On The Mountain](#map-position-on-the-mountain)
 *   [Customizing the overworld](#customizing-the-overworld)
     * [Custom mountain/moon models](#custom-mountainmoon-models)
@@ -20,7 +21,6 @@
     * [Music](#music)
     * [Title](#title)
 *   [Loading Vignette](#loading-vignette)
-*   [Checkpoint Images](#checkpoint-images)
 *   [Overriding Metadata](#overriding-metadata)
 
 </div>
@@ -30,15 +30,14 @@
 First, you have to ensure your map follows the [mod structure](Mod-Structure).
 In particular, your map bin should be in `Mods/yourmodname/Maps/yournickname/campaignname/mapname.bin`.
 
-You should now create the file `Mods/yourmodname/Dialog/English.txt`.
-It should contain the following:
+You should now create the file `Mods/yourmodname/Dialog/English.txt` and paste in the following:
 ```
 yournickname_campaignname= Campaign Name
 yournickname_campaignname_mapname= Map Name
 ```
 It also works to define checkpoint names:
 ```
-yournickname_campaignname_mapname_roomname= Checkpoint Name
+yournickname_campaignname_mapname_roomname= CheckpointName
 ```
 As a general rule, if you see `{blah_blah}` in the game, and you want it to display `some text` instead,
 you need to add this in your English.txt:
@@ -49,7 +48,7 @@ blah_blah= some text
 (If you feel like translating your map name in other languages, you can create other files in the Dialog directory, for example `French.txt`.
 All non-existing languages will fall back to English.)
 
-## Heart Poem Text
+## Heart Text
 To specify the text that appears when collecting a heart in your map, head back to your English.txt and add the following line below the ones denoting your map name.
 
 ```
@@ -58,7 +57,7 @@ poem_yournickname_campaigname_mapname_mapside= HeartText
 
 Replace the nickname and campaign name as you did above, the mapname with your maps .bin name minus the extension, and the mapside with either A, B, or C, before entering the text you want to display to the right, and then saving and reloading your map. 
 
-Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map>Metadata>Mode section in ahorn and toggle End Level on Heart.
+Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map > Metadata > Mode section in Ahorn and toggle End Level on Heart.
 
 ## Map Banner
 You can define the base and accent colours for your maps banner in Ahorn, in the "Title Banner Colour" and "Title Accent Colour" fields respectively, inside the Map > Metadata menu. If you don't specify a colour, it will default to grey
@@ -83,7 +82,7 @@ You can see them in the graphics dump (check the [Useful Links](Useful-links) pa
 
 If you want to use a custom icon, place it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/campaignname/mymapicon.png` (and `mymapicon_back.png` for the icon's back), then use `areas/yournickname/campaignname/mymapicon` as the map's icon.
 
-## Map Icon background ("scarf")
+## Map Icon Scarf
 
 You can change the scarf that appears behind your map's icon by placing the texture for it in a folder that matches your campaign/map's path.
 
@@ -108,6 +107,17 @@ Here is an example setup for a map in `Mods/CardTestMod/Maps/SSM24/cardtest/test
 ![image](https://cdn.discordapp.com/attachments/429775439423209472/748488914138038282/unknown.png)
 
 You will find the vanilla chapter card in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areaselect`.
+
+## Checkpoint Images
+
+First you need to mask your checkpoint images to look like vanilla ones: [follow the instructions to do that here](Mapping-FAQ#how-do-i-add-a-checkpoint-mask-onto-my-custom-checkpoints).
+
+Then, if your map is in Mods/yourmodname/Maps/**mapfolder/mapname**.bin, you should drop your checkpoint images to this location for them to work:
+
+Mods/yourmodname/Graphics/Atlases/Checkpoints/**mapfolder/mapname**/side/roomname.png
+
+Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
+
 
 ## Map Position On The Mountain
 
@@ -397,50 +407,6 @@ In your dialog file:
 
 ```text
 WEGFan_CompleteScreenTest_Endscreen_A_Side= D-Side Complete
-```
-
-## Loading Vignette
-
-A loading vignette is displayed when a level is selected, similarly to the Intro, Summit, and Core chapters.
-
-To display an image, use the same structure as a [Chapter Complete Screen](#chapter-complete-screen), but replace `CompleteScreen` with `LoadingVignetteScreen`.
-
-To display text, add the following:
-```yaml
-LoadingVignetteText:
-    Dialog: "YourDialogHere"
-```
-Note that only one of these can be used for each level.
-
-## Checkpoint Images
-
-First of all, checkpoint images need to be masked to look like vanilla ones: [follow the instructions to do that here](Mapping-FAQ#how-do-i-add-a-checkpoint-mask-onto-my-custom-checkpoints).
-
-Then, if your map is in Mods/yourmodname/Maps/**mapfolder/mapname**.bin, you should drop your checkpoint images to this location for them to work:
-
-Mods/yourmodname/Graphics/Atlases/Checkpoints/**mapfolder/mapname**/side/roomname.png
-
-Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
-
-For example, if your map is in:
-```
-Maps/
-  orbittwz/
-    polygondreams/
-      1-itooktheelevator.bin
-```
-
-and has a checkpoint in room `03a`, your checkpoint images will go here:
-```
-Graphics/
-  Atlases/
-    Checkpoints/
-      orbittwz/
-        polygondreams/
-          1-itooktheelevator/
-            A/
-              03a.png
-              start.png
 ```
 
 ## Overriding Metadata
