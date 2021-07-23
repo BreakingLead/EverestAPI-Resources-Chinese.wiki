@@ -1,16 +1,15 @@
 ## Table Of Contents
 
-<div class="table-of-contents">
-
-*   [Map Name](#map-name)
-*   [Heart Text](#heart-text)
-*   [Map Banner](#map-banner)
-*   [Map Icon](#map-icon)
-*   [Map Icon Scarf](#map-icon-scarf)
-*   [Chapter Card](#chapter-card)
-*   [Checkpoint Images](#checkpoint-images)
-*   [Postcards](#postcards)
-*   [Loading Vignette](#loading-vignette)
+*   [Overworld](#overworld)
+    *   [Map Name](#map-name)
+    *   [Heart Text](#heart-text)
+    *   [Map Banner](#map-banner)
+    *   [Map Icon](#map-icon)
+    *   [Map Icon Scarf](#map-icon-scarf)
+    *   [Chapter Card](#chapter-card)
+    *   [Checkpoint Images](#checkpoint-images)
+    *   [Postcards](#postcards)
+    *   [Loading Vignette](#loading-vignette)
 *   [Chapter Complete Screen](#chapter-complete-screen)
     * [Graphics](#graphics)
     * [Title](#title)
@@ -26,7 +25,9 @@
 
 </div>
 
-## Map Name
+## Overworld
+
+### Map Name
 
 First, you have to ensure your map follows the [mod structure](Mod-Structure).
 In particular, your map bin should be in `Mods/yourmodname/Maps/yournickname/campaignname/mapname.bin`.
@@ -49,7 +50,7 @@ blah_blah= some text
 (If you feel like translating your map name in other languages, you can create other files in the Dialog directory, for example `French.txt`.
 All non-existing languages will fall back to English.)
 
-## Heart Text
+### Heart Text
 To specify the text that appears when collecting a heart in your map, head back to your English.txt and add the following line below the ones denoting your map name.
 
 ```
@@ -60,10 +61,10 @@ Replace the nickname and campaign name as you did above, the mapname with your m
 
 Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map > Metadata > Mode section in Ahorn and toggle End Level on Heart.
 
-## Map Banner
+### Map Banner
 You can define the base and accent colours for your maps banner in Ahorn, in the "Title Banner Colour" and "Title Accent Colour" fields respectively, inside the Map > Metadata menu. If you don't specify a colour, it will default to grey
 
-## Map Icon
+### Map Icon
 
 You can define the map icon in Ahorn, in the "Title Banner Icon" field of the Map > Metadata menu.
 The banners for the base levels are:
@@ -83,7 +84,7 @@ You can see them in the graphics dump (check the [Useful Links](Useful-links) pa
 
 If you want to use a custom icon, place it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/campaignname/mymapicon.png` (and `mymapicon_back.png` for the icon's back), then use `areas/yournickname/campaignname/mymapicon` as the map's icon.
 
-## Map Icon Scarf
+### Map Icon Scarf
 
 You can change the scarf that appears behind your map's icon by placing the texture for it in a folder that matches your campaign/map's path.
 
@@ -93,7 +94,7 @@ If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
 
 You will find the vanilla scarf in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areas/hover.png`.
 
-## Chapter Card
+### Chapter Card
 
 You can change the chapter card (the card that shows up when your chapter is selected, showing collected berries, deaths, etc):
 
@@ -109,7 +110,7 @@ Here is an example setup for a map in `Mods/CardTestMod/Maps/SSM24/cardtest/test
 
 You will find the vanilla chapter card in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areaselect`.
 
-## Checkpoint Images
+### Checkpoint Images
 
 First you need to mask your checkpoint images to look like vanilla ones: [follow the instructions to do that here](Mapping-FAQ#how-do-i-add-a-checkpoint-mask-onto-my-custom-checkpoints).
 
@@ -119,7 +120,7 @@ Mods/yourmodname/Graphics/Atlases/Checkpoints/**mapfolder/mapname**/side/roomnam
 
 Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
 
-## Postcards
+### Postcards
 
 Postcards will appear whenever you start a level, and display a short snippet of text.
 
@@ -129,17 +130,17 @@ yournickname_campaignname_mapname_postcard= YourTextHere
 ```
 What the example text corresponds to and what to replace it with is documented above.
 
-## Loading Vignette
+### Loading Vignette
 
 A loading vignette is displayed when a level is selected, similarly to the Intro, Summit, and Core chapters.
 
 To display an image, use the same structure as a Chapter Complete Screen, but replace `CompleteScreen` with `LoadingVignetteScreen`.
 
-To display text, add the following:
+To display text, add the following and replace `Dialog_ID_Here` with your maps Dialog ID:
 
 ```yaml
 LoadingVignetteText:
-    Dialog: "YourDialogHere"
+    Dialog: "Dialog_ID_Here"
 ```
 
 Note that only one of these can be used for each level.
