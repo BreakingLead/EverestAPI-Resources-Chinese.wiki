@@ -5,6 +5,30 @@ This tutorial explains the _entire_ Stylegrounds menu and how you are able to ad
 
 Jump to the [Effects Reference](#effects-reference)
 
+## Table Of Contents
+
+*   [Parallax](#parallax)
+    *   [Texture](#texture)
+    *   [Only](#only)
+    *   [Exclude](#exclude)
+    *   [Tag](#tag)
+    *   [Flag and Not Flag](#flag-&-not-flag)
+    *   [Blend Mode](#blend-mode)
+    *   [Colour](#colour)
+    *   [X & Y](#x-&-y)
+        *   [Scroll X & Y](#scroll-x-&-y)
+        *   [Speed X & Y](#speed-x-&-y)
+        *   [Loop X & Y](#loop-x-&-y)
+        *   [Flip X & Y](#flip-x-&-y)
+
+*   [Effect](#effect)
+    *   [Blackhole](#blackhole)
+    *   [BossStarField](#bossstarfield)
+    *   [Texture](#texture)
+    *   [Texture](#texture)
+    *   [Texture](#texture)
+    *   [Texture](#texture)
+
 # The Stylegrounds menu
 
 The Stylegrounds menu is divided into two sections, **Parallax** and **Effect**.
@@ -46,18 +70,6 @@ This decides in what way your background will blend with the other effects and b
 
 Here you pick what color to tint your background image, in hexadecimal. Typically you won't want to change this from FFFFFF, as lower values will subtract color from the image.
 
-### X & Y
-
-These parameters determine the starting position of the background image. X is horizontal, Y is vertical, positive values translate the image right/down, and negative values translate the image left/up.
-
-### Scroll X & Y
-
-These parameters define the multiplier at which your background image scrolls relative to the screen. 0 locks it in place, and 1 causes it to scroll at the same rate as the gameplay layer, so you'll likely want something in between.
-
-### Speed X & Y
-
-These parameters set the speed at which the background image will scroll _on its own_, in pixels per second. Again, positive values mean the image will scroll right/down, and negative values make it scroll left/up.
-
 ### Alpha
 
 How transparent the image is, with 1 being opaque, and 0 completely invisible. Unless you want a translucent background image, set this to 1.
@@ -65,10 +77,6 @@ How transparent the image is, with 1 being opaque, and 0 completely invisible. U
 ### Fade In Checkbox
 
 If ticked, the background will go from being transparent to the Alpha you set when you enter or leave the room it's in.
-
-### Flip X & Y Checkboxes
-
-If ticked, these will flip the background image horizontally and vertically, respectively.
 
 ### Foreground Checkbox
 
@@ -79,10 +87,26 @@ If ticked, your image will appear in front of the gameplay layer. For background
 If Instant In is ticked, the background will be loaded during the transition between two rooms.
 If Instant Out is ticked, the background will disappear during the transition between two rooms.
 
-### Loop X & Y
+### X & Y
+
+These parameters determine the starting position of the background image. X is horizontal, Y is vertical, positive values translate the image right/down, and negative values translate the image left/up.
+
+#### Scroll X & Y
+
+These parameters define the multiplier at which your background image scrolls relative to the screen. 0 locks it in place, and 1 causes it to scroll at the same rate as the gameplay layer, so you'll likely want something in between.
+
+#### Speed X & Y
+
+These parameters set the speed at which the background image will scroll _on its own_, in pixels per second. Again, positive values mean the image will scroll right/down, and negative values make it scroll left/up.
+
+#### Loop X & Y
 
 If Loop X is ticked, the background will loop horizontally.
 If Loop Y is ticked, the background will loop vertically.
+
+#### Flip X & Y Checkboxes
+
+If ticked, these will flip the background image horizontally and vertically, respectively.
 
 ## Effect
 
