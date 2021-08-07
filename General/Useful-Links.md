@@ -44,7 +44,7 @@ They're ordered in the same way as the game graphics.
 
 ---
 
-### [Community Asset Drive] https://drive.google.com/drive/folders/1-Bb2gaw_7Qf0ITbEC-sQDbOugUJ9h1HE?usp=sharing
+### [Community Asset Drive](https://drive.google.com/drive/folders/1-Bb2gaw_7Qf0ITbEC-sQDbOugUJ9h1HE?usp=sharing)
 A database of community made tilesets, decals, stylegrounds, etc. Make sure to give credit where appropriate.
 
 ---
