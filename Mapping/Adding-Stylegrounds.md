@@ -13,6 +13,8 @@ Mods > yourmod > Graphics > Atlases > Gameplay > bgs > uniquefoldername > yourst
 
 If you add a new background image, it will appear in the list in Ahorn immediately. If you make an update to the image, however, it won't appear in the window until you restart Ahorn.
 
+:information_source: Note that stylegrounds appear bottom to top from the window - so if you want one infront of another, move it _lower_ down the menu.
+
 ## Table Of Contents
 
 *   [Parallax](#parallax)
@@ -65,7 +67,7 @@ Below is an image of what it looks like, followed by explanations of each of the
 
 ### Texture
 
-In this parameter, you pick the actual image file that the parallax will use. Typically, you should only use background textures from the vanilla game (bgs/[number]) or ones you've inserted into your own mod (more on that below), as using backgrounds from other mods will add unnecessary dependencies. There also four other backgrounds that you can freely use at the bottom of the list: _purplesunset_, _darkswamp_, _mist_ and _northernlights_.
+In this parameter, you pick the actual image file that the parallax will use. Typically, you should only use background textures from the vanilla game (bgs/[number]) or ones you've inserted into your own mod, as using backgrounds from other mods will add unnecessary dependencies. There also four other backgrounds that you can freely use at the bottom of the list: _purplesunset_, _darkswamp_, _mist_ and _northernlights_.
 
 ### Only
 
