@@ -15,11 +15,11 @@
 ## Map Making 
 [**Mapping FAQ**](Mapping-FAQ)  
 [**Map Metadata**](Map-Metadata)  
-[**Custom Tilesets**](Custom-Tilesets) 
+[**Custom Tilesets**](Custom-Tilesets)  
 [**Stylegrounds**](Adding-Stylegrounds)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
 [**Adding Custom Audio**](Adding-Custom-Audio)  
-[**Advanced Custom Audio**](Advanced-Custom-Audio)
+[**Advanced Custom Audio**](Advanced-Custom-Audio)   
 [**Decal Registry**](Decal-Registry)  
 [**Texture Packs**](Texture-Packs)   
 [**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
