@@ -143,6 +143,9 @@ To add progression to your custom music:
 And that should be it! Use those progression values in the Ahorn room config window, and the music should now progress according to the logic you set out in FMOD. You can also confirm that the progression is set up correctly without going in-game by moving the _progress_ dial above the parameter list while the event is playing to mimic how the progression value would increase in-game.
 
 ## Adding Cassette Music
+
+ℹ️ This documentation is incomplete! Ask in the Discord if you have questions, or help expand it yourself.
+
 1. Find the bpm of the song you will be using (vanilla songs are 90bpm)
 
 2. Convert that bpm to milliseconds and then take the ms value that corresponds with 1/16 to get your 16th note value (https://tuneform.com/tools/time-tempo-bpm-to-milliseconds-ms)
