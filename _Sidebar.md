@@ -1,3 +1,7 @@
+## Meta
+[**How To Contribute**](Contributing-To-The-Wiki)  
+[**Articles In Progress**](Contributing-To-The-Wiki#In-Progress)  
+
 ## General
 [**Home**](Home)  
 [**FAQ**](FAQ)  
@@ -10,15 +14,15 @@
 
 ## Map Making 
 [**Mapping FAQ**](Mapping-FAQ)  
-[**Stylegrounds**](Adding-Stylegrounds)  
 [**Map Metadata**](Map-Metadata)  
+[**Custom Tilesets**](Custom-Tilesets) 
+[**Stylegrounds**](Adding-Stylegrounds)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
 [**Adding Custom Audio**](Adding-Custom-Audio)  
-[**Advanced Custom Audio**](Advanced-Custom-Audio)  
-[**Texture Packs**](Texture-Packs)   
-[**Custom Tilesets**](Custom-Tilesets)  
-[**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
+[**Advanced Custom Audio**](Advanced-Custom-Audio)
 [**Decal Registry**](Decal-Registry)  
+[**Texture Packs**](Texture-Packs)   
+[**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
 [**Reskinning Entities**](Reskinning-Entities)  
 [**Custom Entity List**](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)
 
@@ -34,8 +38,3 @@
 [**Adding Preexisting Audio**](Audio-ID-Dump)  
 [**Dialogue Reference**](Character-Dialogues)  
 [**Understanding Input**](Understanding-Input)  
-
-## Meta
-[**How To Contribute**](Contributing-To-The-Wiki)  
-[**Articles In Progress**](Contributing-To-The-Wiki#In-Progress)  
-
