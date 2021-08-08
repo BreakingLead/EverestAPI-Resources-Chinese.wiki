@@ -20,7 +20,7 @@ Axis movement is split into the `MoveX` and `MoveY` fields, as well as `GliderMo
 Each Axis returns a floating point value between -1 and 1.
 
 ### Joystick
-Joystick position, under the `Aim` member, is used primarily for movement while in a Feather. (there is also MountainAim, but idk what that’s for)
+Joystick position, under the `Aim` member, is used primarily for movement while in a Feather. There is also MountainAim, which is used for moving the camera while on the overworld.
 
 The Aim value is an `Xna.Framework Vector2` with both values clamped between -1 and 1.
 
