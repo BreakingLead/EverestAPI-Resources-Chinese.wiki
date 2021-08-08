@@ -3,7 +3,6 @@
 *   [Setting Yourself Up](#setting-yourself-up)
 *   [Creating Banks](#creating-banks)
 *   [Custom Sounds](#custom-sounds)
-*   [Cassette Music](#cassette-music)
 
 ## Setting Yourself Up
 
@@ -95,26 +94,3 @@ Type the path manually, it does not appear in the dropdown. That's normal!
 ## Custom Sounds
 
 The procedure to add custom **sounds** is similar to this, but sounds need to be redirected to another bus and you can skip the "make it loop" and "add a fade parameter" steps. For _gameplay_ sounds, use the `gameplay_sfx/game/general/yes_pause` bus.
-
-## Cassette Music
-1. Find the bpm of the song you will be using (vanilla songs are 90bpm)
-
-2. Convert that bpm to milliseconds and then take the ms value that corresponds with 1/16 to get your 16th note value (https://tuneform.com/tools/time-tempo-bpm-to-milliseconds-ms)
-
-3. Splice up the audio into (inset that amount of milliseconds) segments. You can do this in audacity, there are tutorials out there.
-
-4. Save each one as an audio file of some sort, and then import them into your FMOD project.
-
-5. Now comes the "fun" part. Copy one of the in game cassette songs and in the 16th note tab on the top, delete all the notes.
-
-6. There should be a little box slider thing at the bottom. You can drag it to make it smaller and the timeline will get smaller as well. Do this until the numbers at the top go in sequential order.
-
-7. Drag each audio file you imported into the top track and make sure that a yellow line shows up to the left of the file before you place it. If you did everything correctly, they should line up with the numbers at the top. 
-
-:information_source: If you press the play button, put your cursor on the first note, and then tap the right arrow key repetitively, it should play the song. If it skips a beat you will need to move the audio file it skipped so that the yellow line shows up.
-
-8. When routing the song, save into music/cassette instead of music/tunes. If you copied one of the existing cassette songs it should already be routed here.
-
-9. Use the FMOD banks tutorial on this page to make a bank file and export your files as normal.
-
-10. In metadata in Ahorn, set your cassette music like you would for normal music.
