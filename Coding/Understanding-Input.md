@@ -15,16 +15,16 @@ Each button has a few relevant values: Pressed, Released, and Check. These retur
 - Released - Was the button just released?
 
 ### Axis Movement
-Axis movement is split into the `MoveX` and `MoveY` fields, as well as `GliderMoveY` for Jellies(?)
+Axis movement is split into the `MoveX` and `MoveY` fields, as well as `GliderMoveY` for Jellies
 
 Each Axis returns a floating point value between -1 and 1.
 
 ### Joystick
-Joystick position, under the `Aim` member, is used primarily for movement while in a Feather. There is also MountainAim, which is used for moving the camera while on the overworld.
+Joystick position, under the `Aim` member, is used primarily for movement while in a Feather. There is also `MountainAim`, which is used for moving the camera while on the overworld.
 
 The Aim value is an `Xna.Framework Vector2` with both values clamped between -1 and 1.
 
-#Creating a New Input
+# Creating a New Input
 To Be Added
 
 For questions and feedback, please contact @coloursofnoise on the Celeste [Discord](https://discord.gg/6qjaePQ).
