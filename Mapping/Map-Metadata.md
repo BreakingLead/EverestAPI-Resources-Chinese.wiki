@@ -1,4 +1,6 @@
 ## Table Of Contents
+<details>
+<summary>Click to expand Table of Contents</summary>
 
 *   [Overworld](#overworld)
     *   [Map Name](#map-name)
@@ -22,6 +24,8 @@
     * [Mountain/Moon Models](#mountainmoon-models)
     * [Background Music and Ambience](#background-music-and-ambience)
 *   [Overriding Metadata](#overriding-metadata)
+
+</details>
 
 </div>
 
