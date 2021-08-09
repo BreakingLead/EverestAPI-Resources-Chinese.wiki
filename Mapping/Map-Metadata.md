@@ -1,3 +1,9 @@
+# What is map metadata
+Map metadata is information that defines how some level-wide characteristics should be configured. This is primarily split up into two parts - the Metadata menu in Ahorn, and the metal.yaml file for each map. The Ahorn window is relatively self explanatory, and can be found under `Map > Metadata`. The meta.yaml file is more complex, and is where you define information like the endscreen a level uses, or what the overworld should look like.
+
+# Setting up a meta.yaml file
+To set up a meta.yaml file, either create a blank mapname.meta.yaml, or grab one from the example mod. From there, navigate to your Maps folder and paste it in. Note the mapname part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
+
 ## Table Of Contents
 <details>
 <summary>Click to expand Table of Contents</summary>
