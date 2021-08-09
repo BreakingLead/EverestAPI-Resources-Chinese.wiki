@@ -1,8 +1,8 @@
 # Table of contents
 
-<div class="table-of-contents">
+<details>
+<summary>Click to expand Table of Contents</summary>
 
-*   [Table of contents](#table-of-contents)
 *   [Game mechanics](#game-mechanics)
     *   [Player (Spawn Point)](#player-spawn-point)
     *   [Intro Car](#intro-car)
@@ -100,6 +100,8 @@
     *   [Rumble](#rumble)
     *   [Detach Followers](#detach-followers)
     *   [Other Triggers:](#other-triggers)
+
+</details>
 
 </div>
 
