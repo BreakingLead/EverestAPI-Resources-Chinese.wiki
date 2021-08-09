@@ -16,6 +16,8 @@ If you add a new background image, it will appear in the list in Ahorn immediate
 :information_source: Note that stylegrounds appear bottom to top from the window - so if you want one infront of another, move it _lower_ down the menu.
 
 ## Table Of Contents
+<details>
+<summary>Click to expand Table of Contents</summary>
 
 *   [Parallax](#parallax)
     *   [Texture](#texture)
@@ -54,6 +56,8 @@ If you add a new background image, it will appear in the list in Ahorn immediate
     *   [Stars](#stars)
     *   [Tentacles](#tentacles)
     *   [Windsnow](#windsnow)
+
+</details>
 
 # The Stylegrounds menu
 
