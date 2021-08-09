@@ -4,6 +4,8 @@ Map metadata is information that defines how some level-wide characteristics sho
 # Setting up a meta.yaml file
 To set up a meta.yaml file, either create a blank mapname.meta.yaml, or grab one from the example mod. From there, navigate to your Maps folder and paste it in. Note the mapname part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
 
+ℹ️ Note that meta.yaml changes aren't hot reloaded, so if you want to check any changes you make, you'll need to restart Celeste.
+
 ## Table Of Contents
 <details>
 <summary>Click to expand Table of Contents</summary>
