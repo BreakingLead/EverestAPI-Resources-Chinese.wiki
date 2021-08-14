@@ -1,25 +1,34 @@
 # What is Map Metadata?
 Map metadata is information that defines how some level-wide characteristics should be configured. This is primarily split up into two parts - the Metadata menu in Ahorn, and the meta.yaml file for each map. The Ahorn window is relatively self explanatory, and can be found under `Map > Metadata`. The meta.yaml file is more complex, and is where you define information like the endscreen a level uses, or what the overworld should look like.
 
+ℹ️ Many of the simpler options are documented in Ahorn itself via tooltips, which you can view by hovering over the options name.
+
 # Setting up a meta.yaml file
-To set up a meta.yaml file, either create a blank mapname.meta.yaml, or grab one from the example mod. From there, navigate to your Maps folder and paste it in. Note the mapname part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
+To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab one from the example mod. From there, navigate to your Maps folder and paste it in. Note the `mapname` part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
 
 ℹ️ Note that meta.yaml changes aren't hot reloaded, so if you want to check any changes you make, you'll need to restart Celeste.
 
-# Table Of Contents
+# Table of Contents
 
-*   [Map Name](#map-name)
-*   [Heart Text](#heart-text)
-*   [Map Banner](#map-banner)
-*   [Map Icon](#map-icon)
-*   [Map Icon Scarf](#map-icon-scarf)
-*   [Chapter Card](#chapter-card)
-*   [Checkpoint Images](#checkpoint-images)
-*   [Postcards](#postcards)
-*   [Loading Vignette](#loading-vignette)
-*   [Overriding Metadata](#overriding-metadata)
+* [Overworld](#overworld)
+  * [Map Name](#map-name)
+  * [Heart Text](#heart-text)
+  * [Map Icon and Scarf](#map-icon-and-scarf)
+  * [Chapter Card](#chapter-card)
+  * [Checkpoint Images](#checkpoint-images)
+  * [Interlude Chapters](#interlude-chapters)
+* [In-Game](#in-game)
+  * [Respawn Wipes](#respawn-wipes)
+  * [Bloom Base and Strength](#bloom-base-and-strength)
+  * [Darkness Alpha](#darkness-alpha)
+  * [Colourgrades](#colourgrades)
+  * [Postcards](#postcards)
+  * [Loading Vignette](#loading-vignette)
+* [Overriding Metadata](#overriding-metadata)
 
 </div>
+
+# Overworld
 
 ## Map Name
 
@@ -55,32 +64,13 @@ Replace the nickname and campaign name as you did above, the mapname with your m
 
 Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map > Metadata > Mode section in Ahorn and toggle End Level on Heart.
 
-## Map Banner
-You can define the base and accent colours for your maps banner in Ahorn, in the "Title Banner Colour" and "Title Accent Colour" fields respectively, inside the Map > Metadata menu. If you don't specify a colour, it will default to grey
-
-## Map Icon
+## Map Icon and Scarf
 
 You can define the map icon in Ahorn, in the "Title Banner Icon" field of the Map > Metadata menu.
-The banners for the base levels are:
-
-*   areas/intro
-*   areas/city
-*   areas/oldsite
-*   areas/resort
-*   areas/cliffside
-*   areas/temple
-*   areas/reflection
-*   areas/summit
-*   areas/core
-*   areas/farewell
-
-You can see them in the graphics dump (check the [Useful Links](Useful-links) page).
 
 If you want to use a custom icon, place it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/campaignname/mymapicon.png` (and `mymapicon_back.png` for the icon's back), then use `areas/yournickname/campaignname/mymapicon` as the map's icon.
 
-## Map Icon Scarf
-
-You can change the scarf that appears behind your map's icon by placing the texture for it in a folder that matches your campaign/map's path.
+The scarf that appears behind your map's icon can also be changed by placing the texture for it in a folder that matches your campaign/map's path.
 
 If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
 - if you want a scarf specific to your campaign, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/foldername/hover.png` 
@@ -113,6 +103,28 @@ Then, if your map is in Mods/yourmodname/Maps/**mapfolder/mapname**.bin, you sho
 Mods/yourmodname/Graphics/Atlases/Checkpoints/**mapfolder/mapname**/side/roomname.png
 
 Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
+
+## Interlude Chapters
+
+Interlude chapters are typically chapters that lack collectibles and significant gameplay, like Prologue and Epilogue in vanilla. By checking the `Interlude` box in Ahorn, the chapters name will be centered and the `Chapter x` removed from the banner, collectibles and deaths will not appear on the chapter card, and the chapter will not show in the journal or as a datapoint on the file select cards.
+
+# In-Game
+
+## Respawn Wipes
+
+These are the short transition animations that play when the player is respawning after death. If you want to use your own custom wipes, you'll need a sequence of 1920x1080 black and white images, which can then be converted into a wipe at [this site](https://max480-random-stuff.herokuapp.com/wipe-converter).
+
+## Bloom Base and Strength
+
+Bloom is a value that controls how much light static objects emit (like foreground tiles or decals, rather than torches). Increasing Bloom Base will make things give off light, while Bloom Strength will increase how much light those objects emit - you can think of it as a multiplier to Bloom Base. Note that increasing this value too far may impact photosensitive players, and it is recommended to include warnings and a way to alter the bloom if your default bloom is quite strong.
+
+## Darkness Alpha
+
+Alters how dark the map is, and ranges from 0.0 to 1.0, with 1.0 being the darkest. This helps you alter how dark your map is incrementally without simply enabling the "dark" option.
+
+## Colourgrades
+
+Unfinished - Lily
 
 ## Postcards
 
