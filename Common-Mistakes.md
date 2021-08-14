@@ -1,1 +1,1 @@
-ℹ️ This page serves to document common issues when writing code or making maps/skinmods that can result in conflicts and/or desyncs. It is **not** a list of best practices for mapping - currently no such list exists.
+ℹ️ This page serves to document common issues when writing code or making maps/skinmods that can result in conflicts and/or TAS desyncs. It is **not** a list of best practices for mapping - currently no such list exists.
