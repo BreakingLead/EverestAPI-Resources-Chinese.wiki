@@ -38,5 +38,5 @@
 [**Adding Preexisting Audio**](Audio-ID-Dump)  
 [**Dialogue Reference**](Character-Dialogues)  
 [**TextMenu Reference**](TextMenu-Reference)  
-[**Monocle Reference**](Monocle-Reference)
+[**Monocle Reference**](Monocle-Reference)  
 [**Understanding Input**](Understanding-Input)  
