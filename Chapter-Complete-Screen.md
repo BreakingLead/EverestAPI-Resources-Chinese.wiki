@@ -1,6 +1,6 @@
 This page details how to customise the chapter complete screen for your map. Note that you will need a meta.yaml file - see the Map Metadata page to set one up.
 
-# Table Of Contents
+# Table of Contents
 
 * [Graphics](#graphics)
 * [Title](#title)
@@ -8,7 +8,7 @@ This page details how to customise the chapter complete screen for your map. Not
 
 </div>
 
-# Graphics
+## Graphics
 
 To set up a static image as an endscreen, add something like this to the meta.yaml:
 
@@ -39,7 +39,7 @@ Putting multiple images in `Images` will create an animation:
         FrameRate: 6 # FPS
 ```
 
-To create an parallax animation like vanilla endscreens, you can specify multiple layers and give them different `Position` and `Scroll` values:
+To create a parallax animation like vanilla endscreens, you can specify multiple layers and give them different `Position` and `Scroll` values:
 ```yaml
     Layers:
       - Type: "layer"
@@ -63,7 +63,7 @@ To create an parallax animation like vanilla endscreens, you can specify multipl
 
 `Position` controls the position of the layer, and `Scroll` how much it scrolls when the chapter complete screen appears.
 
-# Title
+## Title
 
 You can make custom title text shown on the Chapter Complete screen without editing image anymore, with this configuration in your meta.yaml (here with default values):
 
@@ -148,7 +148,7 @@ In your dialog file:
 WEGFan_CompleteScreenTest_Endscreen_A_Side= D-Side Complete
 ```
 
-# Music
+## Music
 
 You can make custom music play on the Chapter Complete screen, with this configuration in your meta.yaml (here with default values):
 
