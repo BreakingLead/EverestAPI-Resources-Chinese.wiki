@@ -23,7 +23,7 @@ If you run into issues while playing with Everest, make sure to read the [Common
 
 ## [Other Useful Links](useful-links)
 
-## How to Contribute
+## Contributing
 
 We are always looking for people to help contribute to this wiki!
 
