@@ -37,27 +37,4 @@ If it doesn't show up in your decals list, even after refreshing it, try to rest
 .bin maps are not recommended for public distribution, and it is recommended to use a .zip instead. If you would like to convert them automatically, you can use [Postcard](http://postcard.leo60228.space/start).
 
 ### How do I add a checkpoint mask onto my custom checkpoints?
-[Postcard](http://postcard.leo60228.space/mask) can do this automatically. Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available.
-
-#### Manual instructions
-**Note that these instructions are for the GIMP image editing program (https://www.gimp.org/)**
-
-For starters, download this mask. (using other masks from a graphics dump of Celeste is fine also)
-![](https://cdn.discordapp.com/attachments/429775352295063563/554859401651945472/mask.png)
-
-
-Right click your original image in the layers tab and click Add Layer Mask.
-
-Be sure you have Transfer Layer's Alpha Channel chosen and Invert Mask checkmarked.
-
-Then, right click on the checkpoint mask in the editor and Copy it. (Edit > Copy)
-
-In the layer tab be sure that the black part of the original image is selected. (that's the mask)
-
-Then right click in the editor and paste.
-
-Use a tool like the Rectangle Select tool to get rid of the _floating selection layer_ by clicking anywhere in the editor.
-
-You should now see your image with the checkpoint mask on it.
-
-![](https://cdn.discordapp.com/attachments/429775352295063563/554849542827278346/how2GIMPmask.gif)
+[Postcard](http://postcard.leo60228.space/mask) can do this automatically. Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available on the [Map Metadata](Map-Metadata#checkpoint-images) page.
