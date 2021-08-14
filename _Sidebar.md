@@ -1,9 +1,6 @@
-## Meta
-[**How To Contribute**](Contributing-To-The-Wiki)  
-[**Articles In Progress**](Contributing-To-The-Wiki#In-Progress)  
-
 ## General
 [**Home**](Home)  
+[**Contributing**](Home#Contributing)  
 [**FAQ**](FAQ)  
 [**Useful Links**](Useful-Links)  
 [**Debug Mode**](Debug-Mode)  
