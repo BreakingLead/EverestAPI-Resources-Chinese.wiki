@@ -104,6 +104,21 @@ Mods/yourmodname/Graphics/Atlases/Checkpoints/**mapfolder/mapname**/side/roomnam
 
 Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
 
+To add the mask over the checkpoint images, visit [Postcard](http://postcard.leo60228.space/mask). Simply upload your screenshot, hit submit, and save the new image. Please report issues to @leo60228#0480 on Discord. If this doesn't work, manual instructions are also available below.
+
+For starters, download this mask. (using other masks from a graphics dump of Celeste is fine also)
+![](https://cdn.discordapp.com/attachments/429775352295063563/554859401651945472/mask.png)
+
+Right click your original image in the layers tab and click Add Layer Mask.
+
+Be sure you have Transfer Layer's Alpha Channel chosen and Invert Mask checkmarked, then, right click on the checkpoint mask in the editor and Copy it. (Edit > Copy)
+
+In the layer tab be sure that the black part of the original image is selected (that's the mask), then right click in the editor and paste.
+
+Use a tool like the Rectangle Select tool to get rid of the _floating selection layer_ by clicking anywhere in the editor - you should now see your image with the checkpoint mask on it.
+
+![](https://cdn.discordapp.com/attachments/429775352295063563/554849542827278346/how2GIMPmask.gif)
+
 ## Interlude Chapters
 
 Interlude chapters are typically chapters that lack collectibles and significant gameplay, like Prologue and Epilogue in vanilla. By checking the `Interlude` box in Ahorn, the chapters name will be centered and the `Chapter x` removed from the banner, collectibles and deaths will not appear on the chapter card, and the chapter will not show in the journal or as a datapoint on the file select cards.
