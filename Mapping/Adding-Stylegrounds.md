@@ -121,6 +121,12 @@ If Instant Out is ticked, the background will disappear during the transition be
 
 These parameters determine the starting position of the background image. X is horizontal, Y is vertical, positive values translate the image right/down, and negative values translate the image left/up.
 
+To find the coordinates which will show a Styleground for any specific room, use the following formulas:
+
+`(room Y position + room height - 23) * 8 * your desired scroll Y for Y`
+
+`(room X position + room width - 40) * 8 * your desired scroll X for X`
+
 #### Scroll X & Y
 
 These parameters define the multiplier at which your background image scrolls relative to the screen. 0 locks it in place, and 1 causes it to scroll at the same rate as the gameplay layer, so you'll likely want something in between.
