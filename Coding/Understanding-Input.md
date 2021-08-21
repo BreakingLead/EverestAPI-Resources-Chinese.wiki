@@ -25,7 +25,7 @@ Joystick position, under the `Aim` member, is used primarily for movement while 
 The Aim value is an `Xna.Framework Vector2` with both values clamped between -1 and 1.
 
 # Creating a New Input
-To Be Added
+See the ButtonBinding section on the [Mod Settings page](https://github.com/EverestAPI/Resources/wiki/Mod-Settings)
 
 For questions and feedback, please contact @coloursofnoise on the Celeste [Discord](https://discord.gg/6qjaePQ).
 
