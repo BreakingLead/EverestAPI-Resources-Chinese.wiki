@@ -24,7 +24,8 @@
 [**Texture Packs**](Texture-Packs)   
 [**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
 [**Reskinning Entities**](Reskinning-Entities)  
-[**Custom Entity List**](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)
+[**Custom Entity List**](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)  
+[**Ahorn Scripts**](Ahorn-Scripts)  
 
 ## Code Mods
 [**Your First Code Mod**](Your-First-Code-Mod)  
