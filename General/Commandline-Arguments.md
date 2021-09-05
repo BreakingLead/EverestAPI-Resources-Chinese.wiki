@@ -1,5 +1,5 @@
 A list of all currently available arguments when running Celeste.exe from the commandline.
-These can also be entered into Launch.txt to start the game with them enabled.
+These can also be entered into Launch.txt (or everest-launch.txt if you're using Everest) to start the game with them enabled.
 
 ## Celeste (Vanilla)
 <pre>
