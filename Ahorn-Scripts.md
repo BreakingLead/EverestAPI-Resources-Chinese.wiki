@@ -3,6 +3,7 @@
 # Table of Contents
 
 * [Directories and Assets](#directories-and-assets)
+  * [Locate Dependency for all Decals](#locate-dependency-for-all-decals)
   * [Change Map Package Name](#change-map-package-name)
   * [Change the Directory of all Decals](#change-the-directory-of-all-decals)
   * [Copy Stylegrounds](#copy-stylegrounds)
@@ -13,11 +14,65 @@
 * [Rooms](#rooms)
   * [Copy a Room from Another Map](#copy-a-room-from-another-map)
   * [Copy Room Within the Current Map](#copy-room-within-the-current-map)
+  * [Remove all Vanilla Filler Rooms](#remove-all-vanilla-filler-rooms)
   * [Change Rooms Coordinates](#change-rooms-coordinates)
   * [Change Rooms Color](#change-rooms-color)
   * [Print Rooms List](#print-rooms-list)
 
+# Maple Setup Instructions
+
+In order to be able to use some commands here (marked with a ⚠️ symbol) you will need to download and install maple. To do this, open the julia console and paste in the following:
+
+```julia
+julia> using Pkg
+julia> Pkg.add(PackageSpec(url="https://github.com/CelestialCartographers/Maple.git"))
+```
+
+Then, enter `using Maple` to start using Maple - this should allow you to paste in and run commands for your map(s).
+
 ## Directories and Assets
+
+### Locate Dependency for all Decals
+⚠️ This command depends on Maple
+
+```julia
+map = loadMap("path")
+
+Set(Base.map(d -> d.texture, Iterators.flatten([room.bgDecals for room in map.rooms])))
+
+for room in map.rooms
+	filter!(d -> !startswith(d.texture, r"[a-zA-Z]"), room.bgDecals)
+end
+
+encodeMap(map, "path")
+
+set = Set()
+for file in filter(f -> endswith(f, ".bin"), readdir("."))
+	map = loadMap(file)
+	union!(set, Base.map(d -> d.texture, Iterators.flatten([room.bgDecals for room in map.rooms])))
+end
+
+sorted = sort(collect(set))
+open("decals.txt", "w") do f
+	for decal in sorted
+		write(f, decal);write(f, "\n")
+	end
+end
+
+function removeDecals(path)
+	map = loadMap(path)
+
+	for room in map.rooms
+		filter!(d -> !startswith(d.texture, r"[a-zA-Z]"), room.bgDecals)
+	end
+
+	encodeMap(map, path)
+end
+
+for file in filter(f -> endswith(f, ".bin"), readdir("."))
+	removeDecals(file)
+end
+```
 
 ### Change Map Package Name
 
@@ -151,6 +206,12 @@ updateTreeView!(roomList, getTreeData(loadedState.map))
 return true
 ```
 
+### Remove all Vanilla Filler Rooms
+
+```julia
+empty!(loadedState.map.fillers)
+```
+
 ### Change Rooms Coordinates
 
 ```julia
@@ -167,10 +228,9 @@ updateTreeView!(roomList, getTreeData(loadedState.map))
 for room in Ahorn.loadedState.map.rooms
     room.color = 0
 end
-```
 
 updateTreeView!(roomList, getTreeData(loadedState.map))
-
+```
 
 ### Print Rooms List
 
