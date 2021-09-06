@@ -185,3 +185,57 @@ println.(getfield.(Ahorn.loadedState.map.rooms, :name))
 ```
 
 Credit to orbittwz, JaThePlayer, and coloursofnoise for the wonderful scripts.
+
+---
+
+# >_ The Julia Terminal
+The following scripts are designed to be run directly in the Julia terminal, *not* the Ahorn debug console.  
+Most of these are not complete scripts, but snippets designed to pasted into the terminal in the desired sequence. A baseline knowledge of programming is highly recommended.
+
+To write your own scripts, reference the [Maple Source](https://github.com/CelestialCartographers/Maple).
+
+## Setup
+In order to use Maple from any Julia terminal, it needs to be added to the global package scope:
+```julia
+julia> using Pkg
+julia> Pkg.add(PackageSpec(url="https://github.com/CelestialCartographers/Maple.git"))
+```
+From then on, enter `using Maple` in every new terminal session to import and use the Maple package.
+
+## General Snippets
+### Change current working folder
+```julia
+cd("pathToNewFolder")
+pwd() # Pring Working Directory
+```
+
+### Load and Save a Map
+```julia
+map = loadMap("filePath")
+encodeMap(map, "filePath")
+```
+
+### Iterate through all map files in the current folder
+```julia
+for file in filter(f -> endswith(f, ".bin"), readdir("."))
+	# do stuff
+end
+```
+
+## Map Analysis
+### Get all unique decals
+```julia
+set = Set(Base.map(d -> d.texture, Iterators.flatten([[room.bgDecals;room.fgDecals] for room in map.rooms])))
+# sort and output to a file
+write("decals.txt", join(sort(collect(set)), "\n"))
+```
+
+## Manipulations
+### Remove all decals matching a string
+```julia
+for room in map.rooms
+	filter!(d -> !startswith(d.texture, "starting text", room.bgDecals)
+end
+```
+`startswith` can be replaced with `endswith` or `contains` as appropriate.  
+Supports [Regular Expressions](https://docs.julialang.org/en/v1/manual/strings/#Regular-Expressions) such as "any letter" (`r"[a-zA-Z]"`).
