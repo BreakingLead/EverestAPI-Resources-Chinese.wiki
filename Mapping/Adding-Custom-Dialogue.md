@@ -83,9 +83,21 @@ If you want to use Custom Dialog in your own Code Mods, check [this page.](Chara
 
 ## Custom Font Loading
 
-If you happen to have Japanese, Chinese or Korean dialogue in particular, you might notice that some characters are missing when you view your dialogue in-game. That's because Celeste only ships with partial fonts. In this case, this will help you:
+If you happen to have Japanese, Chinese or Korean dialogue in particular, you might notice that some characters are missing when you view your dialogue in-game. That's because Celeste only ships with partial fonts. In this case, this will help you.
 
-### Adding characters to the game's font
+### Using the online tool
+
+To make the process simpler, you can use [this online tool](https://max480-random-stuff.appspot.com/celeste/font-generator) in order to generate custom fonts or to get missing Japanese, Chinese or Korean characters.
+
+Feel free to ping max480#4596 on [the Celeste Discord](https://discord.gg/celeste) if the generated font does not work properly.
+
+### Manually using BMFont
+
+First, make sure your dialog file is saved using the **UTF-8-BOM** encoding. You can specify the encoding in the Save As dialog in Notepad:
+
+![Save as UTF-8-BOM in Notepad](https://media.discordapp.net/attachments/445236692136230943/883310666096709702/notepad20210825222450.png)
+
+#### Adding characters to the game's font
 
 In order to feed the game with extra characters, you will have to generate pictures of them and a fnt file that describes them:
 
@@ -115,7 +127,7 @@ When the game starts up, you should see something similar to this in the console
 [PixelFont] ==> Imported 15 new characters
 ```
 
-### Adding a completely custom font for the game
+#### Adding a completely custom font for the game
 
 You might be interested by this if you want a "custom font" language, or want to translate Celeste to a language with a different alphabet. The procedure is very similar to the one from the previous section:
 
