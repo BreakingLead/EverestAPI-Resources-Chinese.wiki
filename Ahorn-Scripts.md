@@ -17,6 +17,7 @@
   * [Change Rooms Coordinates](#change-rooms-coordinates)
   * [Change Rooms Color](#change-rooms-color)
   * [Print Rooms List](#print-rooms-list)
+* [Using the Julia Terminal](#_-the-julia-terminal)
 
 ## Directories and Assets
 
@@ -234,6 +235,7 @@ write("decals.txt", join(sort(collect(set)), "\n"))
 ### Remove all decals matching a string
 ```julia
 for room in map.rooms
+	filter!(d -> !startswith(d.texture, "starting text", room.fgDecals)
 	filter!(d -> !startswith(d.texture, "starting text", room.bgDecals)
 end
 ```
