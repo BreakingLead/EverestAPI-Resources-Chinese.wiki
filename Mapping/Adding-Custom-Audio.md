@@ -73,7 +73,7 @@ Choose "2D Event", hit Create, then close the Audio Bin window.
 9. Right-click your bank and press Build. When this is done, you will find your bank in `fmodstudio20000celeste-project/FMOD Studio Celeste Project/Build/Desktop`. 
    - Take **only** the .bank file that has the name of the bank you created earlier, for example `yournickname_mapname.bank` (**don't** take Master Bank.bank and other ones, those are the vanilla banks) and copy it to your mod's folder, in `Mods/yourmod/Audio`.
 
-9. **Generate the GUIDs.txt**:
+10. **Generate the GUIDs.txt**:
 
 ![](https://cdn.discordapp.com/attachments/429775260108324865/473619203174301706/unknown.png)
 
@@ -94,3 +94,11 @@ Type the path manually, it does not appear in the dropdown. That's normal!
 ## Custom Sounds
 
 The procedure to add custom **sounds** is similar to this, but sounds need to be redirected to another bus and you can skip the "make it loop" and "add a fade parameter" steps. For _gameplay_ sounds, use the `gameplay_sfx/game/general/yes_pause` bus.
+
+## Overwriting Vanilla Events
+
+If you would like to overwrite vanilla music/sounds, e.g. for use in a global skinmod, go to the Events in the FMOD sidebar that you'd like to replace, delete the audio present in the Event and replace it with your own. Then, right click the Event, go to "Assign to Bank" and select the bank for your mod (see Step 2 of the above tutorial for creating new banks) - *this step is highly important* as it means you will not redistribute the entirety of the vanilla banks with your mod, which is probably violating some copyright laws and will save you from including well over 100mb of unnecessary data in your mod. Build the bank, export the GUIDs, add them to the Audio folder in your mod (Steps 9 and 10 above), and have fun.
+
+⚠️ This process is only viable as of Everest version 3014, so be sure to set this as the minimum required version to install your mod in your everest.yaml. On versions below this, if two separate mods try to overwrite the same event, the game will crash.
+
+If you're worried about losing the vanilla audio in your copy of the FMOD Project when you go to overwrite these Events, you can easily back them up to another folder by copy-pasting them. You can also always install a fresh copy of the FMOD Project from the FMOD downloads page if necessary.
