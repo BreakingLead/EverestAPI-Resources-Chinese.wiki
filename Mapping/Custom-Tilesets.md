@@ -118,12 +118,15 @@ Your xml has loaded correctly, but something is wrong with your tileset. Most li
 #### When I enter the xml path into ahorn, it comes up with an error!
 Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
 
-## Tileset sound IDs
+## Tileset Sound IDs
 
 The following IDs were copied from the Celeste FMOD Studio project.  
 They can be found in event:/char/madeline/footstep - thanks to Kevin Regamey from PowerUp Audio!
 
 Entries marked as (unused) don't have any sound associated to them.  
+
+<details>
+<summary>Click to expand Tileset Sound IDs</summary>
 
 0. null
 1. asphalt
@@ -170,3 +173,5 @@ Entries marked as (unused) don't have any sound associated to them.
 42. internet café
 43. cloud
 44. moon
+
+</details>
