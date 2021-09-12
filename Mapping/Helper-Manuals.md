@@ -28,6 +28,11 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## CollabUtils2
 - [Documentation](https://github.com/EverestAPI/CelesteCollabUtils2/blob/master/DOCUMENTATION.md)
 
+## ContortHelper
+- [Home](https://github.com/EverestAPI/ModResources/wiki/Contort-Home)
+- [Entities](https://github.com/EverestAPI/ModResources/wiki/Contort-Entities)
+- [Triggers](https://github.com/EverestAPI/ModResources/wiki/Contort-Triggers)
+
 ## ExtendedVariantMode
 - [Documentation for mappers](https://github.com/max4805/Everest-ExtendedVariants/blob/master/ExtendedVariantMode/README-Mappers.txt)
 
@@ -41,12 +46,19 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## Hyperline
 - [Hair Trigger documentation](https://github.com/lordseanington/Hyperline/wiki/Modding-Support#hair-trigger)
 
+## JackalHelper
+- [Documentation](https://github.com/EverestAPI/ModResources/wiki/Jackal)
+
 ## LuaCutscenes
 - [Mod Documentation](https://storage.googleapis.com/lua-cutscenes-documentation/index.html)
 - [Lua Documentation](https://www.lua.org/pil/1.html)
 
 ## MaxHelpingHand
-- [Flag Touch Switch documentation](https://github.com/max4805/MaxHelpingHand/blob/master/README.md#more-details-about-the-flag-touch-switch-and-flag-switch-gates)
+- [Entities](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities)
+- [Customizable Entities](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Customisable-Entities)
+- [Triggers](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Triggers)
+- [Effects](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Customisable-Stylegrounds)
+- [Extra Features](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Extra-Features)
 
 ## SkinModHelper
 - [Documentation](https://github.com/bigkahuna443/SkinModHelper/blob/master/README.md)
