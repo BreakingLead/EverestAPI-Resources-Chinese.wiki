@@ -97,8 +97,20 @@ The procedure to add custom **sounds** is similar to this, but sounds need to be
 
 ## Overwriting Vanilla Events
 
-If you would like to overwrite vanilla music/sounds, e.g. for use in a global skinmod, go to the Events in the FMOD sidebar that you'd like to replace, delete the audio present in the Event and replace it with your own. Then, right click the Event, go to "Assign to Bank" and select the bank for your mod (see Step 2 of the above tutorial for creating new banks) - *this step is highly important* as it means you will not redistribute the entirety of the vanilla banks with your mod, which is probably violating some copyright laws and will save you from including well over 100mb of unnecessary data in your mod. Build the bank, export the GUIDs, add them to the Audio folder in your mod (Steps 9 and 10 above), and have fun.
+If you would like to overwrite vanilla music/sounds, e.g. for use in a global skinmod:
+
+1. Go to the Event in the FMOD sidebar that you'd like to replace, right click on the Event name and select *Move into New Folder* (you can Ctrl+Click multiple events if they are in the same folder to save time). You can name the resulting folder in any way you like, but something like "vanilla backup" will help keep your project easier to understand for future reference.
+
+<img src="https://cdn.discordapp.com/attachments/711541942554722325/887888578959532073/unknown.png" width="30%"> 
+
+2. Right click the Event in that new folder you just created, select *Copy*, then paste into the exact same location that the Event was in originally. **This is the most important part - the Event path must remain exactly the same in order for it to be overriden and your changes to appear in-game.** So in my example, I've pasted the event ``dash_red_left`` back under the folder path ``char/madeline``:
+
+<img src="https://cdn.discordapp.com/attachments/711541942554722325/887890854495285268/unknown.png" width="35%">
+
+3. Right click the newly pasted Event, select *Assign to Bank* and select the bank for your mod (see Step 2 of the above tutorial for creating new banks). This means you will not redistribute the entirety of the vanilla banks with your mod, which is probably violating some copyright laws and will save you from including well over 100mb of unnecessary data in your mod. 
+
+<img src="https://cdn.discordapp.com/attachments/711541942554722325/887891365093052479/unknown.png" width="50%">
+
+4. You are now free to make whatever edits you like to the audio in this new Event. Once you're finished, follow Steps 9 and 10 above to build your mod's bank, export the GUIDs and add them to the Audio folder in your mod. If your mod is loaded by Everest and no other loaded mod tries to overwrite the same Event, you should now hear the changes in audio.
 
 ⚠️ This process is only viable as of Everest version 3014, so be sure to set this as the minimum required version to install your mod in your everest.yaml. On versions below this, if two separate mods try to overwrite the same event, the game will crash.
-
-If you're worried about losing the vanilla audio in your copy of the FMOD Project when you go to overwrite these Events, you can easily back them up to another folder by copy-pasting them. You can also always install a fresh copy of the FMOD Project from the FMOD downloads page if necessary.
