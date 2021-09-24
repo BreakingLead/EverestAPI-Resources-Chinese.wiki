@@ -21,7 +21,7 @@ If you run into issues while playing with Everest, make sure to read the [Common
 - [How to add custom audio](Adding-Custom-Audio).
 - [What does Debug Mode do?](Debug-Mode)
 
-## [Other Useful Links](useful-links)
+## [Other Useful Links](Useful-Links)
 
 ## Contributing
 
@@ -37,10 +37,21 @@ If you are working on a page, add it to the [In Progress](#In-Progress) section 
 
 For any questions, join the celeste [Discord](https://discord.gg/6qjaePQ) and ask under #modding_help
 
-### In Progress
+## In Progress
 
 - Ouis
 - Celeste Reference
 - Monocle Reference
 
-@coloursofnoise
+## Undocumented Features
+
+This page is a compilation of as-yet undocumented Everest features.  
+It's purpose is to serve as a place to check if a feature exists, and as a to-do list for future documentation.  
+Links to relevant source-code, commits, or PRs should be included.
+
+### MapData Processor
+https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Mod/Module/EverestMapDataProcessor.cs
+
+### EverestModuleSettings SubMenus
+https://github.com/EverestAPI/Everest/pull/325  
+(should be added to the [Mod Settings](https://github.com/EverestAPI/Resources/wiki/Mod-Settings) page)
