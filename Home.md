@@ -45,7 +45,7 @@ For any questions, join the celeste [Discord](https://discord.gg/6qjaePQ) and as
 
 ## Undocumented Features
 
-This page is a compilation of as-yet undocumented Everest features.  
+This is a compilation of as-yet undocumented Everest features.  
 It's purpose is to serve as a place to check if a feature exists, and as a to-do list for future documentation.  
 Links to relevant source-code, commits, or PRs should be included.
 
