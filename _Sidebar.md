@@ -7,7 +7,7 @@
 [**Mod Structure**](Mod-Structure)  
 [**Commandline Arguments**](Commandline-Arguments)   
 [**Common Crashes**](common-crashes)   
-[**everest.yaml validator**](https://max480-random-stuff.appspot.com/celeste/everest-yaml-validator)
+[**everest.yaml Setup**](everest.yaml-Setup)
 
 ## Map Making 
 [**Mapping FAQ**](Mapping-FAQ)  
