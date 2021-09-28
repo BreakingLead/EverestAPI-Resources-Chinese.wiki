@@ -10,10 +10,15 @@ To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab o
 
 # Table of Contents
 
+<details>
+<summary>Click to expand Table of Contents</summary>
+
 * [Overworld](#overworld)
   * [Map Name](#map-name)
   * [Heart Text](#heart-text)
-  * [Map Icon and Scarf](#map-icon-and-scarf)
+  * [Map Icon](#map-icon)
+  * [Map Banner](#map-banner)
+  * [Map Scarf](#map-scarf)
   * [Chapter Card](#chapter-card)
   * [Checkpoint Images](#checkpoint-images)
   * [Interlude Chapters](#interlude-chapters)
@@ -22,9 +27,12 @@ To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab o
   * [Bloom Base and Strength](#bloom-base-and-strength)
   * [Darkness Alpha](#darkness-alpha)
   * [Colourgrades](#colourgrades)
+    * [How Colourgrades Work](#how-colourgrades-work)
   * [Postcards](#postcards)
   * [Loading Vignette](#loading-vignette)
 * [Overriding Metadata](#overriding-metadata)
+
+</details>
 
 </div>
 
@@ -64,11 +72,32 @@ Replace the nickname and campaign name as you did above, the mapname with your m
 
 Do also note that if you want your level to end upon collecting the heart you'll need to navigate to the Map > Metadata > Mode section in Ahorn and toggle End Level on Heart.
 
-## Map Icon and Scarf
+## Map Icon 
 
-You can define the map icon in Ahorn, in the "Title Banner Icon" field of the Map > Metadata menu.
+You can define the map icon in Ahorn, in the Title Banner Icon field of the Map > Metadata menu.
 
 If you want to use a custom icon, place it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/campaignname/mymapicon.png` (and `mymapicon_back.png` for the icon's back), then use `areas/yournickname/campaignname/mymapicon` as the map's icon.
+
+## Map Banner
+
+You can specify the colours of the banner and text that appear behind your icon can be changed by editing the Title Base Colour and Title Accent Colour - if you don't specify this, it will just default to Grey. If you just want to copy a vanilla banner, you can find them listed below.
+
+<details>
+
+	Prologue/Epilogue: 383838, 50afae
+	Forsaken City: 6c7c81, 2f344b
+	Old Site: 247f35, e4ef69
+	Celestial Resort: b93c27, ffdd42
+	Golden Ridge: ff7f83, 6d54b7 
+	Mirror Temple: 8314bc, df72f9
+	Reflection: 359fe0, 3c5cbc
+	The Summit: ffd819, 197db7
+	Core: 761008, e0201d
+	Farewell: 240d7c, ff6aa9 
+
+</details>
+
+## Map Scarf
 
 The scarf that appears behind your map's icon can also be changed by placing the texture for it in a folder that matches your campaign/map's path.
 
@@ -139,7 +168,11 @@ Alters how dark the map is, and ranges from 0.0 to 1.0, with 1.0 being the darke
 
 ## Colourgrades
 
-Unfinished - Lily
+To create a colourgrade for yourself, you'll want to open up `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in yourmodname/Graphics/ColorGrading. It should now appear as an option in the Colour Grade dropdown.
+
+### How Colourgrades work
+
+Colourgrades are essentially a map for the game of what colours should be shown as to the player. This is represented as a 16x16x16 cube, split up to be a 256x16 2d image - ie each square that you see represents one layer of the cube. So if you wanted to change any instances of #000000 that appear on your screen to say, #fc4ee2, you would edit the topleftmost pixel to that colour, and you can repeat this for any colour represented. If a value isn't represented by the 4096 pixels, it will simply be interpolated between the nearest 4 pixels on the 2d image.
 
 ## Postcards
 
