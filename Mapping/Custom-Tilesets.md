@@ -118,6 +118,9 @@ Your xml has loaded correctly, but something is wrong with your tileset. Most li
 #### When I enter the xml path into ahorn, it comes up with an error!
 Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
 
+#### How do I add Background Tiles? 
+The same way as Foreground, except you use BackgroundTiles.xml instead of ForegroundTiles.xml, and you don't give them a sound parameter. It's also a good practice to name them in bgTilesetName.png format. 
+
 ## Tileset Sound IDs
 
 The following IDs were copied from the Celeste FMOD Studio project.  
