@@ -4,7 +4,8 @@
 
 * [Directories and Assets](#directories-and-assets)
   * [Change Map Package Name](#change-map-package-name)
-  * [Change the Directory of all Decals](#change-the-directory-of-all-decals)
+  * [Change the Directory of all BG Decals](#change-the-directory-of-all-decals)
+  * [Change the Directory of all BG Decals](#change-the-directory-of-all-decals)
   * [Copy Stylegrounds](#copy-stylegrounds)
 * [Spinners](#spinners)
   * [Change Settings of all Frost Helper Spinners](#change-settings-of-all-frost-helper-spinners)
@@ -27,12 +28,22 @@
 loadedState.map.package = "abc"
 ```
 
-### Change the Directory of all Decals
+### Change the Directory of all BG Decals
 
 ```julia
 for room in loadedState.side.map.rooms
     for bgdecal in room.bgDecals
-        bgdecal.texture = replace(bgdecal.texture, "BeefyUncleTorre" => "Glyph")
+        bgdecal.texture = replace(bgdecal.texture, "OldFolderName" => "NewFolderName")
+    end
+end
+```
+
+### Change the Directory of all FG Decals
+
+```julia
+for room in loadedState.side.map.rooms
+    for bgdecal in room.bgDecals
+        bgdecal.texture = replace(bgdecal.texture, "OldFolderName" => "NewFolderName")
     end
 end
 ```
@@ -40,8 +51,7 @@ end
 ### Copy Stylegrounds
 
 ```julia
-celesteDir = get(Ahorn.config, "celeste_dir", "")
-m = loadMap(joinpath(celesteDir, "Content", "Maps", "2-OldSite.bin"))
+m = loadMap(AbsolutePathToYour.bin)
 fg = deepcopy(m.style.foregrounds)
 bg = deepcopy(m.style.backgrounds)
 append!(loadedState.map.style.foregrounds, fg)
@@ -131,8 +141,7 @@ end
 ### Copy a Room from Another Map
 
 ```julia
-celesteDir = get(Ahorn.config, "celeste_dir", "")
-m = loadMap(joinpath(celesteDir, "Content", "Maps", "4-GoldenRidge.bin"))
+m = loadMap(AbsolutePathToYour.bin)
 roomName = "lvl_a-00"
 room = getRoomByName(m, roomName)
 push!(loadedState.map.rooms, room)
