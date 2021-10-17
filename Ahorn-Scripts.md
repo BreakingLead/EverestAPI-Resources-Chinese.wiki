@@ -221,8 +221,9 @@ pwd() # Pring Working Directory
 
 ### Load and Save a Map
 ```julia
-map = loadMap("filePath")
-encodeMap(map, "filePath")
+side = loadSide("filePath")
+map = side.map
+encodeSide(side, "filePath")
 ```
 
 ### Iterate through all map files in the current folder
