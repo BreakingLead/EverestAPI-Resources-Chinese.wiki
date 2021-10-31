@@ -562,4 +562,9 @@ Use [Reflection](#private-methods), [`DynData`](#private-fields--properties), or
 Tuple types are convenient ways to group multiple pieces of data in a simple, lightweight structure.  
 **This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
 
+### `DynamicData` on `struct` with getters
+Creating a `DynamicData` instance with a struct containing getters/properties will throw a `System.InvalidProgramException` on mono, this might be a [MonoMod bug](https://github.com/MonoMod/MonoMod/issues/84).
+
+Before it gets fixed, you need to use reflections to access the members.
+
 Just Don't Use Them:tm:
