@@ -114,7 +114,7 @@ Make sure to select all those references, right-click > "Properties" and set "Co
 <h5>IMPORTANT</h5>
 <p>
 
-If you want to maintain cross-platform compatibility, make sure to only use .NET Framework system libraries from this list.
+If you want to maintain cross-platform compatibility, make sure to only use .NET Framework system libraries (dependencies, not namespaces) from this list.
 - System
 - System.Configuration
 - System.Core
