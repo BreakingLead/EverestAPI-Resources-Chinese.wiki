@@ -558,7 +558,9 @@ The `dynamic` type can be used to bypass static type checking, which is useful f
 
 Use [Reflection](#private-methods), [`DynData`](#private-fields--properties), or [`DynamicData`](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs) instead.
 
-### [Tuple Types](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples)
+### [Tuple Types](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples) (`ValueTuple`)
+*Not to be confused with [`Tuple`](https://docs.microsoft.com/en-us/dotnet/api/system.tuple).*
+
 Tuple types are convenient ways to group multiple pieces of data in a simple, lightweight structure.  
 **This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
 
