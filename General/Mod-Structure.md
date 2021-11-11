@@ -21,8 +21,6 @@
 
 # Mod Structure
 
-* * *
-
 <div>
 
 ##### PREREQUISITES
@@ -31,8 +29,6 @@
 *   Zipping software, f.e. 7zip: [Website](http://7-zip.org/)
 
 </div>
-
-* * *
 
 ## Getting started for mapping
 
@@ -73,8 +69,9 @@ You are now ready to go and you will be able to add more folders / files to `Mod
 _This page covers mod structure for code mods. To get started with code modding itself, check [Your First Code Mod](Your-First-Code-Mod)._
 
 Once you compiled your mod, you should get a DLL (often in a `bin/Debug/net452` folder or similar). In terms of mod structure, all you need to do is:
-- create a `Mods/yourmod` folder
-- have the DLL somewhere inside it
+- Create a `Mods/yourmod` folder
+- Inside that folder, create a `Code` folder
+- Place the .dll somewhere inside the `Code` folder
 - create an everest.yaml file (`Mods/yourmod/everest.yaml`) looking like this:
 ```yaml
 - Name: YourModName
@@ -82,10 +79,10 @@ Once you compiled your mod, you should get a DLL (often in a `bin/Debug/net452` 
   DLL: Code/mymod.dll
   Dependencies:
     - Name: Everest
-      Version: 1.2330.0
+      Version: 1.3000.0
 ```
 Replace:
-- 2330 with the version of Everest you're using
+- 3000 with the version of Everest you're using
 - YourModName with your mod name (it should be unique, and you should not change it once your map is published)
 - `Code/mymod.dll` with the path to your mod's DLL (for example, here, Everest would expect the DLL to be in `Mods/yourmod/Code/mymod.dll`).
 
