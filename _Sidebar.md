@@ -29,7 +29,6 @@
 
 ## Code Mods
 [**Your First Code Mod**](Your-First-Code-Mod)  
-[**Mod Structure**](Mod-Structure)  
 [**Mod Settings**](Mod-Settings)  
 [**Custom Entities**](Custom-Entities-and-Triggers)  
 [**Custom Events**](Creating-Custom-Events)  
