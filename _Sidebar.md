@@ -8,6 +8,7 @@
 [**Mod Structure**](Mod-Structure)  
 [**Debug Mode**](Debug-Mode)  
 [**Commandline Arguments**](Commandline-Arguments)   
+[**Install Issues**](Everest-Install-Issues)   
 [**Common Crashes**](common-crashes)   
 [**everest.yaml Setup**](everest.yaml-Setup)
 
