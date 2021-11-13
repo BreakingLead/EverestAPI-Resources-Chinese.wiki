@@ -52,6 +52,7 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 ## LuaCutscenes
 - [Mod Documentation](https://storage.googleapis.com/lua-cutscenes-documentation/index.html)
 - [Lua Documentation](https://www.lua.org/pil/1.html)
+- [Examples](https://github.com/Cruor/LuaCutscenes/tree/master/LuaCutscenes/Assets/LuaCutscenes/examples)
 
 ## MaxHelpingHand
 - [Entities](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Entities)
