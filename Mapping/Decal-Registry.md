@@ -16,6 +16,38 @@ Inside of a `<decal>`, you can specify as many properties as you want. While oth
 * `<smoke>`: Attributes: `inbg(bool), offsetX(float), offsetY(float)` - Makes the decal create smoke
 * `<parallax>`: Attributes: `amount(float)` - Adds parallax to the decal
 * `<depth>`: Attributes: `value(int)` - Sets the Depth of the decal, useful for making decals show up in front/behind specific objects
+
+<details>
+<summary>Click to expand Table of Depths</summary>
+
+	BGTerrain = 10000
+	BGMirrors = 9500
+	BGDecals = 9000
+	BGParticles = 8000
+	SolidsBelow = 5000
+	Below = 2000
+	NPCs = 1000
+	TheoCrystal = 100
+	Player = 0
+	Dust = -50
+	Pickups = -100
+	Seeker = -200
+	Particles = -8000
+	Above = -8500
+	Solids = -9000
+	FGTerrain = -10000
+	FGDecals = -10500
+	DreamBlocks = -11000
+	CrystalSpinners = -11500
+	PlayerDreamDashing = -12000
+	Enemy = -12500
+	FakeWalls = -13000
+	FGParticles = -50000
+	Top = -1000000
+	FormationSequences = -2000000
+
+</details>
+
 * `<animationSpeed>`: Attributes: `value(int)` - Sets the animation speed of the decal, in frames per second (default is 12)
 * `<sound>`: Attributes: `event(string)` - Makes the decal play the sound specified in the `event` attribute
 * `<bloom>`: Attributes: `offsetX(float), offsetY(float), alpha(float), radius(float)` - Adds bloom to the decal
