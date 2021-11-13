@@ -1,42 +1,51 @@
-## General
+## Meta
 [**Home**](Home)  
 [**Contributing**](Home#Contributing)  
 [**FAQ**](FAQ)  
 [**Useful Links**](Useful-Links)  
-[**Debug Mode**](Debug-Mode)  
+
+## General
 [**Mod Structure**](Mod-Structure)  
+[**Debug Mode**](Debug-Mode)  
 [**Commandline Arguments**](Commandline-Arguments)   
 [**Common Crashes**](common-crashes)   
 [**everest.yaml Setup**](everest.yaml-Setup)
 
-## Map Making 
+## Mapping
 [**Mapping FAQ**](Mapping-FAQ)  
 [**Map Metadata**](Map-Metadata)  
+[**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
+[**Overworld Customisation**](Overworld-Customisation)  
+[**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
+[**Custom Entity List**](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)  
+[**Ahorn Scripts**](Ahorn-Scripts)  
+
+## Graphics
 [**Custom Tilesets**](Custom-Tilesets)  
 [**Tileset Format Reference**](Tileset-Format-Reference)  
 [**Stylegrounds**](Adding-Stylegrounds)  
-[**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
+[**Reskinning Entities**](Reskinning-Entities)  
+[**Decal Registry**](Decal-Registry)  
 [**Chapter Complete Screen**](Chapter-Complete-Screen)  
+
+## Audio
 [**Adding Custom Audio**](Adding-Custom-Audio)  
 [**Advanced Custom Audio**](Advanced-Custom-Audio)   
-[**Overworld Customisation**](Overworld-Customisation)  
-[**Decal Registry**](Decal-Registry)  
-[**Texture Packs**](Texture-Packs)   
-[**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
-[**Reskinning Entities**](Reskinning-Entities)  
-[**Custom Entity List**](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)  
-[**Ahorn Scripts**](Ahorn-Scripts)  
 
 ## Code Mods
 [**Your First Code Mod**](Your-First-Code-Mod)  
 [**Mod Settings**](Mod-Settings)  
-[**Custom Entities**](Custom-Entities-and-Triggers)  
-[**Custom Events**](Creating-Custom-Events)  
 [**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)  
 [**Everest Events**](Everest-Events)  
+[**Understanding Input**](Understanding-Input)  
+
+## Code Additions
+[**Custom Entities**](Custom-Entities-and-Triggers)  
+[**Custom Events**](Creating-Custom-Events)  
 [**Adding Sprites**](Adding-Sprites)  
 [**Adding Preexisting Audio**](Audio-ID-Dump)  
+
+## References
 [**Dialogue Reference**](Character-Dialogues)  
 [**TextMenu Reference**](TextMenu-Reference)  
 [**Monocle Reference**](Monocle-Reference)  
-[**Understanding Input**](Understanding-Input)  
