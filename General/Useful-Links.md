@@ -1,16 +1,13 @@
-## Community
-
----
-
-### [Discord](https://discord.gg/6qjaePQ)
+### [Celeste Discord](https://discord.gg/6qjaePQ)
 [![https://discord.gg/6qjaePQ](https://raw.githubusercontent.com/EverestAPI/Everest/dev/github/invite.png)](https://discord.gg/6qjaePQ)
+Ask for advice, get help with issues, show your stuff off, or just hang out.
 
 ## Modding
 
 ---
 
-### [Everest (Mod Loader and API)](https://everestapi.github.io/)
-You need to install this to get any mods to work.  
+## [Olympus](https://everestapi.github.io/)
+Celeste modders swiss army knife - you'll need this to install Everest (the mod loader) and Ahorn (the map editor).
 Make sure to read the website for a feature list and instructions.
 
 ---
@@ -21,8 +18,8 @@ Ping 0x0ade#1584 in the Discord server if you want to get something promoted on 
 
 ---
 
-### [List of all Mods on GameBanana](https://gamebanana.com/games/6460)
-Use the 1-click installer button if you're using Olympus to install Everest and mods.  
+### [Celeste GameBanana](https://gamebanana.com/games/6460)
+The communitys mod platform. Use the 1-click installer button if you're using Olympus to install mods.  
 Olympus (formerly "the Everest installer") will auto-download and verify the .zip for you.
 
 ---
@@ -33,9 +30,20 @@ Search through it to figure out which helper to use to get a certain feature.
 
 ---
 
-### [Modding Tutorials](https://github.com/EverestAPI/Resources/wiki#tutorials)
-If you want to create your own mods or maps, read them.  
-The mod structure tutorial applies to non-code-mods as well!
+### [Everest Wiki](https://github.com/EverestAPI/Resources/wiki)
+You're here right now! This is a great resource for documentation and info on everything modding related.
+
+---
+
+### Mapping Tutorials and Guides
+
+[Holly's Mapsterclasses](https://youtube.com/playlist?list=PLErPMvePYJWlg1z2O208ZL12q3HtkmTCJ)
+
+Great information on how to design good maps.
+
+[iamdadbods Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
+
+Basic video guides to Ahorn functionality. Information these may be out of data, it is recommended to look through the Wiki first.
 
 ---
 
@@ -46,26 +54,6 @@ They're ordered in the same way as the game graphics.
 
 ### [Community Asset Drive](https://drive.google.com/drive/folders/1-Bb2gaw_7Qf0ITbEC-sQDbOugUJ9h1HE?usp=sharing)
 A database of community made tilesets, decals, stylegrounds, etc. Make sure to give credit where appropriate.
-
----
-
-
-
-## Mapping
-
----
-
-### [List of all maps on GameBanana](https://gamebanana.com/maps/games/6460)
-Note for Windows users: Use the 1-click installer button after installing Everest.  
-The Everest installer will auto-download and verify the .zip for you.
-
----
-
-### Ahorn for Windows
-Available on [Discord](https://discord.gg/6qjaePQ).
-
-Note for Windows 7 users: You'll need to install this update and the "easy fix" further down that page.  
-https://support.microsoft.com/en-us/help/3140245/update-to-enable-tls-1-1-and-tls-1-2-as-a-default-secure-protocols-in
 
 ---
 
