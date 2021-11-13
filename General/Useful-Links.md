@@ -32,13 +32,13 @@ You're here right now! This is a great resource for documentation and info on ev
 
 ---
 
-### Mapping Tutorials and Guides
+## Mapping Tutorials and Guides
 
-[Holly's Mapsterclasses](https://youtube.com/playlist?list=PLErPMvePYJWlg1z2O208ZL12q3HtkmTCJ)
+### [Holly's Mapsterclasses](https://youtube.com/playlist?list=PLErPMvePYJWlg1z2O208ZL12q3HtkmTCJ)
 
 Great information on how to design good maps.
 
-[iamdadbods Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
+### [iamdadbods Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
 
 Basic video guides to Ahorn functionality. Information these may be out of data, it is recommended to look through the Wiki first.
 
