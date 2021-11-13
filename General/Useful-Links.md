@@ -32,24 +32,14 @@ Search through it to figure out which helper to use to get a certain feature.
 **Read the Ahorn README on GitHub!**  
 Ahorn itself doesn't add any features to Celeste.  
 If you want something entirely new, go write a code mod for Everest.
-If you have issues with installing Ahorn, [check this page](Ahorn-Installation-Help).
-
-_Also useful:_
-- [Maple (Ahorn's backbone)](https://github.com/CelestialCartographers/Maple)
 
 ### [Holly's Mapsterclasses](https://youtube.com/playlist?list=PLErPMvePYJWlg1z2O208ZL12q3HtkmTCJ)
-
 Great information on how to design good maps.
 
 ### [iamdadbods Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
-
 Basic video guides to Ahorn functionality. Information these may be out of data, it is recommended to look through the Wiki first.
 
-
-
-
-
-
+### [Maple (Ahorn's Backbone)](https://github.com/CelestialCartographers/Maple)
 
 
 ## Graphics
