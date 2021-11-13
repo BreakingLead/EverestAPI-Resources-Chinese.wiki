@@ -16,7 +16,7 @@ Celeste modders swiss army knife - you'll need this to install Everest (the mod 
 Make sure to read the website for a feature list and instructions.
 
 ### [Celeste GameBanana](https://gamebanana.com/games/6460)
-The communitys mod platform. Use the 1-click installer button if you're using Olympus to install mods.  
+The community's mod platform. Use the 1-click installer button if you're using Olympus to install mods.  
 Olympus (formerly "the Everest installer") will auto-download and verify the .zip for you.
 
 ### [Everest Wiki](https://github.com/EverestAPI/Resources/wiki)
@@ -36,7 +36,7 @@ If you want something entirely new, go write a code mod for Everest.
 ### [Holly's Mapsterclasses](https://youtube.com/playlist?list=PLErPMvePYJWlg1z2O208ZL12q3HtkmTCJ)
 Great information on how to design good maps.
 
-### [iamdadbods Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
+### [iamdadbod's Ahorn Tutorials](https://youtube.com/playlist?list=PLBP5_qAilzbjr7DGxatTQbPfftY3LiVA4)
 Basic video guides to Ahorn functionality. Information these may be out of data, it is recommended to look through the Wiki first.
 
 ### [Maple (Ahorn's Backbone)](https://github.com/CelestialCartographers/Maple)
