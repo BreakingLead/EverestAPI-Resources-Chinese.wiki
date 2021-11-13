@@ -1,10 +1,7 @@
-### [Celeste Discord](https://discord.gg/6qjaePQ)
+## [Celeste Discord](https://discord.gg/6qjaePQ)
 [![https://discord.gg/6qjaePQ](https://raw.githubusercontent.com/EverestAPI/Everest/dev/github/invite.png)](https://discord.gg/6qjaePQ)
+
 Ask for advice, get help with issues, show your stuff off, or just hang out.
-
-## Modding
-
----
 
 ## [Olympus](https://everestapi.github.io/)
 Celeste modders swiss army knife - you'll need this to install Everest (the mod loader) and Ahorn (the map editor).
@@ -14,7 +11,7 @@ Make sure to read the website for a feature list and instructions.
 
 ### [Everest Twitter Account](https://twitter.com/EverestAPI)
 Make sure to follow it to stay up-to-date on modding-related news.  
-Ping 0x0ade#1584 in the Discord server if you want to get something promoted on there.
+Ping 0x0ade#1584, Flagpole1up#3457, or Lilium#0864 in the Discord server if you want to get something promoted on there.
 
 ---
 
