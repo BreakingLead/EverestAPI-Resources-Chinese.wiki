@@ -40,7 +40,7 @@ But you will need to get a folder structure for your mod as soon as:
 
 To do that:
 - create a directory named after your mod in the Mods folder, for example `Mods/yourmod`
-- drop your map inside it, in `Mods/yourmod/Maps/yournickname/campaignname/1-yourmap.bin`
+- drop your map inside it, in `Mods/yourmodname/Maps/yournickname/campaignname/1-yourmap.bin`
   - a "campaign" is a group of maps in chapter select. For example, vanilla Celeste is a campaign with 11 chapters (counting Prologue and Epilogue).
   - the `1-` prefix in the bin name will be useful if you want to make a campaign with multiple chapters.
 - create the `Mods/yourmod/Dialog` directory (:warning: not Dialogue) and create a file named English.txt in it. Add those lines to it:
@@ -52,15 +52,15 @@ Now, your map should show up in-game in its own category, and have the name you 
 
 ![hide file extensions](https://cdn.discordapp.com/attachments/445236692136230943/709705613692895302/windows_10_file_name_extensions_checkbox.png)
 
-- create an everest.yaml file at `Mods/yourmod/everest.yaml`. Here is how it should look like:
+- create an everest.yaml file at `Mods/yourmodname/everest.yaml`. Here is how it should look like:
 ```yaml
 - Name: YourModName
   Version: 1.0.0
   Dependencies:
     - Name: Everest
-      Version: 1.2330.0
+      Version: 1.3000.0
 ```
-Replace 2330 with the version of Everest you're using, and YourModName with your mod name (it should be unique, and you should not change it once your map is published).
+Replace 3000 with the version of Everest you're using, and YourModName with your mod name (it should be unique, and you should not change it once your map is published).
 
 You are now ready to go and you will be able to add more folders / files to `Mods/yourmod` when you will need to!
 
@@ -69,10 +69,10 @@ You are now ready to go and you will be able to add more folders / files to `Mod
 _This page covers mod structure for code mods. To get started with code modding itself, check [Your First Code Mod](Your-First-Code-Mod)._
 
 Once you compiled your mod, you should get a DLL (often in a `bin/Debug/net452` folder or similar). In terms of mod structure, all you need to do is:
-- Create a `Mods/yourmod` folder
+- Create a `Mods/yourmodname` folder
 - Inside that folder, create a `Code` folder
 - Place the .dll somewhere inside the `Code` folder
-- create an everest.yaml file (`Mods/yourmod/everest.yaml`) looking like this:
+- create an everest.yaml file (`Mods/yourmodname/everest.yaml`) looking like this:
 ```yaml
 - Name: YourModName
   Version: 1.0.0
@@ -98,13 +98,13 @@ So, if a mod depends on YourMod 1.3:
 
 ### Adding More Maps
 
-**If you want to make another chapter for your campaign**, just save the map bin in `Mods/yourmodname/Maps/yourname/yourcampaignname` next to your existing chapter. They will appear next to each other in chapter select.
+**If you want to make another chapter for your campaign**, just save the map bin in `Mods/yourmodname/Maps/yournickname/yourcampaignname` next to your existing chapter. They will appear next to each other in chapter select.
 
 **If you want to make a B-Side or C-Side for `1-mymap.bin`**, save the map bin next to it, and name it `1-mymap-B.bin` or `1-mymap-C.bin`.
 
 ### Adding Dialogue
 
-To add dialogue, just edit `Mods/yourmod/Dialog/English.txt` and add more lines to it:
+To add dialogue, just edit `Mods/yourmodname/Dialog/English.txt` and add more lines to it:
 ```
 yourname_campaignname_dialogid=
 	[MADELINE left normal]
@@ -119,13 +119,13 @@ For a reference for adding custom portraits, see [here](Custom-Portraits)
 
 ### Adding Graphics
 
-All custom graphics go to `Mods/yourmod/Graphics`. For example,
-- if you want to add decals, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/decals/yourmodname/campaignname/decal.png`. The decal's dimensions should be multiples of 16.
-- if you want to add stylegrounds, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/bgs/yourmodname/campaignname/bg.png`
-- to add Everest custom NPC textures, drop the frames in `Mods/yourmod/Graphics/Atlases/Gameplay/characters/yourmodname/campaignname/animXX.png` then use `yourmodname/campaignname/anim` in the NPC's properties.
-- to add a custom icon to your map, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/yourmodname/campaignname/mymapicon.png` and set the "title banner icon" to `areas/yourmodname/campaignname/mymapicon` in your map's metadata in Ahorn.
+All custom graphics go to `Mods/yourmodname/Graphics`. For example,
+- if you want to add decals, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/decals/yournickname/yourcampaignname/decal.png`. The decal's dimensions should be multiples of 16.
+- if you want to add stylegrounds, drop them in `Mods/yourmod/Graphics/Atlases/Gameplay/bgs/yournickname/yourcampaignname/bg.png`
+- to add Everest custom NPC textures, drop the frames in `Mods/yourmod/Graphics/Atlases/Gameplay/characters/yournickname/yourcampaignname/animXX.png` then use `yournickname/yourcampaignname/anim` in the NPC's properties.
+- to add a custom icon to your map, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/yournickname/yourcampaignname/mymapicon.png` and set the "title banner icon" to `areas/yournickname/yourcampaignname/mymapicon` in your map's metadata in Ahorn.
 
-**You should always have your mod name and campaign name in the path to prevent conflicts.**
+**You should always have your nickname and campaign name in the path to prevent conflicts.**
 
 If you are code modding, you can access those textures in code as well: check [Adding Sprites](Adding-Sprites) for more details.
 
@@ -133,13 +133,13 @@ If you are code modding, you can access those textures in code as well: check [A
 
 _Check the [Audio: How Tos](Adding-Custom-Audio) to learn how to make a custom bank file._
 
-Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` directory: `Mods/yourmod/Audio/yourmodname_campaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Ahorn, or in code mods.
+Once you built a bank with your custom audio, drop the .bank and .guids.txt file to the `Mods/yourmod/Audio` directory: `Mods/yourmod/Audio/yournickname_yourcampaignname.bank` and `.guids.txt`. Everest will load the bank, and you will be able to use events in it as background music in Ahorn, or in code mods.
 
 ### Adding Custom Tutorial Ghosts
 
 You can record a tutorial with, for example, [Kayden's Commands](https://gamebanana.com/gamefiles/10271). Open the debug console, type `start_rec`, do the action to record, then type `stop_rec`. You'll find the result in `Content/Tutorials/CustomPlaybacks/latestCustomRecording.bin`.
 
-Move this file to `Mods/yourmod/Tutorials/yourname/campaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yourname/campaignname/tutorial`. The ghost will now replay the action you recorded!
+Move this file to `Mods/yourmod/Tutorials/yournickname/yourcampaignname/tutorial.bin`. Then, place a "player playback" and set its tutorial to `yournickname/yourcampaignname/tutorial`. The ghost will now replay the action you recorded!
 
 ## Using Helper Mods
 
