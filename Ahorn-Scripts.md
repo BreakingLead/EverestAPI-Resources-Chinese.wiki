@@ -2,6 +2,7 @@
 
 # Table of Contents
 
+* [Enabling the Debug Console](#enabling-the-debug-console)
 * [Directories and Assets](#directories-and-assets)
   * [Change Map Package Name](#change-map-package-name)
   * [Change the Directory of all BG Decals](#change-the-directory-of-all-decals)
