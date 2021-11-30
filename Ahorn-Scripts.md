@@ -20,6 +20,9 @@
   * [Print Rooms List](#print-rooms-list)
 * [Using the Julia Terminal](#_-the-julia-terminal)
 
+## Enabling the Debug console
+By default you will not be able to open the debug console. To enable it open ahorn and go to `Edit -> Settings -> Debug`, and check `Debug menu dropdown`. A debug dropdown will become available, with opening the console being one of its options.
+
 ## Directories and Assets
 
 ### Change Map Package Name
