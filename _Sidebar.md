@@ -28,6 +28,7 @@
 [**Reskinning Entities**](Reskinning-Entities)  
 [**Decal Registry**](Decal-Registry)  
 [**Chapter Complete Screen**](Chapter-Complete-Screen)  
+[**Custom Portraits**](Custom-Portraits)  
 
 ## Audio
 [**Adding Custom Audio**](Adding-Custom-Audio)  
