@@ -77,13 +77,13 @@ The red channel controls the horizontal offset of the reflection, and the green 
 ### Applying properties to multiple decals at once
 If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
 
-* Using `/` at the of the `path` attribute will select every decal that is located in the specified directory. Example:
+* Using `/` at the end of the `path` attribute will select every decal that is located in the specified directory. Example:
   ```xml
   <decal path="catapillie/clouds/">
   ```
   This will affect: `catapillie/clouds/big`, `catapillie/clouds/small`, etc... But will not affect: `catapillie/clouds/blue/big`, etc...
 
-* Using `*` at the of the `path` attribute will select every decal whose path starts with the specified one, only if they are located in the same directory. Example:
+* Using `*` at the end of the `path` attribute will select every decal whose path starts with the specified one, only if they are located in the same directory. Example:
   ```xml
   <decal path="catapillie/cloud*">
   ```
