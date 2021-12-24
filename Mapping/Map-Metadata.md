@@ -150,7 +150,7 @@ Use a tool like the Rectangle Select tool to get rid of the _floating selection 
 
 ## Interlude Chapters
 
-Interlude chapters are typically chapters that lack collectibles and significant gameplay, like Prologue and Epilogue in vanilla. By checking the `Interlude` box in Ahorn, the chapters name will be centered and the `Chapter x` removed from the banner, collectibles and deaths will not appear on the chapter card, and the chapter will not show in the journal or as a datapoint on the file select cards.
+Interlude chapters are typically chapters that lack collectibles and significant gameplay, like Prologue and Epilogue in vanilla. By checking the `Interlude` box in Ahorn, the chapters name will be centered vertically and the `Chapter x` removed from the banner, collectibles and deaths will not appear on the chapter card, and the chapter will not show in the journal or as a datapoint on the file select cards. Toggling this setting also breaks B- and C-Sides for the chapter. 
 
 # In-Game
 
