@@ -55,7 +55,7 @@ end
 ### Copy Stylegrounds
 
 ```julia
-m = loadMap(AbsolutePathToYour.bin)
+m = loadMap("AbsolutePathToYour.bin")
 fg = deepcopy(m.style.foregrounds)
 bg = deepcopy(m.style.backgrounds)
 append!(loadedState.map.style.foregrounds, fg)
@@ -145,7 +145,7 @@ end
 ### Copy a Room from Another Map
 
 ```julia
-m = loadMap(AbsolutePathToYour.bin)
+m = loadMap("AbsolutePathToYour.bin")
 roomName = "lvl_a-00"
 room = getRoomByName(m, roomName)
 push!(loadedState.map.rooms, room)
