@@ -8,4 +8,4 @@ If you want an example of a "texture pack" of sorts, take a look at [Simpleste](
 
 **Please note that this will affect vanilla levels as well.** This is _not_ what you want if you need custom graphics specifically for your map.
 
-_(By the way, if you want to replace Madeline with some other character, you will need 817 sprites. No wonder there are not many texture packs out there doing that.)_
+_(By the way, if you want to replace Madeline with some other character, you will need 817 sprites. If you do decide to attempt this, you can use the [SkinMod Checklist](https://docs.google.com/spreadsheets/d/1yQpj05TaNuI5rfxF4zCfg8Z9oX_XzihGwm94D2t5ZkE) to track your progress.)_
