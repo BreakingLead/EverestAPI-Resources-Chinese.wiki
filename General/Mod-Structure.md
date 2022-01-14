@@ -52,7 +52,7 @@ Now, your map should show up in-game in its own category, and have the name you 
 
 ![hide file extensions](https://cdn.discordapp.com/attachments/445236692136230943/709705613692895302/windows_10_file_name_extensions_checkbox.png)
 
-- create an everest.yaml file at `Mods/yourmodname/everest.yaml`. Here is how it should look like:
+- create an [everest.yaml](everest.yaml-Setup) file at `Mods/yourmodname/everest.yaml`. Here is how it should look like:
 ```yaml
 - Name: YourModName
   Version: 1.0.0
@@ -72,7 +72,7 @@ Once you compiled your mod, you should get a DLL (often in a `bin/Debug/net452` 
 - Create a `Mods/yourmodname` folder
 - Inside that folder, create a `Code` folder
 - Place the .dll somewhere inside the `Code` folder
-- create an everest.yaml file (`Mods/yourmodname/everest.yaml`) looking like this:
+- create an [everest.yaml](everest.yaml-Setup) file (`Mods/yourmodname/everest.yaml`) looking like this:
 ```yaml
 - Name: YourModName
   Version: 1.0.0
