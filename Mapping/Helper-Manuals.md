@@ -33,9 +33,6 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Entities](https://github.com/EverestAPI/ModResources/wiki/Contort-Entities)
 - [Triggers](https://github.com/EverestAPI/ModResources/wiki/Contort-Triggers)
 
-## ExtendedVariantMode
-- [Documentation for mappers](https://github.com/max4805/Everest-ExtendedVariants/blob/master/ExtendedVariantMode/README-Mappers.txt)
-
 ## FactoryHelper
 - [Documentation](https://github.com/acsBenceTamas/Kayden-Fox-Celeste-Mods/blob/master/FactoryHelper/Readme.md)
 
