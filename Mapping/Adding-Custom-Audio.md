@@ -3,6 +3,7 @@
 *   [Setting Yourself Up](#setting-yourself-up)
 *   [Creating Banks](#creating-banks)
 *   [Custom Sounds](#custom-sounds)
+*   [Overwriting Vanilla Events](#overwriting-vanilla-events)
 
 ## Setting Yourself Up
 
