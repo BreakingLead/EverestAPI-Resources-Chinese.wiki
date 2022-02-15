@@ -268,7 +268,9 @@ One thing to note is that once you edit the seek speed of a particular ``progres
 
 ## Adding Cassette Music
 
-ℹ️ This guide was not intended to be used as a wiki tutorial and is thus less in-depth than the others on this page; a more rigorous guide is being worked on but is not yet complete (due to the monster that is cassette music). If you get stuck at any point, don't hesitate to ask for help in the Celeste Discord, and feel free to ping or DM caeyo#0477 if you aren't getting satisfactory answers.
+:information_source:  This guide was not intended to be used as a wiki tutorial and is thus less in-depth than the others on this page; a more rigorous guide is being worked on but is not yet complete (due to the monster that is cassette music). If you get stuck at any point, don't hesitate to ask for help in the Celeste Discord, and feel free to ping or DM caeyo#0477 if you aren't getting satisfactory answers.
+
+:information_source: A script that can be imported into FMOD Studio to automate some of this process is available [here](https://gist.github.com/SomeoneSom/51860a3ff472d52d5142662fcca8d891).
 
 1. Find the bpm of the song you will be using (vanilla songs are 90bpm)
 
