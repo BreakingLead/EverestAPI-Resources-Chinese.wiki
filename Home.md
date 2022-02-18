@@ -11,6 +11,8 @@ Make sure to **check out the sidebar on the right** for a list of community-writ
 
 If you run into issues while playing with Everest, make sure to read the [Common Crashes](common-crashes) page to see if a fix has been provided.
 
+If you're having trouble *installing* Everest, check the [Install Issues](Everest-Install-Issues) page instead.
+
 ## The Essentials:
 - [Frequently Asked Questions](FAQ).
 - [How to use mods on PC](https://everestapi.github.io/#installing-everest).
