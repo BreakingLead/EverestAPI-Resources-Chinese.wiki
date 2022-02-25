@@ -58,6 +58,9 @@ If a link is missing/broken, **Do Not Bother the Mod Author**. Either add/update
 - [Effects](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Customisable-Stylegrounds)
 - [Extra Features](https://github.com/EverestAPI/ModResources/wiki/Helping-Hand-Extra-Features)
 
+## PrismaticHelper
+- [Documentation](https://github.com/l-Luna/PrismaticHelper/blob/master/DOCUMENTATION.md)
+
 ## SkinModHelper
 - [Documentation](https://github.com/bigkahuna443/SkinModHelper/blob/master/README.md)
 
