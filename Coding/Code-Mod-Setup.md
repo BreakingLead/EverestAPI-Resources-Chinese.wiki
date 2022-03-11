@@ -8,9 +8,7 @@
   * [On.Celeste hooks](#onceleste-hooks)
   * [IL.Celeste hooks](#ilceleste-hooks)
   * [Hooking coroutines](#hooking-coroutines)
-* [Accessing private fields or methods](#accessing-private-fields-or-methods)
-  * [Private fields / properties](#private-fields--properties)
-  * [Private methods](#private-methods)
+* [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
 * [Things not to do](#things-not-to-do)
 
 
@@ -501,41 +499,32 @@ dashCoroutineHook.Dispose();
 
 Note that building an IL hook manually is also useful to hook orig_* methods and other methods that are not made available through `IL.Celeste.*`.
 
-## Accessing private fields or methods
+## Accessing private fields/properties/methods
 
-### Private fields / properties
-
-In order to access a private field or property in a class, you can use [DynData](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynData.cs). For that, build a DynData object, passing it the object you want the access the fields of:
+In order to access a private field/property/method in a class, you can use [DynamicData](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs). For that, create or retrieve the cached DynamicData object, passing it the object you want the access the fields of:
 ```cs
-DynData<StrawberrySeed> strawberrySeedData = new DynData<StrawberrySeed>(someStrawberrySeedObject);
-```
-You can also omit the `someStrawberrySeedObject` parameter if you want to access a static field/property.
+DynamicData strawberrySeedData = new DynamicData(someStrawberrySeedObject);
 
-After doing that, you can access and set the fields you want on `someStrawberrySeedObject` by doing this:
+// For performance, it is recommended to use DynamicData.For() to create the dynamicData once, and reuse it each time it is required.
+DynamicData strawberrySeedData = DynamicData.For(someStrawberrySeedObject);
+```
+if you just want to access a static field/property/mehtod
+```cs
+DynamicData inputData = new DynamicData(typeof(Input));
+```
+
+After doing that, you can access and set the fields/properties you want on `someStrawberrySeedObject` by doing this:
 ```cs
 Sprite vanillaSprite = strawberrySeedData.Get<Sprite>("sprite"); // gets someStrawberrySeedObject.sprite
-strawberrySeedData["sprite"] = modSprite;    // changes someStrawberrySeedObject.sprite
-selfStrawberrySeed.Set("sprite", modSprite); // same
+strawberrySeedData.Set("sprite", modSprite);    // changes someStrawberrySeedObject.sprite
 ```
-
-DynData can also be used to **"attach" data to any object**. This is done by simply writing to a field that doesn't actually exist in the object (`strawberrySeedData["nonExistentField"] = 42`). You can then get this field back with `strawberrySeedData.Get<int>("nonExistentField")`. This can be used, for example, to save some data in a hook on an entity, and get it back later when the hook is executed again / in another hook.
-
-### Private methods
-
-In order to call a private method, you'll have to get a reference to it (this is referred to as "reflection"):
+Invoke private mehtods
 ```cs
-private static MethodInfo strawberryOnDash = typeof(Strawberry).GetMethod("OnDash", BindingFlags.Instance | BindingFlags.NonPublic);
-```
-The "Instance" flag means the method is not static, and should be replaced with "Static" if this is not the case.
-
-**For performance, it is recommended to get the `MethodInfo` once, and reuse it each time it is required**. Putting it as a static field in a class is a way to do this.
-
-To invoke the method, use:
-```cs
-strawberryOnDash.Invoke(this, new object[] { dir });
+strawberrySeedData.Invoke("OnGainLeader");
+strawberrySeedData.Invoke("OnPlayer", player);
 ```
 
-This is equivalent to calling `this.OnDash(dir)`.
+DynamicData can also be used to **"attach" data to any object**. This is done by simply writing to a field that doesn't actually exist in the object `strawberrySeedData.Set("nonExistentField", 42)`. You can then get this field back with `strawberrySeedData.Get<int>("nonExistentField")`. This can be used, for example, to save some data in a hook on an entity, and get it back later when the hook is executed again / in another hook.
 
 ## Things not to do
 These are some code features and techniques that may seem useful for code mods, but that can cause various issues if used (usually related to cross-platform compatibility).
