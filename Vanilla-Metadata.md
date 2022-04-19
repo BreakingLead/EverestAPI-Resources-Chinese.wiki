@@ -23,6 +23,7 @@ Modes:
 * [Prologue](#prologue)
 * [Forsaken City](#forsaken-city)
 * [Old Site](#old-site)
+* [Celestial Resort](#celestial-resort)
 
 </details>
 
@@ -308,4 +309,111 @@ CompleteScreen:
         Position: [ -108.0, -680.0 ]
         Scroll: [ 0.15 ]
         Scale: 2
+```
+
+# Celestial Resort
+```yaml
+Icon: areas/resort
+Interlude: false
+# CassetteCheckpointIndex: 2 # specific to the map, automatically determined by Everest
+TitleBaseColor: b93c27
+TitleAccentColor: ffdd42
+TitleTextColor: ffffff
+IntroType: WalkInRight
+Dreaming: false
+ColorGrade: none
+Wipe: Celeste.KeyDoorWipe
+DarknessAlpha: 0.15
+BloomBase: 0.0
+BloomStrength: 1.0
+Jumpthru: wood # not necessary for custom maps
+CassetteNoteColor: eed933
+CassetteSong: event:/music/cassette/03_resort
+Modes:
+  - AudioState:
+      Music: event:/music/lvl3/intro
+      Ambience: event:/env/amb/03_exterior
+    Inventory: Default
+    SeekerSlowdown: false
+  - AudioState: # B side
+      Music: event:/music/remix/03_resort
+      Ambience: event:/env/amb/03_exterior
+    Inventory: Default
+    HeartIsEnd: true
+    SeekerSlowdown: false
+  - AudioState: # B side
+      Music: event:/music/remix/03_resort
+      Ambience: event:/env/amb/03_exterior
+    Inventory: Default
+    HeartIsEnd: true
+    SeekerSlowdown: false
+Mountain:
+    Idle:
+        Position: [ 5.961, 8.823, 5.058 ]
+        Target: [ 5.061, 7.757, 3.626 ]
+    Select:
+        Position: [ 4.294, 6.633, 5.193 ]
+        Target: [ 5.027, 6.828, 3.343 ]
+    Zoom:
+        Position: [ 5.200, 6.650, 2.595 ]
+        Target: [ 5.007, 6.391, 0.621 ]
+    Cursor: [ 4.993515, 6.881229, 1.536384 ]
+    State: 1
+CompleteScreen:
+    Atlas: "CelestialResort"
+    Start: [ 0.0, 1050.0 ]
+    Center: [ 0.0, 250.0 ]
+    Title:
+        ASide: 'AREACOMPLETE_NORMAL'
+        BSide: 'AREACOMPLETE_BSIDE'
+        CSide: 'AREACOMPLETE_CSIDE'
+        FullClear: 'AREACOMPLETE_NORMAL_FULLCLEAR'
+    Layers:
+      - Type: "layer"
+        Images: [ "00" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.0 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "00b" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.02 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "01" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.04 ]
+      - Type: "layer"
+        Images: [ "02" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.06 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "03" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.04 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "04a" ]
+        Position: [ -68.0, -64.0 ]
+        Scroll: [ 0.08 ]
+      - Type: "layer"
+        Images: [ "04b" ]
+        Position: [ -68.0, -64.0 ]
+        Scroll: [ 0.08 ]
+      - Type: "layer"
+        Images: [ "05a" ]
+        Position: [ -78.0, 0.0 ]
+        Scroll: [ 0.09 ]
+      - Type: "layer"
+        Images: [ "05b" ]
+        Position: [ -78.0, 0.0 ]
+        Scroll: [ 0.09 ]
+      - Type: "layer"
+        Images: [ "06" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.10 ]
+        Scale: 2
+      - Type: "ui"
+        ScrollX: [ 0.2 ]
 ```
