@@ -28,6 +28,7 @@ Modes:
 * [Mirror Temple](#mirror-temple)
 * [Reflection](#reflection)
 * [The Summit](#the-summit)
+* [Epilogue](#epilogue)
 
 </details>
 
@@ -996,4 +997,40 @@ CompleteScreen:
         Speed: [ -50.0, 0.0 ]
         Alpha: 0.7
         Scale: 2
+```
+
+# Epilogue
+```yaml
+Icon: areas/intro
+Interlude: true
+TitleBaseColor: 383838
+TitleAccentColor: 50afae
+TitleTextColor: ffffff
+IntroType: WalkInLeft
+Dreaming: false
+ColorGrade: none
+Wipe: Celeste.CurtainWipe
+DarknessAlpha: 0.05
+BloomBase: 0.0
+BloomStrength: 1.0
+Jumpthru: wood # not necessary for custom maps
+Modes:
+  - AudioState:
+      Music: event:/music/lvl8/main
+      Ambience: event:/env/amb/00_prologue
+    Inventory: TheSummit
+    SeekerSlowdown: false
+Mountain:
+    Idle:
+        Position: [ -1.234, 0.677, 7.598 ]
+        Target: [ -0.221, 0.734, 5.875 ]
+    Select:
+        Position: [ -1.234, 0.677, 7.598 ]
+        Target: [ 0.010, 0.694, 6.032 ]
+    Zoom:
+        Position: [ -1.104, 0.661, 7.292 ]
+        Target: [ -0.324, 0.565, 5.452 ]
+    Cursor: [ -0.880595, 0.8781773, 6.77277 ]
+    State: 0
+    ShowCore: false
 ```
