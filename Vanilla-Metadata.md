@@ -22,6 +22,7 @@ Modes:
 
 * [Prologue](#prologue)
 * [Forsaken City](#forsaken-city)
+* [Old Site](#old-site)
 
 </details>
 
@@ -191,5 +192,120 @@ CompleteScreen:
         Images: [ "11" ]
         Position: [ -800.0, -520.0 ]
         Scroll: [ 0.14 ]
+        Scale: 2
+```
+
+# Old Site
+```yaml
+Icon: areas/oldsite
+Interlude: false
+# CassetteCheckpointIndex: 0 # specific to the map, automatically determined by Everest
+TitleBaseColor: 247f35
+TitleAccentColor: e4ef69
+TitleTextColor: ffffff
+IntroType: WakeUp
+Dreaming: true
+ColorGrade: oldsite
+Wipe: Celeste.DreamWipe
+DarknessAlpha: 0.15
+BloomBase: 0.5
+BloomStrength: 1.0
+Jumpthru: wood # not necessary for custom maps
+CassetteNoteColor: 33eea2
+CassetteSong: event:/music/cassette/02_old_site
+Modes:
+  - AudioState:
+      Music: event:/music/lvl2/beginning
+      Ambience: event:/env/amb/02_dream
+    Inventory: OldSite
+    SeekerSlowdown: false
+  - AudioState: # B side
+      Music: event:/music/remix/02_old_site
+      Ambience: event:/env/amb/02_dream
+    Inventory: Default
+    HeartIsEnd: true
+    SeekerSlowdown: false
+  - AudioState: # C side
+      Music: event:/music/remix/02_old_site
+      Ambience: event:/env/amb/02_dream
+    Inventory: Default
+    HeartIsEnd: true
+    SeekerSlowdown: false
+Mountain:
+    Idle:
+        Position: [ -3.399, 5.614, 3.870 ]
+        Target: [ -2.240, 4.436, 2.743 ]
+    Select:
+        Position: [ -3.890, 3.903, 3.702 ]
+        Target: [ -2.037, 3.815, 2.955 ]
+    Zoom:
+        Position: [ -3.247, 4.407, 3.251 ]
+        Target: [ -1.937, 3.720, 1.904 ]
+    Cursor: [ -2.407315, 4.364232, 2.323102 ]
+    State: 0
+CompleteScreen:
+    Atlas: "OldSite"
+    Start: [ 0.0, 1050.0 ]
+    Center: [ 0.0, 250.0 ]
+    Title:
+        ASide: 'AREACOMPLETE_NORMAL'
+        BSide: 'AREACOMPLETE_BSIDE'
+        CSide: 'AREACOMPLETE_CSIDE'
+        FullClear: 'AREACOMPLETE_NORMAL_FULLCLEAR'
+    Layers:
+      - Type: "layer"
+        Images: [ "00" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.0 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "01" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.02 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "02" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.04 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "03" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.06 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "04" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.10 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "05" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.10 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "06" ]
+        Position: [ -108.0, -20.0 ]
+        Scroll: [ 0.11 ]
+      - Type: "layer"
+        Images: [ "07" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.12 ]
+        Scale: 2
+      - Type: "ui"
+        ScrollX: [ 0.2 ]
+      - Type: "layer"
+        Images: [ "08" ]
+        Position: [ -108.0, -680.0 ]
+        Scroll: [ 0.13 ]
+      - Type: "layer"
+        Images: [ "09" ]
+        Position: [ -108.0, 0.0 ]
+        Scroll: [ 0.13 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "10" ]
+        Position: [ -108.0, -680.0 ]
+        Scroll: [ 0.15 ]
         Scale: 2
 ```
