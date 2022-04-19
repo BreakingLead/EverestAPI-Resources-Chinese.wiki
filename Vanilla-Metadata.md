@@ -29,6 +29,7 @@ Modes:
 * [Reflection](#reflection)
 * [The Summit](#the-summit)
 * [Epilogue](#epilogue)
+* [Core](#core)
 
 </details>
 
@@ -1033,4 +1034,109 @@ Mountain:
     Cursor: [ -0.880595, 0.8781773, 6.77277 ]
     State: 0
     ShowCore: false
+```
+
+# Core
+```yaml
+Icon: areas/core
+Interlude: false
+# CassetteCheckpointIndex: 3 # specific to the map, automatically determined by Everest
+TitleBaseColor: 761008
+TitleAccentColor: e0201d
+TitleTextColor: ffffff
+IntroType: WalkInRight
+Dreaming: false
+ColorGrade: none
+Wipe: Celeste.HeartWipe
+DarknessAlpha: 0.05
+BloomBase: 0.0
+BloomStrength: 1.0
+Jumpthru: core # not necessary for custom maps
+CoreMode: Hot
+CassetteNoteColor: e6566a
+CassetteSong: event:/music/cassette/09_core
+Modes:
+  - AudioState:
+      Music: event:/music/lvl9/main
+      Ambience: event:/env/amb/09_main
+    IgnoreLevelAudioLayerData: true
+    Inventory: Core
+    HeartIsEnd: true
+    SeekerSlowdown: false
+  - AudioState: # B side
+      Music: event:/music/remix/09_core
+      Ambience: event:/env/amb/09_main
+    Inventory: Core
+    HeartIsEnd: true
+    SeekerSlowdown: false
+  - AudioState: # C side
+      Music: event:/music/remix/09_core
+      Ambience: event:/env/amb/09_main
+    Inventory: Core
+    HeartIsEnd: true
+    SeekerSlowdown: false
+Mountain:
+    Idle:
+        Position: [ -4.473, 7.158, 5.463 ]
+        Target: [ -3.630, 6.660, 3.719 ]
+    Select:
+        Position: [ -3.404, 6.677, 3.846 ]
+        Target: [ -2.093, 6.202, 2.413 ]
+    Zoom:
+        Position: [ -3.546, 5.962, 0.270 ]
+        Target: [ -1.596, 5.598, 0.017 ]
+    Cursor: [ -2.392866, 6.412613, 1.44175 ]
+    State: 2
+    ShowCore: true
+LoadingVignetteText: # the vignette plays the audio from the prologue intro
+    Dialog: "APP_INTRO"
+CompleteScreen:
+    Atlas: "Core"
+    Start: [ 0.0, 200.0 ]
+    Center: [ 0.0, 0.0 ]
+    Offset: [ -108.0, -110.0 ]
+    Layers:
+      - Type: "layer"
+        Images: [ "01" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.0 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "02" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.02 ]
+      - Type: "layer"
+        Images: [ "03" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.06 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "04" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.08 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "05" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.10 ]
+      - Type: "layer"
+        Images: [ "06" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.12 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "07a" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.16 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "07b" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.16 ]
+        Scale: 2
+      - Type: "layer"
+        Images: [ "07c" ]
+        Position: [ -108.0, -110.0 ]
+        Scroll: [ 0.16 ]
+        Scale: 2
 ```
