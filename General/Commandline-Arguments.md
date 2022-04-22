@@ -45,5 +45,8 @@ These can also be entered into Launch.txt (or everest-launch.txt if you're using
     
 --whitelist
     Set the mod whitelist file
+
+--blacklist
+    Set the temporary mod blacklist file (combined with blacklist.txt)
 </pre>
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
