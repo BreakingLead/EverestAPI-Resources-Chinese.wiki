@@ -14,7 +14,7 @@
 
 ## Mapping
 [**Mapping FAQ**](Mapping-FAQ)  
-[**Map Metadata**](Map-Metadata)
+[**Map Metadata**](Map-Metadata)  
 [**Vanilla Metadata Reference**](Vanilla-Metadata)  
 [**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
 [**Overworld Customisation**](Overworld-Customisation)  
