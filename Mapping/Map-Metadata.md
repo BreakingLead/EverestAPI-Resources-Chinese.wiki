@@ -3,6 +3,8 @@ Map metadata is information that defines how some level-wide characteristics sho
 
 ℹ️ Many of the simpler options are documented in Ahorn itself via tooltips, which you can view by hovering over the options name.
 
+ℹ️ The metadata for the vanilla maps is not stored like this. You can find a compilation in .meta.yaml format on the [**Vanilla Metadata**](https://github.com/EverestAPI/Resources/wiki/Vanilla-Metadata) page.
+
 # Setting up a meta.yaml file
 To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab one from the example mod. From there, navigate to your Maps folder and paste it in. Note the `mapname` part of the filename - this is how Everest knows what map it should apply the data to, and should be identical to the name for your .bin file.
 
