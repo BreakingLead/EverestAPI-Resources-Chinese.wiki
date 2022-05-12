@@ -14,7 +14,7 @@ If the particular error is not in the list, no fix is provided, or the fix does 
 ---
 <br/>
 
-## `OutOfMemoryException`
+## `System.OutOfMemoryException`
 You've got too many mods (including maps) installed, and your poor PC can't handle them all at once. Try blacklisting or uninstalling some of them.  
 * To disable a mod while Celeste is running, open the `Mod Options` menu from the main menu and select the option to `Enable or Disable Mods`.
 * If you are unable to start Celeste, go to the Mods folder next to Celeste.exe, and add the name of the zip/folder in the `blacklist.txt` file. For example, if you want Everest to skip over `CrystalValley.zip` and `Dadbod.zip`, just put those in `blacklist.txt`:
@@ -26,6 +26,29 @@ Dadbod.zip
 * To uninstall a mod, just go to the Mods folder next to Celeste.exe, and delete the mod's zip/folder.
 
 If you are out of luck or don't have much RAM, you can make Everest only load textures when they are required. _Please note this can cause issues._ For that, open `Saves/modsettings-Everest.celeste` in a text editor (f.e. Notepad) and change `LazyLoading_Yes_I_Know_This_Can_Cause_Bugs` from `false` to `true`.
+
+
+## `System.NullReferenceException`
+
+This error means that something wasn't initialised properly, and has a variety of causes.
+
+### When loading a save
+
+Currently, Viv's Helper causes Celeste to crash when you try to load into a save that's loaded into a map that's loaded (a state produced by using the Save and Quit from a map, then later disabling it).
+Either disable Viv's Helper and load the save, or reenable the mod the map is from.
+
+### When alt-tabbing to/from Celeste
+
+It seems that Celeste sometimes crashes when its resolution changes while fullscreen, which happens when switching focus.
+You can try switching to the [FNA version](https://github.com/EverestAPI/Resources/wiki/FAQ#user-content-pc) of the game fixes this due to different fullscreen behaviour.
+
+### Mentioning `at Celeste.Parallax..ctor`
+
+This is because a styleground texture is missing; make sure all required mods are installed, and if it's your map that the styleground is attached to, that it points to a valid png image file.
+
+### When leaving a room that has a Theo Crystal in it
+
+There is a vanilla crash when leaving a Theo room in directions other than rightwards; using an Extended Variants crystal instead avoids the crash.
 
 
 ## `IOException: Too Many Open Files`
