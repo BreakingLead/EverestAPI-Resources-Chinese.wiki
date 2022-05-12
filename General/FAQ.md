@@ -22,6 +22,8 @@ For more information see [this post](https://discord.com/channels/40369861544653
 >- It is built using the [Universal Windows Platform](https://docs.microsoft.com/en-us/windows/uwp/get-started/universal-application-platform-guide) and [.NET Native](https://docs.microsoft.com/en-us/dotnet/framework/net-native/net-native-and-compilation), meaning **the mod loader would have to be completely rewritten**.
 >- In short, **UWP Celeste is as locked down as the Xbox version. Neither the Celeste devs nor the Modding Community can change this**.
 
+Note that on Windows there are actually two versions of the game available, XNA and FNA, with slightly different behaviour; on Steam you can opt in to the FNA version by selecting the "opengl" beta.
+
 ### How can I backup my savedata?
 Make a copy of the `Saves` folder.  
 For the platform-specific location of this folder, look [here](https://www.pcgamingwiki.com/wiki/Celeste#Save_game_data_location).
