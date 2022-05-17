@@ -79,4 +79,4 @@ While dnSpy lets you modify Celeste's code directly, it's not really a feasible 
 Everest uses [MonoMod](https://github.com/MonoMod/MonoMod), which allows methods to be "hooked", or detoured, at runtime. If you do find something that _must_ be patched by Everest, ask for help in the `#modding_help` channel on the Discord server.
 
 ### How do I start making code mods?
-See the tutorial [here](your-first-code-mod). This page assumes an existing knowledge of the C# programming language. 
+[Set up your code mod](Code-Mod-Setup), then try [modifying vanilla code](Making-Code-Mods), making [custom entities](Custom-Entities-and-Triggers), or [writing your own cutscenes](Creating-Custom-Events). This wiki assumes an existing knowledge of the C# programming language. 

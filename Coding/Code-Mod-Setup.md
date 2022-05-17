@@ -1,32 +1,21 @@
-## Table of Contents
+# Table of Contents
 
 * [Project setup](#project-setup)
+  * [Prerequisites](#prerequisites)
+  * [Templates](#templates)
+  * [Manual Setup](#manual-setup)
 * [Module class](#module-class)
 * [Mod settings, session and save data](#mod-settings-session-and-save-data)
-* [Executing code when specific events occur](#executing-code-when-specific-events-occur)
-* [Modifying the game's code](#modifying-the-games-code)
-  * [On.Celeste hooks](#onceleste-hooks)
-  * [IL.Celeste hooks](#ilceleste-hooks)
-  * [Hooking coroutines](#hooking-coroutines)
-* [Accessing private fields/properties/methods](#accessing-private-fieldspropertiesmethods)
-* [Things not to do](#things-not-to-do)
 
 
-## Project setup
 
-----
+# Project setup
 
-<div>
-<h5>PREREQUISITES</h5>
-<p>
+## Prerequisites
 
-- Everest: [Website](https://everestapi.github.io/)
-- Visual Studio 2015 or newer. You need to have the .NET Framework 4.5.2 targeting pack installed. You can use [this vsconfig file](https://cdn.discordapp.com/attachments/445236692136230943/698269484653215844/celeste.vsconfig) and import it in Visual Studio Installer (More > Import configuration) to install the requirements.
+- Everest: https://everestapi.github.io/
+- Visual Studio 2015 or newer or another IDE with C# language support, or the cross-platform [dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). You need to have the .NET Framework >=4.5.2 targeting pack installed. In Visual Studio 2022 (latest) this will be the .NET Framework 4.6 targeting pack.
 
-MonoDevelop instructions are different.
-
-</p>
-</div>
 
 ----
 
@@ -34,21 +23,21 @@ Every Everest code mod starts out as a C# (.NET Framework) class library targeti
 
 ----
 
-<div>
-<h5>NOTE</h5>
-<p>
+## Templates
+The simplest way to set up a code mod is using a template.
+Some community created options include:
+- [CelesteMod.Templates - `swoolcock`:link:](https://github.com/swoolcock/CelesteModTemplate) (for use with the dotnet cli - `dotnet new --install CelesteMod.Templates`)
+- [Everest Code Mod Template - `coloursofnoise`:link:](https://github.com/coloursofnoise/TemplateMod)
+- [aridai's Celeste Code Mod Template - `aridai-shi`:link:](https://github.com/aridai-shi/CelesteCodeModTemplate)
 
-If you want a more traditional C# project setup, follow the [old advanced project setup instructions](https://github.com/EverestAPI/EverestAPI.github.io/blob/a789878761965db62c4f3c98f2bda58828e307a4/tutorials/firstcodemod.md#project-setup).
-
-</p>
-</div>
-
-----
+## Manual Setup
 
 This setup doesn't require NuGet or git, but if you're a Windows user, you'll need to switch to the OpenGL branch. Linux and macOS users are already using FNA. **Everest will relink your mod from FNA to XNA at runtime.**
 - In Steam, right-click the game in your library, select "Properties" and select the `opengl` "beta".
 - In itch, simply install the Celeste Windows OpenGL version.
 - Epic Games is already using FNA
+
+Note that it is not necessary to *play* on the OpenGL version to use mods, so a copy of the game files can be used solely for building mods.
 
 After the update has finished, make sure to reinstall Everest.
 
@@ -59,7 +48,7 @@ After the update has finished, make sure to reinstall Everest.
 - Select the template `Class Library` or `Class Library (.NET Framework)` (**not** `Standard`, `Core`, `Portable`, `Universal Windows`, ...).
 - Create your mod in Celeste/Mods
 
-The dialog should look like this:
+The dialog should look similar to this:
 
 ![1-newproj](https://user-images.githubusercontent.com/1200380/55094149-1a7a3f80-50b6-11e9-89bc-939573f4b578.png)
 
@@ -124,7 +113,7 @@ If you want to maintain cross-platform compatibility, make sure to only use .NET
 - System.Xml.Linq
 
 This means: Microsoft.CSharp, System.Windows.Anything, System.IO.Compression and other libraries must be removed from your references.  
-For an up-to-date list, check the [list of precompiled MonoKickstart libraries](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), as Celeste uses them for Linux / macOS.
+For an up-to-date list, check the [list of precompiled MonoKickstart libraries:link:](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), as Celeste uses them for Linux / macOS.
 
 </p>
 </div>
@@ -144,7 +133,7 @@ Your module class should look similar to the example.
 <p>
 
 This example only shows a subset of Everest's capabilities.  
-[**See `ExampleMod/ExampleModule` for more of what Everest can do.**](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
+[**See `ExampleMod/ExampleModule` for more of what Everest can do.**:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
 
 </p>
 </div>
@@ -231,7 +220,7 @@ Save data and session classes are very similar, but inherit from `EverestModuleS
 **All entries must be properties**, unless you're overriding `Load/SaveSettings`, `Read/Write/Deserialize/SerializeSaveData` and `Read/Write/Deserialize/SerializeSession` to bypass YamlDotNet's restrictions.
 
 This example only shows a subset of Everest's capabilities.  
-[**See `ExampleMod/ExampleModuleSettings` for more of what Everest can do.**](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModuleSettings.cs)
+**See the [Mod Settings](Mod-Settings) wiki page and [`ExampleMod/ExampleModuleSettings`:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModuleSettings.cs) for more of what can be done with mod settings.**
 
 </p>
 </div>
@@ -305,257 +294,3 @@ namespace Celeste.Mod.Example {
     }
 }
 ```
-
-## Executing code when specific events occur
-
-You can use Everest events to execute some actions when an event such as a new level starting, etc. happens. You'll find a full list of Everest events in [this page](Everest-Events).
-
-For example, to call the `onPlayerSpawn` method when the player spawns, use this:
-```cs
-Everest.Events.Player.OnSpawn += onPlayerSpawn;
-```
-
-## Modifying the game's code
-
-Note: `On.Celeste` and `IL.Celeste` come from `MMHOOK_Celeste.dll`, which is auto-generated by [HookGen](https://github.com/MonoMod/MonoMod/tree/master/MonoMod.RuntimeDetour.HookGen) when Everest is installed. **You need to install Everest on the OpenGL / FNA version of the game to auto-generate a working .dll**, otherwise you'll need the Windows-only and obsolete XNA Framework to even compile your mod.
-
-If you want to modify the game's behaviour, you can check the game's code with [ILSpy](https://github.com/icsharpcode/ILSpy/releases) or [dnSpy](https://github.com/0xd4d/dnSpy/releases). ILSpy gives better decompiled code, and dnSpy provides a debugger.
-
-Once you found the method you want to modify, you can use `On.Celeste` or `IL.Celeste` to do this.
-
-### `On.Celeste` hooks
-
-Those hooks allow to "replace" a method in vanilla with your own method. You can call the original method when/if you want, by using the `orig` parameter passed to the hook.
-
-For example, [Extended Variants](https://github.com/max4805/Everest-ExtendedVariants) use the following to make the game think wall-jumping is always impossible:
-```cs
-public void Load() {
-    On.Celeste.Player.WallJumpCheck += modPlayerWallJumpCheck;
-}
-
-public void Unload() {
-    On.Celeste.Player.WallJumpCheck -= modPlayerWallJumpCheck;
-}
-
-private bool modPlayerWallJumpCheck(On.Celeste.Player.orig_WallJumpCheck orig, Player self, int dir) {
-    if(Settings.DisableWallJumping) {
-        // instead of running the vanilla method, return false all the time.
-        return false;
-    }
-
-    // call the vanilla method by calling the "orig" method.
-    return orig(self, dir);
-}
-```
-
-When `Settings.DisableWallJumping` is true, the vanilla code for `Player.WallJumpCheck()` won't run, and the method will instead always return `false`. Otherwise, the method will behave like vanilla.
-
-### `IL.Celeste` hooks
-
-Those hooks allow modifying the _contents_ of a method. Those are useful when you want to inject or modify code at a specific point in a big method, and don't want to copy-paste the entirety of it in your mod.
-
-When you add an IL hook to a method, the hook is immediately called with an `ILContext` object. For example:
-```cs
-IL.Celeste.Player.DashBegin += modDashLength;
-
-private void modDashLength(ILContext il) { ... }
-```
-
-This object allows you to modify the _IL code_ for the method directly, and the way you want. CIL stands for [Common Intermediate Language](https://en.wikipedia.org/wiki/Common_Intermediate_Language), and is a lower-level language. For instance, this code:
-```cs
-if (SaveData.Instance.Assists.SuperDashing) {
-    dashAttackTimer += 0.15f;
-}
-```
-translates to:
-```
-IL_009f: ldsfld class Celeste.SaveData Celeste.SaveData::Instance   <= load SaveData.Instance
-IL_00a4: ldflda valuetype Celeste.Assists Celeste.SaveData::Assists <= load the Assists field in it
-IL_00a9: ldfld bool Celeste.Assists::SuperDashing                   <= load the SuperDashing field in it
-IL_00ae: brfalse.s IL_00c2                              <= if this is false, jump over the contents of the if
-
-IL_00b0: ldarg.0                                        <= load "this"
-IL_00b1: ldarg.0                                        <= load "this" again
-IL_00b2: ldfld float32 Celeste.Player::dashAttackTimer  <= load the dashAttackTimer in this
-IL_00b7: ldc.r4 0.15                                    <= load 0.15 to the stack
-IL_00bc: add                                    <= this adds the 2 latest loaded things, so dashAttackTimer + 0.15
-IL_00bd: stfld float32 Celeste.Player::dashAttackTimer  <= save the result to dashAttackTimer
-
-IL_00c2: [...]
-```
-
-[You can find a list of all existing instructions here.](https://en.wikipedia.org/wiki/List_of_CIL_instructions)  
-A reference for what Operand type corresponds to each OpCode can be downloaded [here](https://github.com/EverestAPI/Resources/files/4774310/MonoCecilOpCodes.txt),
-as described [here](https://stackoverflow.com/a/7215711)
-
-In ILSpy and dnSpy, you can view the IL code by using this combo box on the top-left:
-![ILSpy screenshot for the combobox allowing to switch between IL and C#](https://user-images.githubusercontent.com/52103563/75152044-6b504900-5708-11ea-8f00-b42d02946a39.png)
-
-In dnSpy, you can also right-click a line of code to view its IL equivalent.
-
-IL hooks allow you to add, remove or modify those IL instructions. For example:
-
-```cs
-private void modDashLength(ILContext il) {
-    ILCursor cursor = new ILCursor(il);
-
-    // jump where 0.3 or 0.15f are loaded (those are dash times)
-    while (cursor.TryGotoNext(MoveType.After, instr => instr.MatchLdcR4(0.3f) || instr.MatchLdcR4(0.15f))) {
-        Logger.Log("ExtendedVariantMode/DashLength", $"Applying dash length to constant at {cursor.Index} in CIL code for {cursor.Method.FullName}");
-
-        cursor.EmitDelegate<Func<float>>(determineDashLengthFactor);
-        cursor.Emit(OpCodes.Mul);
-    }
-}
-
-private static float determineDashLengthFactor() {
-    return Settings.DashLength / 10f;
-}
-```
-
-This code looks up for every `ldc.r4 0.3` or `ldc.r4 0.15` in the code (that is, each time 0.3f and 0.15f are used), and multiply them with the value returned by `determineDashLengthFactor()`.
-
-Here is a what the IL code looks like before patching:
-```
-dashAttackTimer = 0.3f;
-=>
-ldarg.0
-ldc.r4 0.3
-stfld float32 Celeste.Player::dashAttackTimer
-```
-and here is a simplified view of what the code looks like after patching:
-```
-ldarg.0
-ldc.r4 0.3
-call float32 determineDashLengthFactor()
-mul                               <= multiplies 0.3 and the result from determineDashLengthFactor()
-stfld float32 Celeste.Player::dashAttackTimer
-=>
-dashAttackTimer = 0.3f * determineDashLengthFactor();
-```
-The dash attack timer (determining dash length) is now multiplied with an arbitrary factor, pulled from mod settings.
-
-[Extended Variants](https://github.com/max4805/Everest-ExtendedVariants/tree/master/ExtendedVariantMode/Variants) rely a lot on IL hooks, to slightly alter game mechanics (like gravity and maximum fall speed, for example), so it has a lot of examples of these.
-
-**Please note that IL code is slightly different between the XNA and FNA versions, at least on Steam**. Testing IL hooks against both versions is highly recommended.
-
-### Hooking coroutines
-
-Coroutines are methods returning `IEnumerator` and containing `yield return xxx` in them. Their name usually ends with "Routine".
-
-- When `yield return [number]` is called, the coroutine pauses for this amount of time (in seconds).
-- When `yield return null` is called, the coroutine pauses for one frame.
-
-Hooking them behaves particularly:
-
-#### On.* Hooks
-
-When hooking Coroutines, it is required to wrap any `yield return orig()` in a `SwapImmediately` object as shown here:
-
-```cs
-private static IEnumerator onFileSelectLeave(On.Celeste.OuiFileSelect.orig_Leave orig, OuiFileSelect self, Oui next) {
-    yield return new SwapImmediately(orig(self, next));
-
-    Logger.Log("TestMod", "I left file select!");
-}
-```
-This is due to the one frame delay that is present when switching between IEnumerators in a Coroutine.  
-:information_source: _To be able to use `yield return new SwapImmediately(orig(self))` without issues, you need to depend on Everest 2781 or later in your everest.yaml._
-
-:warning: This one-line method might not work in all cases, especially if the vanilla routine is a "state machine" routine that changes the state (`StateMachine.State = xx`). In this case, any code you insert **after** the coroutine ends isn't run. To fix that, you can use this instead:
-```cs
-IEnumerator origEnum = orig(self);
-while (origEnum.MoveNext()) yield return origEnum.Current;
-```
-
-#### IL.* hooks
-
-The actual code of the coroutine is not in the method itself. For example, the IL code for `Player.DashCoroutine()` is:
-```
-IL_0000: ldc.i4.0
-IL_0001: newobj instance void Celeste.Player/'<DashCoroutine>d__423'::.ctor(int32)
-IL_0006: dup
-IL_0007: ldarg.0
-IL_0008: stfld class Celeste.Player Celeste.Player/'<DashCoroutine>d__423'::'<>4__this'
-IL_000d: ret
-```
-
-⬆️ This is not the actual code for the method, this only instantiates a `Celeste.Player/'<DashCoroutine>d__423'` object and returns it. This is what `IL.Celeste.Player.DashCoroutine += ...` will hook, so using that will lead to unexpected results.
-
-The code you see in the C# view in ILSpy is actually located in `Celeste.Player/'<DashCoroutine>d__423'::MoveNext()`, so if you want to IL hook it, this is the method you want to hook.
-
-You can do so by building an IL hook manually:
-```cs
-ILHook dashCoroutineHook = new ILHook(
-    typeof(Player).GetMethod("DashCoroutine", BindingFlags.NonPublic | BindingFlags.Instance).GetStateMachineTarget(),
-    modDashSpeed);
-```
-`GetStateMachineTarget()` is what allows to turn `Celeste.Player::DashCoroutine()` into `Celeste.Player/'<DashCoroutine>d__423'::MoveNext()`.
-
-To undo this IL hook, you can do:
-```
-dashCoroutineHook.Dispose();
-```
-
-Note that building an IL hook manually is also useful to hook orig_* methods and other methods that are not made available through `IL.Celeste.*`.
-
-## Accessing private fields/properties/methods
-
-In order to access a private field/property/method in a class, you can use [DynamicData](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs). For that, create or retrieve the cached DynamicData object, passing it the object you want the access the fields of:
-```cs
-DynamicData strawberrySeedData = new DynamicData(someStrawberrySeedObject);
-
-// For performance, it is recommended to use DynamicData.For() to create the dynamicData once, and reuse it each time it is required.
-DynamicData strawberrySeedData = DynamicData.For(someStrawberrySeedObject);
-```
-if you just want to access a static field/property/mehtod
-```cs
-DynamicData inputData = new DynamicData(typeof(Input));
-```
-
-After doing that, you can access and set the fields/properties you want on `someStrawberrySeedObject` by doing this:
-```cs
-Sprite vanillaSprite = strawberrySeedData.Get<Sprite>("sprite"); // gets someStrawberrySeedObject.sprite
-strawberrySeedData.Set("sprite", modSprite);    // changes someStrawberrySeedObject.sprite
-```
-Invoke private mehtods
-```cs
-strawberrySeedData.Invoke("OnGainLeader");
-strawberrySeedData.Invoke("OnPlayer", player);
-```
-
-DynamicData can also be used to **"attach" data to any object**. This is done by simply writing to a field that doesn't actually exist in the object `strawberrySeedData.Set("nonExistentField", 42)`. You can then get this field back with `strawberrySeedData.Get<int>("nonExistentField")`. This can be used, for example, to save some data in a hook on an entity, and get it back later when the hook is executed again / in another hook.
-
-## Things not to do
-These are some code features and techniques that may seem useful for code mods, but that can cause various issues if used (usually related to cross-platform compatibility).
-
-### [`readonly struct`](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct#readonly-struct)
-The `readonly` modifier can be added to `struct` definitions to mark them as immutable.  
-**This crashes on MacOS for unknown reasons.**
-
-Marking individual members of a `struct` as `readonly` is fine however.
-
-### [`IntPtr` "base.base." hack](https://stackoverflow.com/a/32562464)
-This is a hacky way to call a "base base method", for use in `override` methods where skipping the direct `base.` method call is desired. (f.e. when inheriting from a vanilla class).  
-**This crashes on MacOS for unknown reasons.**
-
-The recommended practice is to make use of the `MonoModLinkTo` attribute as shown [here](https://github.com/EverestAPI/ExampleMod/blob/8c0b712816d3e9423862cd1a0edf2ded48f7b9c6/Examples/ExtendingVanilla.cs#L21-L30)
-
-### [`dynamic`](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/using-type-dynamic)
-The `dynamic` type can be used to bypass static type checking, which is useful for accessing private types and members.  
-**This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
-
-Use [Reflection](#private-methods), [`DynData`](#private-fields--properties), or [`DynamicData`](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs) instead.
-
-### [Tuple Types](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples) (`ValueTuple`)
-*Not to be confused with [`Tuple`](https://docs.microsoft.com/en-us/dotnet/api/system.tuple).*
-
-Tuple types are convenient ways to group multiple pieces of data in a simple, lightweight structure.  
-**This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
-
-### [`DynamicData`](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs) on [`struct`](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct) with getters
-Creating a `DynamicData` instance with a struct containing getters/properties will throw a `System.InvalidProgramException` on mono, this might be a [MonoMod bug](https://github.com/MonoMod/MonoMod/issues/84).
-
-Before it gets fixed, you need to use [reflections](#private-methods) to access the members.
-
-Just Don't Use Them:tm:

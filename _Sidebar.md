@@ -7,10 +7,10 @@
 ## General
 [**Mod Structure**](Mod-Structure)  
 [**Debug Mode**](Debug-Mode)  
-[**Commandline Arguments**](Commandline-Arguments)   
-[**Install Issues**](Everest-Install-Issues)   
-[**Common Crashes**](common-crashes)   
-[**everest.yaml Setup**](everest.yaml-Setup)
+[**Commandline Arguments**](Commandline-Arguments)  
+[**Install Issues**](Everest-Install-Issues)  
+[**Common Crashes**](common-crashes)  
+[**everest.yaml Setup**](everest.yaml-Setup)  
 
 ## Mapping
 [**Mapping FAQ**](Mapping-FAQ)  
@@ -19,7 +19,7 @@
 [**Adding Custom Dialogue**](Adding-Custom-Dialogue)  
 [**Overworld Customisation**](Overworld-Customisation)  
 [**Entity & Trigger Documentation**](Entity-and-Trigger-Documentation)  
-[**Custom Entity List**](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)  
+[**Custom Entity List**:link:](https://max480-random-stuff.appspot.com/celeste/custom-entity-catalog)  
 [**Ahorn Scripts**](Ahorn-Scripts)  
 
 ## Graphics
@@ -33,17 +33,20 @@
 
 ## Audio
 [**Adding Custom Audio**](Adding-Custom-Audio)  
-[**Advanced Custom Audio**](Advanced-Custom-Audio)   
+[**Advanced Custom Audio**](Advanced-Custom-Audio)  
 
 ## Code Mods
-[**Your First Code Mod**](Your-First-Code-Mod)  
+[**Code Mod Setup**](Code-Mod-Setup)  
+[**Making Code Mods**](Making-Code-Mods)  
 [**Mod Settings**](Mod-Settings)  
-[**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)  
 [**Everest Events**](Everest-Events)  
 [**Understanding Input**](Understanding-Input)  
+[**Recommended Practices**](Recommended-Practices-and-Pitfalls)  
 
 ## Code Additions
 [**Custom Entities**](Custom-Entities-and-Triggers)  
+[**Ahorn Integration**](Adding-Custom-Objects-to-Ahorn)  
+[**Lönn Integration**:link:](https://github.com/CelestialCartographers/Loenn/wiki)  
 [**Custom Events**](Creating-Custom-Events)  
 [**Adding Sprites**](Adding-Sprites)  
 [**Adding Preexisting Audio**](Audio-ID-Dump)  
