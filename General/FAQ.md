@@ -72,7 +72,7 @@ The easiest to play around with flags is with the Lever and Lamp from the Pandor
 ## Making Code Mods
 
 ### What are you using to look inside Celeste's code?
-There are many different [decompilers](https://en.wikipedia.org/wiki/Decompiler) that can be used to look at Celeste's code, commonly used are [dnSpy](https://github.com/dnSpy/dnSpy) and [ILSpy](https://github.com/icsharpcode/ILSpy).
+There are many different [decompilers](https://en.wikipedia.org/wiki/Decompiler) that can be used to look at Celeste's code, commonly used are [dnSpy](https://github.com/dnSpyEx/dnSpy) and [ILSpy](https://github.com/icsharpcode/ILSpy).
 
 ### What are you using to modify Celeste's code?
 While dnSpy lets you modify Celeste's code directly, it's not really a feasible way to distribute mods to others.  
