@@ -80,6 +80,11 @@ Possible fixes are:
 ## `Steam not found!`
 Ensure that Steam is running, restart it if necessary.
 
+
+## `AggregateException: One or more errors occurred`
+Can be caused by an outdated Everest version.  
+Update Everest to the latest version through Olympus.
+
 <br/>
 
 # Reporting Issues
