@@ -1,6 +1,7 @@
 This page contains tutorials and explanations of the more advanced audio features in FMOD and Celeste. None of this is required if you just want to get custom audio into your mod. All the sections here can be read independently from one another, and no knowledge is assumed aside from what is taught in the [Adding Custom Audio](https://github.com/EverestAPI/Resources/wiki/Adding-Custom-Audio) page, i.e. the basics of FMOD and custom audio (how to import audio files, re-route them into the right bus, adding loops, fade and modulation, adding the audio to your map, etc). 
 
 * [Understanding Parameters](#understanding-parameters)
+* [Ensuring priority of Music Events](#ensuring-priority-of-music-events)
 * [Adding Layers to Music](#adding-layers-to-music)
   * [Adjusting Layer Seek Speed](#adjusting-layer-seek-speed)
 * [Adding Progression to Music](#adding-progression-to-music)
@@ -14,7 +15,7 @@ Planned/WIP:
 * Dynamic Ambience using Progress (caeyo#0477)
 * Effects - Reverb, Distortion, etc (caeyo#0477)
 * Snapshots (caeyo#0477)
-* Ensuring priority of music events (catapillie#1927)
+* Ensuring priority of Music Events - _under [Ensuring priority of Music Events](#ensuring-priority-of-music-events), mostly done._ (catapillie#1927)
 
 Feel free to contribute your own!
 
@@ -42,6 +43,29 @@ Other common examples of these interactions include:
    <img src="https://cdn.discordapp.com/attachments/711541942554722325/877773766778814524/unknown.png" width="45%">
 
 The vanilla triggers and options built into Ahorn have strict definitions for the parameter names that they are set to adjust, and do not take custom arguments. If you're looking to use custom parameters that don't fit these definitions, some community-made helpers provide more flexible triggers that allow you to input whatever parameter name you like, e.g. [Shroom Helper's](https://gamebanana.com/mods/53691) Multilayer Music Fade Trigger and [Communal Helper's](https://gamebanana.com/mods/53697) Music Param Trigger.
+
+***
+
+## Ensuring priority of Music Events
+
+Generally, FMOD plays sounds with so-called "instruments". Instruments can sometimes be stolen by other events of **higher priority** to save up on resources, and in the case of custom music events, this can lead to layers going out of sync. To avoid any issues caused by this behavior, we want to ensure that our music event has the **highest level of priority**.
+
+To elevate the priority of a music event:
+
+1. Open your event in the editor, and make sure that the *Master* track is selected (it's always the track below everything).
+
+   <img src="https://user-images.githubusercontent.com/59423464/175792448-f2833ee3-1033-4e74-88d4-f126ac96b5db.png" width="60%">
+
+2. Look at the bottom-right of the window. You should see a couple of parameters dedicated to the event, including the **Priority** parameter.
+
+   <img src="https://user-images.githubusercontent.com/59423464/175792614-dad5f020-6c4e-4682-9314-e6a067467207.png" width="40%">
+
+3. Click & hold the bar below "Priority", and drag your mouse to adjust the value to **Highest**. This makes other events unable to interfer with your music event, and fixes issues you might encounter with music layers, notably the out-of-sync issue.
+
+   <img src="https://user-images.githubusercontent.com/59423464/175792819-e744039c-7673-402e-8178-22aea9dc7367.png" width="20%">
+
+4. Save (either by using the menu bar, or by pressing Ctrl+S). This should be pretty much all, you only need to do it once per music event, and it takes little to no time at all.
+
 
 ***
 
