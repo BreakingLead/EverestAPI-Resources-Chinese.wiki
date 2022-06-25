@@ -17,7 +17,7 @@ The recommended practice is to make use of the `MonoModLinkTo` attribute as show
 The `dynamic` type can be used to bypass static type checking, which is useful for accessing private types and members.  
 **This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
 
-Use [Reflection](#private-methods), [`DynData`](#private-fields--properties), or [`DynamicData`](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs) instead.
+Use [`DynamicData`](../Making-Code-Mods#accessing-private-fieldspropertiesmethods) or [Reflection](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/reflection) instead.
 
 ## [Tuple Types](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples) (`ValueTuple`)
 *Not to be confused with [`Tuple`](https://docs.microsoft.com/en-us/dotnet/api/system.tuple).*
