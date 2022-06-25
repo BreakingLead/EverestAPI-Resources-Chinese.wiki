@@ -1,4 +1,4 @@
-The [Monocle Engine](https://bitbucket.org/MattThorson/monocle-engine/src) is an open source game engine, developed by Maddy Thorson, 
+The [Monocle Engine](https://github.com/sherjilozair/monocle-engine) is an open source game engine, developed by Maddy Thorson, 
 that is based on the [MonoGame Framework](https://www.monogame.net/).  
 It is based on the [TowerFall Ascension](http://www.towerfall-game.com/) core engine, and has since been used as the base for Celeste.
 
@@ -40,14 +40,14 @@ Engine => Scene => Entity => Component
 `DeltaTime`
 `RawDeltaTime`
 -->
-## [Tracker](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Util/Tracker.cs)
+## [Tracker](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Util/Tracker.cs)
 The `Tracker` class provides an efficient way of accessing select entities and components that are present in a scene.
 
 
 :information_source: [Modified by Everest](https://github.com/EverestAPI/Everest/blob/master/Celeste.Mod.mm/Patches/Monocle/Tracker.cs) 
 to include support for [`[TrackedAs]`](#TrackedAs) Attribute.
 
-### [`[Tracked]`](https://bitbucket.org/MattThorson/monocle-engine/src/85205ffbfe927b41f5dfe85fdb3f09f42770ff1a/Monocle/Util/Tracker.cs#lines-389)
+### [`[Tracked]`](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Util/Tracker.cs#L389)
 Marks an entity or component to be added to the [`Tracker`](#Tracker).
 If `Inherited` is true, all classes that extend this one will also be tracked.
 
@@ -60,16 +60,16 @@ This can be used to track a subclass of an entity with the [Tracked] tag that do
 :warning: While this can theoretically be used to track any entity/component as another one, it should be noted that some code may depend
 on the objects returned being of the tracked type.
 
-## [Pooler](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Util/Pooler.cs)
+## [Pooler](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Util/Pooler.cs)
 
 
-### [`[Pooled]`](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Util/Pooler.cs#lines-63)
+### [`[Pooled]`](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Util/Pooler.cs#L63)
 
-## [BitTag](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Util/BitTag.cs)
+## [BitTag](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Util/BitTag.cs)
 The `BitTag` class allows for up to 32<!-- (limited by the size of an int)--> bit flags to be added to the program as needed, without needing to worry
 about conflics.
 
-## [Coroutine](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Components/Logic/Coroutine.cs)
+## [Coroutine](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Logic/Coroutine.cs)
 A coroutine is a [Component](#Component) that, once added to an [Entity](#Entity) will update alongside the entity and step through an IEnumerator object.
 It makes use of [Iteration Methods](https://docs.microsoft.com/en-us/dotnet/csharp/iterators#enumeration-sources-with-iterator-methods)
 , where every time the coroutine is updated, it calls `MoveNext` on the IEnumerator.
@@ -83,12 +83,12 @@ Using a `yield break` statement will cause the coroutine to end when the stateme
 :information_source: [Modified by Everest](https://github.com/EverestAPI/Everest/blob/master/Celeste.Mod.mm/Patches/Monocle/Coroutine.cs) 
 to add `Jump()` to skip the wait timer.
 
-## [Alarm](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Components/Logic/Alarm.cs)
+## [Alarm](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Logic/Alarm.cs)
 
 
-## [Wiggler](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Components/Logic/Wiggler.cs)
+## [Wiggler](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Logic/Wiggler.cs)
 
-## [Shaker](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Components/Logic/Shaker.cs)
+## [Shaker](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Logic/Shaker.cs)
 ```csharp
 Shaker(float time, bool removeOnFinish, Action<Vector2> onShake = null) // Starts on
 Shaker(bool on = true, Action<Vector2> onShake = null)
@@ -96,7 +96,7 @@ Shaker(bool on = true, Action<Vector2> onShake = null)
 Every time a Shaker is updated, it updates the the X and Y values of the Vector2 held in `Value` are randomized to be -1, 0, or 1, 
 with a weight of 1/2 to be 0. The Vector2 is then passed to the `onShake` delegate.
 
-### [ShakerList](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Components/Logic/ShakerList.cs)
+### [ShakerList](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Logic/ShakerList.cs)
 ```csharp
 ShakerList(int length, float time, bool removeOnFinish, Action<Vector2[]> onShake = null) // Starts on
 ShakerList(int length, bool on = true, Action<Vector2[]> onShake = null)
@@ -104,7 +104,7 @@ ShakerList(int length, bool on = true, Action<Vector2[]> onShake = null)
 `ShakerList` provides a more concise way to manipulate multiple vectors than adding numerous Shakers to an entity.
 The `length` parameter determines the number of vectors that are stored in `Values`, which will also be passed to the `onShake` delegate.
 
-## [ParticleSystem](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Particles/ParticleSystem.cs)
+## [ParticleSystem](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Particles/ParticleSystem.cs)
 ```csharp
 ParticleSystem(int depth, int maxParticles)
 ```
@@ -116,11 +116,11 @@ or use one of the many `Emit(ParticleType particleType, ...)` methods to create 
 
 :information_source: Each level in Celeste contains three ParticleSystems at different depths for background, foreground, and general particles.
 
-### [Particle](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Particles/Particle.cs)
+### [Particle](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Particles/Particle.cs)
 Particles are structs that contain information on an individual particle, as well as methods for updating and rendering it.
 In order to simulate a particle, it needs to have a ParticleType associated with it, which is done by passing it to a [ParticleType](#ParticleType)'s `Create` method.
 
-### [ParticleType](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Particles/ParticleType.cs)
+### [ParticleType](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Particles/ParticleType.cs)
 ```csharp
 ParticleType() // Create a new ParticleType with default-initialized fields.
 ParticleType(ParticleType copyFrom) // Create a copy of the copyFrom ParticleType.
@@ -171,7 +171,7 @@ public enum RotationModes {
    SameAsDirection // Particle will always be rotated towards its direction of travel.  
 }
 ```
-### [ParticleEmitter](https://bitbucket.org/MattThorson/monocle-engine/src/default/Monocle/Components/Graphics/ParticleEmitter.cs)
+### [ParticleEmitter](https://github.com/sherjilozair/monocle-engine/blob/master/Monocle/Components/Graphics/ParticleEmitter.cs)
 ```csharp
 ParticleEmitter(ParticleSystem system, ParticleType type, Entity track, Vector2 position, Vector2 range, float direction, int amount, float interval)
 ```
