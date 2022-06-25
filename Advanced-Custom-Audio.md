@@ -14,6 +14,8 @@ Planned/WIP:
 * Dynamic Ambience using Progress (caeyo#0477)
 * Effects - Reverb, Distortion, etc (caeyo#0477)
 * Snapshots (caeyo#0477)
+* Ensuring priority of music events (catapillie#1927)
+
 Feel free to contribute your own!
 
 ***
