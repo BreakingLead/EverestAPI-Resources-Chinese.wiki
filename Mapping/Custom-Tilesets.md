@@ -117,6 +117,7 @@ Your xml has loaded correctly, but something is wrong with your tileset. Most li
 Your file structure should look like this:
 
 ![image](https://user-images.githubusercontent.com/43452521/176451360-0ff60565-eef5-48ce-a783-88dc53532605.png)
+
 The corresponding path for the tileset in the xml file is then: `"Rain/Monochrome/Whitespace"`.
 
 Replace `Rain` with your nickname, `Monochrome` with your campaign name and `Whitespace` with the name of the png file, minus the `.png` extension.
