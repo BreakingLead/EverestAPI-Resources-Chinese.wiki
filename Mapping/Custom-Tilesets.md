@@ -115,8 +115,7 @@ Double check the ForegroundTiles.xml path you put in ahorn is correct.
 #### My tileset appears, but it's just a pink texture!
 Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
 Your file structure should look like this:
-
-![image](https://user-images.githubusercontent.com/43452521/176451360-0ff60565-eef5-48ce-a783-88dc53532605.png)
+![image](https://user-images.githubusercontent.com/43452521/176455132-16daaa10-2f68-4db2-834c-80ec83e039a3.png)
 
 The corresponding path for the tileset in the xml file is then: `"Rain/Monochrome/Whitespace"`.
 
