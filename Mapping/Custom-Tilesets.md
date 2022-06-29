@@ -114,6 +114,15 @@ Double check the ForegroundTiles.xml path you put in ahorn is correct.
 
 #### My tileset appears, but it's just a pink texture!
 Your xml has loaded correctly, but something is wrong with your tileset. Most likely you put the wrong file path to the image in the xml. It is also possible your tileset doesn't match the template if it's the wrong size, etc.
+Your file structure should look like this:
+
+![image](https://user-images.githubusercontent.com/43452521/176451360-0ff60565-eef5-48ce-a783-88dc53532605.png)
+The corresponding path for the tileset in the xml file is then: `"Rain/Monochrome/Whitespace"`.
+
+Replace `Rain` with your nickname, `Monochrome` with your campaign name and `Whitespace` with the name of the png file, minus the `.png` extension.
+
+
+
 
 #### When I enter the xml path into ahorn, it comes up with an error!
 Most likely you accidentally messed up the formatting of the xml. See if there is an important line like `<Data>` you deleted. If you can't find the error, try starting with a fresh xml.
