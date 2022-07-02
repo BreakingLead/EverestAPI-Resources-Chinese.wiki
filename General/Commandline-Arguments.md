@@ -16,7 +16,7 @@ These can also be entered into Launch.txt (or everest-launch.txt if you're using
     Set the language
 --default-language -dl
     Set the default language
-    
+
 --gui -g
     Set the gui input device prefix
     ex: keyboard, ps4, ns, xb1
@@ -42,11 +42,14 @@ These can also be entered into Launch.txt (or everest-launch.txt if you're using
 
 --vanilla
     Launch Celeste without Everest (usable for speedruns)
-    
+
 --whitelist
     Set the mod whitelist file
 
 --blacklist
     Set the temporary mod blacklist file (combined with blacklist.txt)
 </pre>
+
+Note that the `--headless` argument currently causes Everest to crash ([#381](https://github.com/EverestAPI/Everest/issues/381)).
+
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
