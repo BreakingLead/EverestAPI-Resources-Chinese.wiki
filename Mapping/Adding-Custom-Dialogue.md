@@ -38,6 +38,7 @@ In this folder you can now create a new `.txt` file. What you name this file dep
 * `Russian.txt`
 * `Simplified Chinese.txt`
 * `Spanish.txt`
+If you do not have "Show File Extensions" enabled, it is suggested to enable it to ensure your language file ends with `.txt` rather than `.txt.txt`.
 
 If a Dialogue ID from the currently selected Language is called and the specific ID, and or complete file for that language is not given, Everest defaults the displayed Dialogue to use the text in `English.txt`instead. 
 
