@@ -28,6 +28,7 @@ Thanks to iSkLz on the Celeste Discord server for creating and publishing this f
 Create a Folder named `Dialog` in your Mod's root folder. Example: `Celeste/Mods/MyExampleMap/Dialog`
 
 In this folder you can now create a new `.txt` file. What you name this file depends on to what language you want to add your custom Dialogue. Files for Languages that are already present in Vanilla Celeste:
+
 * `Brazilian Portuguese.txt`
 * `English.txt`
 * `French.txt`
@@ -38,6 +39,7 @@ In this folder you can now create a new `.txt` file. What you name this file dep
 * `Russian.txt`
 * `Simplified Chinese.txt`
 * `Spanish.txt`
+
 If you do not have "Show File Extensions" enabled, it is suggested to enable it to ensure your language file ends with `.txt` rather than `.txt.txt`.
 
 If a Dialogue ID from the currently selected Language is called and the specific ID, and or complete file for that language is not given, Everest defaults the displayed Dialogue to use the text in `English.txt`instead. 
