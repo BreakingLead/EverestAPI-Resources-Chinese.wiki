@@ -1,4 +1,5 @@
 To add custom lines of Dialogue, it is important to follow the correct [Mod Structure](Mod-Structure#mod-structure).
+It is also important to restart your game whenever you add or move your dialogue file (though editing its contents should apply immediately).
 
 **Note:**  
 If you're using Notepad++, you can import a custom user defined language for Celeste Dialog .txt files.  
