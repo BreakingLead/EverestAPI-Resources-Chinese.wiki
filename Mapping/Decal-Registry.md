@@ -73,6 +73,9 @@ The red channel controls the horizontal offset of the reflection, and the green 
   * `color`: Sets the color to the hex string placed in this. Leave blank for White light.
   * `alpha`: Sets the opacity of the light, default value is full opacity (1.0)
   * `startFade` and `endFade`: The alpha of the light stays at (alpha) from radius 0 to startFade and then fades from (alpha) to 0 from radius startFade to endFade. 
+* `<lightOcclude>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)`, `alpha(float)` - Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes (see `solid` for details)
+  * `alpha`: Sets the opacity of the light occluder, default value is full opacity (1.0) which will block all light.
+  * Requires Everest version 3396 or higher (beta, dev)
 
 ### Applying properties to multiple decals at once
 If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
