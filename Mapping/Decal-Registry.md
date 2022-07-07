@@ -75,7 +75,11 @@ The red channel controls the horizontal offset of the reflection, and the green 
   * `startFade` and `endFade`: The alpha of the light stays at (alpha) from radius 0 to startFade and then fades from (alpha) to 0 from radius startFade to endFade. 
 * `<lightOcclude>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)`, `alpha(float)` - Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes (see `solid` for details)
   * `alpha`: Sets the opacity of the light occluder, default value is full opacity (1.0) which will block all light.
-  * Requires Everest version 3396 or higher (beta, dev)
+  * Requires Everest version 3396 or higher (beta/dev)
+* `<overlay>`: Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret like in the vanilla game.
+  * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
+  * Ignores all other properties.
+  * Requires Everest version 3399 or higher (dev)
 
 ### Applying properties to multiple decals at once
 If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
