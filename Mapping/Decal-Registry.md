@@ -76,7 +76,7 @@ The red channel controls the horizontal offset of the reflection, and the green 
 * `<lightOcclude>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)`, `alpha(float)` - Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes
   * `alpha`: Sets the opacity of the light occluder, default value is full opacity (1.0) which will block all light.
   * Requires Everest version 3396 or higher (beta/dev)
-* `<overlay>`: Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret.
+* `<overlay>`: No Attributes - Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret.
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
   * Ignores all other properties.
   * Requires Everest version 3399 or higher (dev)
