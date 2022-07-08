@@ -58,8 +58,9 @@ Inside of a `<decal>`, you can specify as many properties as you want, although 
 * `<mirror>`: Attributes: `keepOffsetsClose(bool)` - Makes the reflection offset look slightly closer to the player.
   * To make the decal reflective, create a folder named `mirrormasks` on the same level as your `decals` folder, and create all the subfolders corresponding to the decal's original file path. Create a texture file with the same name as the original decal in this path (for example, `decals/modname/mytexture.png` will have a corresponding `mirrormasks/modname/mytexture.png` texture file).  
 The red channel controls the horizontal offset of the reflection, and the green channel controls the vertical offset (the blue channel is unused). So 255 red and 255 green makes it the closest to the player, 0 red and 255 green makes it furthest horizontally, 255 red and 0 green makes it furthest vertically, and 0 red and 0 green makes it the furthest in both axis. Transparent pixels do not cast reflections.
-* `<solid>`: Attributes: `x(float)`, `y(float)`, `width(float)`, `height(float)`, `index(int)`, `blockWaterfalls(bool)` - Adds a solid block relative to this decal
+* `<solid>`: Attributes: `x(float)`, `y(float)`, `width(float)`, `height(float)`, `index(int)`, `blockWaterfalls(bool)`, `safe(bool)` - Adds a solid block relative to this decal
   * `index`: the SoundSurfaceIndex to use for the solid.
+  * `safe`: whether or not berries will collect on this surface. Requires Everest version 3442 or higher (dev)
 * `<staticMover>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)` - Attaches this decal to solid entities within the relative collision box described by the attributes
   * Not guaranteed to work with other properties.
 * `<scared>`: Attributes:
@@ -80,6 +81,10 @@ The red channel controls the horizontal offset of the reflection, and the green 
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
   * Ignores all other properties.
   * Requires Everest version 3399 or higher (dev)
+* `<scale>`: Attributes: `scaleX(float)`, `scaleY(float)` - multiples the scale of the decal by the values provided. This scaling applies after any manual scaling set in Ahorn or Loenn.
+  * Requires Everest version 3442 or higher (dev)
+* `<randomizeFrame`>: No Attributes - Chooses a random starting frame for animated decals.
+  * Requires Everest version 3442 or higher (dev)
 
 ### Applying properties to multiple decals at once
 If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
