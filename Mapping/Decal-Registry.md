@@ -61,6 +61,7 @@ The red channel controls the horizontal offset of the reflection, and the green 
 * `<solid>`: Attributes: `x(float)`, `y(float)`, `width(float)`, `height(float)`, `index(int)`, `blockWaterfalls(bool)`, `safe(bool)` - Adds a solid block relative to this decal
   * `index`: the SoundSurfaceIndex to use for the solid.
   * `safe`: whether or not berries will collect on this surface. Requires Everest version 3442 or higher (dev)
+  * <u>Note</u>: you can apply multiple `<solid>` tags to a single `<decal>`.
 * `<staticMover>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)` - Attaches this decal to solid entities within the relative collision box described by the attributes
   * Not guaranteed to work with other properties.
 * `<scared>`: Attributes:
@@ -83,7 +84,7 @@ The red channel controls the horizontal offset of the reflection, and the green 
   * Requires Everest version 3399 or higher (dev)
 * `<scale>`: Attributes: `scaleX(float)`, `scaleY(float)` - multiples the scale of the decal by the values provided. This scaling applies after any manual scaling set in Ahorn or Loenn.
   * Requires Everest version 3442 or higher (dev)
-* `<randomizeFrame`>: No Attributes - Chooses a random starting frame for animated decals.
+* `<randomizeFrame>`: No Attributes - Chooses a random starting frame for animated decals.
   * Requires Everest version 3442 or higher (dev)
 
 ### Applying properties to multiple decals at once
