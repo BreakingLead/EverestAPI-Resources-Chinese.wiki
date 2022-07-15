@@ -58,6 +58,8 @@ Enum => TextMenu.Slider
 ```
 Using an `Enum` type property will generate a TextMenu.Slider item using the values of the enum type, ordered by an integer cast.
 
+The displayed name of each value is the name of the appropriate enum constant by default. To specify a different name, use the dialog key `modoptions_yourmod_settingname_EnumValue`, where `yourmod` is created from the name of your `EverestModuleSettings` type by stripping `Settings` off the end and making the rest lowercase, `settingname` is the lowercased name of the property the value belongs to, and `EnumValue` is the name of the enum constant, preserving case.
+
 ## String
 ```csharp
 string => TextMenu.Button => OuiTextEntry
