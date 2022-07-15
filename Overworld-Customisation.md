@@ -109,6 +109,8 @@ You can find the vanilla mountain models in the Content/Overworld folder. If you
 
 ℹ️ Be sure to use models using triangles for their faces; some display issues might occur otherwise.
 
+ℹ️ For best results, create your models using Blender. Models created with other 3D modeling software might not work properly unless resaved in Blender.
+
 ## Background Music and Ambience
 
 For a different background music and ambience to play when the player selects your map, use this in your map meta.yaml:
