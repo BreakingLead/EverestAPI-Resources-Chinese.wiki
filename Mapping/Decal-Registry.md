@@ -134,8 +134,8 @@ Everest currently supports these properties:
   * Note that some solid entities, e.g. crumble blocks, may not work with static mover decals. 
   * As of Everest version 3455 (dev), static mover decals attached to persistent solids like dash blocks will get removed when they do.
 * `<scared>` Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
-  * `hideRange(int)` - when the player gets within this many pixels, "hide" the decal (default: `32`).
-  * `showRange(int)` - if the decal is "hiding" and the player gets further than this many pixels, "show" the decal (default: `48`).
+  * `hideRange(int)` - if the player gets within `hideRange` pixels, "hide" the decal (default: `32`).
+  * `showRange(int)` - if the player moves further away than `showRange` pixels while we're hiding, "show" the decal (default: `48`).
   * `idleFrames(frames)`: the animation that loops while we're not hiding (default: `"0"`).
   * `hideFrames(frames)`: the animation that plays when the player gets within `hideRange` (default: `"0"`).
   * `hiddenFrames(frames)`: the animation that loops while we're hiding (default: `"0"`).
