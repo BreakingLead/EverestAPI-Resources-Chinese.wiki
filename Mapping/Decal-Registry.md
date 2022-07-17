@@ -3,88 +3,162 @@ Some decals in the game have hardcoded properties which cannot be replicated nor
 To start using it, first create a `DecalRegistry.xml` file in your Mod's root (next to the everest.yaml). An example file:
 ```xml
 <decals>
-	<decal path="frosttemple/icegrass/grass_a">
-		<banner amplitude="2" sliceSize="1" speed="2" sliceSinIncrement="0.05" easeDown="false" offset="-2" />
-	</decal>
+  <decal path="frosttemple/icegrass/grass_a">
+    <banner amplitude="2" sliceSize="1" speed="2" sliceSinIncrement="0.05" easeDown="false" offset="-2" />
+  </decal>
 </decals>
 ```
-You can add as many `<decal>`s as you want. The `path` attribute of `<decal>`s is the path to your decal sprite relative to `Graphics/Atlases/Gameplay/decals/`. 
+You can add as many `<decal>` tags as you want. The `path` attribute of `<decal>` is the path to your decal sprite relative to `Graphics/Atlases/Gameplay/decals/`. Inside of a `<decal>`, you can specify as many properties as you want, although not all of them are compatible with each other. If you run into a compatibility issue that you would like addressed, reach out an Everest Team member.
 
-Position attributes, e.g. `x`, `y`, `offsetX`, and `offsetY`, are relative to the center of the decal.
+Most properties have attributes which let you configure them. Some attributes must be included for the property to be applied, but others are optional and will be given default values if not included. Each attribute has a data type that defines what values you can use:
+* `string` - a sequence of characters, e.g. `name="mystring"`
+* `int` - a non-decimal number, e.g. `offsetX="-3"`
+* `float` - a decimal number, e.g. `speed="0.4"`
+* `bool` - a value that must be true or false, e.g. `safe="true"`
+* `frames` - a list of decal frames using the sprite animation format. For example, `frames="0,1,3-5,6*3"` is the same as `frames="0,1,3,4,5,6,6,6"`
 
-Inside of a `<decal>`, you can specify as many properties as you want, although not all of them are compatible with each other. While other mods can extend this, Everest currently supports these properties:
-* `<banner>`: Attributes: `amplitude(float), sliceSize(int), speed(float), sliceSinIncrement(float), easeDown(bool), offset(float)` - Used for grass for example, makes the decal wobble left/right.
-* `<floaty>`: No Attributes - Makes the decal floaty.
-* `<smoke>`: Attributes: `inbg(bool), offsetX(float), offsetY(float)` - Makes the decal create smoke
-* `<parallax>`: Attributes: `amount(float)` - Adds parallax to the decal
-* `<depth>`: Attributes: `value(int)` - Sets the Depth of the decal, useful for making decals show up in front/behind specific objects
+Everest currently supports these properties:
+* `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect works by dividing the decal into horizontal "slices" and then moving each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
+  * `speed(float)` - the speed of the wave (default: `1.0`).
+  * `amplitude(float)` - the peak of the wave at its strongest point (default: `1.0`).
+  * `sliceSize(int)` - the height of each slice in pixels (default: `1`).
+  * `sliceSinIncrement(float)` - the amount to progress the wave function for each slice in [radians](https://en.wikipedia.org/wiki/Radian) (default: `1.0`). Keep small for a smoother wave, e.g. `0.05`.
+  * `easeDown(bool)` - whether or not the strength of the wave should increase from the top-down instead of from the bottom-up (default: `false`).
+  * `offset(float)` - the amount to shift the wave function in pixels (default: `0`).
+  * `onlyIfWindy(bool)`: whether or not the decal should only wave when the wind is active (default: `false`).
+* `<floaty>` Makes the decal floaty. No attributes. Used in vanilla for the floating background Farewell decals.
+* `<smoke>` Makes the decal emit smoke particles. Used in vanilla for vents, chimneys, etc.
+  * `offsetX(float)` and `offsetY(float)` - the offset of the emitter from the center of the decal in pixels (default: `1.0`).
+  * `inbg(bool)` - whether or not to emit the particles in the background instead of the foreground (default: `false`).
+* `<parallax>` Adds parallax to the decal. This shifts the decal's position as the camera moves to make it appear closer or farther from the screen.
+  * `amount(float)` - the amount of parallax to apply. Use positive values for closer, negative for farther. For reference, Summit clouds use `0.1`.
+* `<depth>` Sets the Depth of the decal, allowing it to show up in front of or behind specific objects.
+  * `value(int)` - the depth value. See the table below for reference.
 
 <details>
-<summary>Click to expand Table of Depths</summary>
+  <summary>Click to expand Table of Depths</summary>
 
-	BGTerrain = 10000
-	BGMirrors = 9500
-	BGDecals = 9000
-	BGParticles = 8000
-	SolidsBelow = 5000
-	Below = 2000
-	NPCs = 1000
-	TheoCrystal = 100
-	Player = 0
-	Dust = -50
-	Pickups = -100
-	Seeker = -200
-	Particles = -8000
-	Above = -8500
-	Solids = -9000
-	FGTerrain = -10000
-	FGDecals = -10500
-	DreamBlocks = -11000
-	CrystalSpinners = -11500
-	PlayerDreamDashing = -12000
-	Enemy = -12500
-	FakeWalls = -13000
-	FGParticles = -50000
-	Top = -1000000
-	FormationSequences = -2000000
+    BGTerrain = 10000
+    BGMirrors = 9500
+    BGDecals = 9000
+    BGParticles = 8000
+    SolidsBelow = 5000
+    Below = 2000
+    NPCs = 1000
+    TheoCrystal = 100
+    Player = 0
+    Dust = -50
+    Pickups = -100
+    Seeker = -200
+    Particles = -8000
+    Above = -8500
+    Solids = -9000
+    FGTerrain = -10000
+    FGDecals = -10500
+    DreamBlocks = -11000
+    CrystalSpinners = -11500
+    PlayerDreamDashing = -12000
+    Enemy = -12500
+    FakeWalls = -13000
+    FGParticles = -50000
+    Top = -1000000
+    FormationSequences = -2000000
 </details>
 
-* `<animationSpeed>`: Attributes: `value(int)` - Sets the animation speed of the decal, in frames per second (default is 12)
-* `<sound>`: Attributes: `event(string)` - Makes the decal play the sound specified in the `event` attribute
-* `<bloom>`: Attributes: `offsetX(float), offsetY(float), alpha(float), radius(float)` - Adds bloom to the decal
-* `<coreSwap>`: Attributes:
-  * `coldPath`: The path to the sprite to use when the room is in cold core mode
-  * `hotPath`: The path to the sprite to use when the room is in hot core mode
-* `<mirror>`: Attributes: `keepOffsetsClose(bool)` - Makes the reflection offset look slightly closer to the player.
-  * To make the decal reflective, create a folder named `mirrormasks` on the same level as your `decals` folder, and create all the subfolders corresponding to the decal's original file path. Create a texture file with the same name as the original decal in this path (for example, `decals/modname/mytexture.png` will have a corresponding `mirrormasks/modname/mytexture.png` texture file).  
-The red channel controls the horizontal offset of the reflection, and the green channel controls the vertical offset (the blue channel is unused). So 255 red and 255 green makes it the closest to the player, 0 red and 255 green makes it furthest horizontally, 255 red and 0 green makes it furthest vertically, and 0 red and 0 green makes it the furthest in both axis. Transparent pixels do not cast reflections.
-* `<solid>`: Attributes: `x(float)`, `y(float)`, `width(float)`, `height(float)`, `index(int)`, `blockWaterfalls(bool)`, `safe(bool)` - Adds a solid block relative to this decal
-  * `index`: the SoundSurfaceIndex to use for the solid.
-  * `safe`: whether or not berries will collect on this surface. Requires Everest version 3442 or higher (dev)
+* `<animationSpeed>` Sets the animation speed of the decal.
+  * `value(int)` - the animation speed in frames-per-second (normally 12).
+* `<sound>` Adds a sound source to the decal.
+  * `event(string)` - the name of the event to play.
+* `<bloom>` Adds a bloom point to the decal.
+  * `offsetX(float)` and `offsetY(float)` - the offset of the bloom point from the center of the decal in pixels (default: `0`).
+  * `alpha(float)` - the transparency of the bloom, where `0` is fully transparent and `1.0` is fully opaque (default: `1.0`).
+  * `radius(float)` - the radius of the bloom in pixels (default: `1.0`).
+* `<coreSwap>` Uses a different texture path for the decal depending on the core mode.
+  * `coldPath(string)` - the path to use for cold mode.
+  * `hotPath(string)` - the path to use for hot mode.
+* `<mirror>` Adds a reflection to the decal. Used in vanilla for the mirror decals in 5A.
+  * `keepOffsetsClose(bool)` - whether or not the mirror offset should appear slightly closer to the player (default: `false`).
+  * To use, create a folder named `mirrormasks` on the same level as your `decals` folder, and create all the subfolders corresponding to the decal's original file path. Create a texture file with the same name as the original decal in this path (for example, `decals/modname/mytexture.png` will have a corresponding `mirrormasks/modname/mytexture.png` texture file). 
+  * The red channel controls the horizontal offset of the reflection, and the green channel controls the vertical offset (the blue channel is unused). So 255 red and 255 green makes it the closest to the player, 0 red and 255 green makes it furthest horizontally, 255 red and 0 green makes it furthest vertically, and 0 red and 0 green makes it the furthest in both axis. Transparent pixels do not cast reflections.
+* `<solid>` Adds an invisible solid block to the decal. Used in vanilla for the resort roof decals.
+  * `x(float)` and `y(float)` - the top-left corner of the solid relative to the center of the decal (default: `0`).
+  * `width(float)` and `height(float)` - the dimensions of the solid (default: `16`).
+  * `index(int)` - the sound surface index to use for e.g. footstep sounds (default: `14` [Resort Roof]). See the table below for reference.
+  * `blockWaterfalls(bool)` - whether or not this surface blocks waterfalls (default: `true`).
+  * `safe(bool)` - whether or not berries will collect on this surface (default: `true`). Requires Everest version 3442 or higher (dev).
   * <u>Note</u>: you can apply multiple `<solid>` tags to a single `<decal>`.
-* `<staticMover>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)` - Attaches this decal to solid entities within the relative collision box described by the attributes
-  * Not guaranteed to work with other properties.
-* `<scared>`: Attributes:
-  * `range(int)`, `hideRange(int)`, `showRange(int)`: The distance from the player (in pixels) at which each animation will play. `range` sets the values of both `hideRange` and `showRange`
-  * `idleFrames`: Plays by default and after `showFrames` (Loops)
-  * `hideFrames`: Plays when the player comes closer than `hideRange`
-  * `hiddenFrames`: Plays after `hideFrames` (Loops)
-  * `showFrames`: Plays when the player moves farther than `showRange`
-  *  `Frames` attributes use the same formatting as the animations in the Sprites.xml (`0,1,2-5,6*3`)
-* `<light>`: Attributes: `offsetX(float)`, `offsetY(float)`, `color(string)`, `alpha(float)`, `startFade(int)`, `endFade(int)` - Adds a VertexLight object to the decal at an offset, this appropriately adds a light to the decal, basically.
-  * `color`: Sets the color to the hex string placed in this. Leave blank for White light.
-  * `alpha`: Sets the opacity of the light, default value is full opacity (1.0)
-  * `startFade` and `endFade`: The alpha of the light stays at (alpha) from radius 0 to startFade and then fades from (alpha) to 0 from radius startFade to endFade. 
-* `<lightOcclude>`: Attributes: `x(int)`, `y(int)`, `width(int)`, `height(int)`, `alpha(float)` - Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes
-  * `alpha`: Sets the opacity of the light occluder, default value is full opacity (1.0) which will block all light.
+
+<details>
+  <summary>Click to expand Table of Sound Surface Indexes</summary>
+
+    None = 0
+    Asphalt = 1
+    Car = 2
+    Dirt = 3
+    Snow = 4
+    Wood = 5
+    Bridge = 6
+    Girder = 7
+    Brick = 8
+    Zip Mover = 9
+    Space Jam (Inactive) = 11
+    Space Jam (Active) = 12
+    Resort Wood = 13
+    Resort Roof = 14
+    Resort Platform = 15
+    Resort Basement = 16
+    Resort Laundry = 17
+    Resort Boxes = 18
+    Resort Books = 19
+    Resort Forcefield = 20
+    Resort Clutterswitch = 21
+    Resort Elevator = 22
+    Cliffside Snow = 23
+    Cliffside Grass = 25
+    Cliffside Whiteblock = 27
+    Gondola = 28
+    Glass = 32
+    Grass = 33
+    Cassette Block = 35
+    Core Ice = 36
+    Core Rock = 37
+    Glitch = 40
+    Internet Café = 42
+    Cloud = 43
+    Moon = 44
+</details>
+
+* `<staticMover>` Attaches this decal to solid entities within the relative collision box described by the attributes.
+  * `x(int)` and `y(int)` - the top-left corner of the static mover relative to the center of the decal (default: `0`).
+  * `width(int)` and `height(int)` - the dimensions of the static mover (default: `16`).
+  * Note that some solid entities, e.g. crumble blocks, may not work with static mover decals. 
+  * As of Everest version 3455 (dev), static mover decals attached to persistent solids like dash blocks will get removed when they do.
+* `<scared>` Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
+  * `hideRange(int)` - when the player gets within this many pixels of the decal, play the `hide` animation (default: `32`).
+  * `showRange(int)` - when the player gets farther than this many pixels from the decal while it is "hiding", play the `return` animation (default: `48`).
+  * `idleFrames(frames)`: defines the `idle` animation, which loops while we're not hiding (default: `"0"`).
+  * `hideFrames(frames)`: defines the `hide` animation, which plays when the player gets within `hideRange` (default: `"0"`).
+  * `hiddenFrames(frames)`: defines the `hidden` animation, which loops while we're hiding (plays after `hide` ends) (default: `"0"`).
+  * `showFrames(frames)`: defines the `return` animation, which plays when the player moves further than `showRange` (default: `"0"`).
+  *  You can optionally use `range(int)` instead of `hideRange` and `showRange` if you want them to be the same value.
+* `<light>` Adds a vertex light to the decal.
+  * `offsetX(float)` and `offsetY(float)` - the offset of the light from the center of the decal in pixels (default: `0`).
+  * `color(string)` - the color of the light as a hex string (default: `ffffff` which converts to white).
+  * `alpha(float)` - the transparency of the light, where `0` is fully transparent and `1.0` is fully opaque (default: `1.0`)
+  * The alpha of the light will start to decrease at a radius of `startFade(int)` (default: `16`) and will reach `0` at a radius of `endFade(int)` (default: `24`).
+* `<lightOcclude>` Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes.
+  * `x(int)` and `y(int)` - the top-left corner of the occluder relative to the center of the decal (default: `0`).
+  * `width(int)` and `height(int)` - the dimensions of the occluder (default: `16`).
+  * `alpha(float)` - the transparency of the occluder, where `0` is fully transparent and `1.0` blocks all light (default: `1.0`).
   * Requires Everest version 3396 or higher (beta/dev)
-* `<overlay>`: No Attributes - Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret.
+* `<overlay>` Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret. 
+  * No attributes. Ignores all other properties.
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
-  * Ignores all other properties.
   * Requires Everest version 3399 or higher (dev)
-* `<scale>`: Attributes: `scaleX(float)`, `scaleY(float)` - multiples the scale of the decal by the values provided. This scaling applies after any manual scaling set in Ahorn or Loenn.
+* `<scale>` Multiplies the scale of the decal by the values provided. This scaling applies after any manual scale set in Ahorn or Loenn.
+  * `multiplyX(float)` and `multiplyY(float)` - the values to multiply the decal scale by (default: `1.0`).
   * Requires Everest version 3442 or higher (dev)
-* `<randomizeFrame>`: No Attributes - Chooses a random starting frame for animated decals.
+* `<randomizeFrame>` Chooses a random starting frame for animated decals. No attributes.
   * Requires Everest version 3442 or higher (dev)
 
 ### Applying properties to multiple decals at once
