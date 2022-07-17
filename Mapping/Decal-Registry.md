@@ -15,10 +15,10 @@ Most properties have attributes which let you configure them. Some attributes mu
 * `int` - a non-decimal number, e.g. `offsetX="-3"`
 * `float` - a decimal number, e.g. `speed="0.4"`
 * `bool` - a value that must be true or false, e.g. `safe="true"`
-* `frames` - a list of decal frames using the sprite animation format. For example, `frames="0,1,3-5,6*3"` is the same as `frames="0,1,3,4,5,6,6,6"`
+* `frames` - a list of frames using sprite animation format, e.g. `frames="0,1,3-5,6*3"` or `frames="0,1,3,4,5,6,6,6"` (equivalent)
 
 Everest currently supports these properties:
-* `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect works by dividing the decal into horizontal "slices" and then moving each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
+* `<banner>` Makes the decal wave left-to-right in a [sine](https://en.wikipedia.org/wiki/Sine_wave) pattern. The effect divides the decal into horizontal "slices" and then moves each slice to make the entire decal look like it's waving. Used in vanilla for curtains, flowers, grass, etc.
   * `speed(float)` - the speed of the wave (default: `1.0`).
   * `amplitude(float)` - the peak of the wave at its strongest point (default: `1.0`).
   * `sliceSize(int)` - the height of each slice in pixels (default: `1`).
@@ -70,14 +70,14 @@ Everest currently supports these properties:
 * `<sound>` Adds a sound source to the decal.
   * `event(string)` - the name of the event to play.
 * `<bloom>` Adds a bloom point to the decal.
-  * `offsetX(float)` and `offsetY(float)` - the offset of the bloom point from the center of the decal in pixels (default: `0`).
+  * `offsetX(float)` and `offsetY(float)` - the offset of the bloom from the center of the decal in pixels (default: `0`).
   * `alpha(float)` - the transparency of the bloom, where `0` is fully transparent and `1.0` is fully opaque (default: `1.0`).
   * `radius(float)` - the radius of the bloom in pixels (default: `1.0`).
 * `<coreSwap>` Uses a different texture path for the decal depending on the core mode.
   * `coldPath(string)` - the path to use for cold mode.
   * `hotPath(string)` - the path to use for hot mode.
 * `<mirror>` Adds a reflection to the decal. Used in vanilla for the mirror decals in 5A.
-  * `keepOffsetsClose(bool)` - whether or not the mirror offset should appear slightly closer to the player (default: `false`).
+  * `keepOffsetsClose(bool)` - whether or not the reflection should appear slightly closer to the player (default: `false`).
   * To use, create a folder named `mirrormasks` on the same level as your `decals` folder, and create all the subfolders corresponding to the decal's original file path. Create a texture file with the same name as the original decal in this path (for example, `decals/modname/mytexture.png` will have a corresponding `mirrormasks/modname/mytexture.png` texture file). 
   * The red channel controls the horizontal offset of the reflection, and the green channel controls the vertical offset (the blue channel is unused). So 255 red and 255 green makes it the closest to the player, 0 red and 255 green makes it furthest horizontally, 255 red and 0 green makes it furthest vertically, and 0 red and 0 green makes it the furthest in both axis. Transparent pixels do not cast reflections.
 * `<solid>` Adds an invisible solid block to the decal. Used in vanilla for the resort roof decals.
@@ -136,10 +136,10 @@ Everest currently supports these properties:
 * `<scared>` Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
   * `hideRange(int)` - when the player gets within this many pixels of the decal, play the `hide` animation (default: `32`).
   * `showRange(int)` - when the player gets farther than this many pixels from the decal while it is "hiding", play the `return` animation (default: `48`).
-  * `idleFrames(frames)`: defines the `idle` animation, which loops while we're not hiding (default: `"0"`).
-  * `hideFrames(frames)`: defines the `hide` animation, which plays when the player gets within `hideRange` (default: `"0"`).
-  * `hiddenFrames(frames)`: defines the `hidden` animation, which loops while we're hiding (plays after `hide` ends) (default: `"0"`).
-  * `showFrames(frames)`: defines the `return` animation, which plays when the player moves further than `showRange` (default: `"0"`).
+  * `idleFrames(frames)`: the animation that loops while we're not hiding (default: `"0"`).
+  * `hideFrames(frames)`: the animation that plays when the player gets within `hideRange` (default: `"0"`).
+  * `hiddenFrames(frames)`: the animation that loops while we're hiding (default: `"0"`).
+  * `showFrames(frames)`: the animation that plays when the player moves further than `showRange` (default: `"0"`).
   *  You can optionally use `range(int)` instead of `hideRange` and `showRange` if you want them to be the same value.
 * `<light>` Adds a vertex light to the decal.
   * `offsetX(float)` and `offsetY(float)` - the offset of the light from the center of the decal in pixels (default: `0`).
@@ -149,13 +149,13 @@ Everest currently supports these properties:
 * `<lightOcclude>` Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes.
   * `x(int)` and `y(int)` - the top-left corner of the occluder relative to the center of the decal (default: `0`).
   * `width(int)` and `height(int)` - the dimensions of the occluder (default: `16`).
-  * `alpha(float)` - the transparency of the occluder, where `0` is fully transparent and `1.0` blocks all light (default: `1.0`).
+  * `alpha(float)` - the occluder transparency, where `0` blocks nothing and `1.0` blocks all light (default: `1.0`).
   * Requires Everest version 3396 or higher (beta/dev)
 * `<overlay>` Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret. 
   * No attributes. Ignores all other properties.
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
   * Requires Everest version 3399 or higher (dev)
-* `<scale>` Multiplies the scale of the decal by the values provided. This scaling applies after any manual scale set in Ahorn or Loenn.
+* `<scale>` Multiplies the scale of the decal by the values provided. Applies after any manual scale set in Ahorn or Loenn.
   * `multiplyX(float)` and `multiplyY(float)` - the values to multiply the decal scale by (default: `1.0`).
   * Requires Everest version 3442 or higher (dev)
 * `<randomizeFrame>` Chooses a random starting frame for animated decals. No attributes.
