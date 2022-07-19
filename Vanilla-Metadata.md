@@ -124,7 +124,6 @@ CompleteScreen:
     Scale: 2
     Start: [ -10.0, 2000.0 ]
     Center: [ -10.0, 1200.0 ]
-    Offset: [ 0.0, 0.0 ]
     Title:
         ASide: 'AREACOMPLETE_NORMAL'
         BSide: 'AREACOMPLETE_BSIDE'
@@ -1095,7 +1094,6 @@ CompleteScreen:
     Atlas: "Core"
     Start: [ 0.0, 200.0 ]
     Center: [ 0.0, 0.0 ]
-    Offset: [ -108.0, -110.0 ]
     Layers:
       - Type: "layer"
         Images: [ "01" ]
