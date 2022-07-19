@@ -1,6 +1,7 @@
 # Adding Custom Audio
 
 *   [Setting Yourself Up](#setting-yourself-up)
+*   [Audio Compression](#audio-compression)
 *   [Creating Banks](#creating-banks)
 *   [Custom Sounds](#custom-sounds)
 *   [Overwriting Vanilla Events](#overwriting-vanilla-events)
@@ -16,6 +17,15 @@ _FMOD Studio is compatible with WINE._
 :information_source: **Don't modify and share modified music, sfx, ui and master banks.**
 
 If you have any further questions regarding audio mods, ask for help in the #modding_help channel on the Discord server.
+
+## Audio Compression Options
+This is a optional trivial setup that will reduce your filesizes for all future banks significantly.
+
+1. Open the Celeste FMOD project in FMOD Studio: `fmodstudio20000celeste-project/FMOD Studio Celeste Project/celeste_audio.fspro`.
+2. On the dropdown at the top, select Edit > Preferences.
+3. Click on Build, then on Desktop in the "Project Platform" section.
+4. Scroll down until you can see the "Quality" parameter. This should be at 80 by default, but changing it to 50 will reduce filesizes significantly.
+![Build Preferences](https://cdn.discordapp.com/attachments/666336344997494785/998803875119247500/unknown.png)
 
 ## Creating Banks
 
