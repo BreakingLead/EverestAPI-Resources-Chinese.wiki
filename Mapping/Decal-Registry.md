@@ -30,6 +30,7 @@ Everest currently supports these properties:
 * `<smoke>` Makes the decal emit smoke particles. Used in vanilla for vents, chimneys, etc.
   * `offsetX(float)` and `offsetY(float)` - the offset of the emitter from the center of the decal in pixels (default: `1.0`).
   * `inbg(bool)` - whether or not to emit the particles in the background instead of the foreground (default: `false`).
+  * This property can be applied to a decal multiple times.
 * `<parallax>` Adds parallax to the decal. This shifts the decal's position as the camera moves to make it appear closer or farther from the screen.
   * `amount(float)` - the amount of parallax to apply. Use positive values for closer, negative for farther. For reference, Summit clouds use `0.1`.
 * `<depth>` Sets the Depth of the decal, allowing it to show up in front of or behind specific objects.
@@ -73,6 +74,7 @@ Everest currently supports these properties:
   * `offsetX(float)` and `offsetY(float)` - the offset of the bloom from the center of the decal in pixels (default: `0`).
   * `alpha(float)` - the transparency of the bloom, where `0` is fully transparent and `1.0` is fully opaque (default: `1.0`).
   * `radius(float)` - the radius of the bloom in pixels (default: `1.0`).
+  * This property can be applied to a decal multiple times.
 * `<coreSwap>` Uses a different texture path for the decal depending on the core mode.
   * `coldPath(string)` - the path to use for cold mode.
   * `hotPath(string)` - the path to use for hot mode.
@@ -86,7 +88,7 @@ Everest currently supports these properties:
   * `index(int)` - the sound surface index to use for e.g. footstep sounds (default: `14` [Resort Roof]). See the table below for reference.
   * `blockWaterfalls(bool)` - whether or not this surface blocks waterfalls (default: `true`).
   * `safe(bool)` - whether or not berries will collect on this surface (default: `true`). Requires Everest version 3442 or higher (dev).
-  * <u>Note</u>: you can apply multiple `<solid>` tags to a single `<decal>`.
+  * This property can be applied to a decal multiple times.
 
 <details>
   <summary>Click to expand Table of Sound Surface Indexes</summary>
@@ -146,11 +148,13 @@ Everest currently supports these properties:
   * `color(string)` - the color of the light as a hex string (default: `ffffff` which converts to white).
   * `alpha(float)` - the transparency of the light, where `0` is fully transparent and `1.0` is fully opaque (default: `1.0`)
   * The alpha of the light will start to decrease at a radius of `startFade(int)` (default: `16`) and will reach `0` at a radius of `endFade(int)` (default: `24`).
+  * This property can be applied to a decal multiple times.
 * `<lightOcclude>` Adds a light-blocking component to the decal in the shape of the rectangle described by the attributes.
   * `x(int)` and `y(int)` - the top-left corner of the occluder relative to the center of the decal (default: `0`).
   * `width(int)` and `height(int)` - the dimensions of the occluder (default: `16`).
   * `alpha(float)` - the occluder transparency, where `0` blocks nothing and `1.0` blocks all light (default: `1.0`).
   * Requires Everest version 3396 or higher (beta/dev)
+  * This property can be applied to a decal multiple times.
 * `<overlay>` Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret. 
   * No attributes. Ignores all other properties.
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
