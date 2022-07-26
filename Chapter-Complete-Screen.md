@@ -38,6 +38,7 @@ Putting multiple images in `Images` will create an animation:
         Scroll: [ 0.0 ]
         FrameRate: 6 # FPS
 ```
+Adding `Loop: false` to an animated layer will prevent the animation from looping and make it stop on the final frame instead (requires Everest version 3473 or newer).
 
 To create a parallax animation like vanilla endscreens, you can specify multiple layers and give them different `Position` and `Scroll` values:
 ```yaml
