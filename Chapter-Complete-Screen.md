@@ -1,21 +1,21 @@
 # Table of Contents
 
-* [Graphics](#graphics)
+* [Endscreen](#endscreen)
 * [Title](#title)
 * [Music](#music)
 * [Using Vanilla Endscreens](#using-vanilla-endscreens)
 
 # Chapter Complete Screen
 
-This page details how to customise the chapter complete screen for your map.
+This page details how to customize the chapter complete screen for your map.
 
-You will need to create a `meta.yaml` file for your map before starting (see [**Map Metadata**](Map-Metadata)).
+You will need to create a `meta.yaml` file for your map before starting (see [**Map Metadata**](Map-Metadata#setting-up-a-metayaml-file)).
 
-## Graphics
+## Endscreen
 
-The image that is displayed on the chapter complete screen is generally referred to as an "endscreen". Endscreens are made up of layers that are drawn in sequence to create a single image. The endscreen "canvas" is 1920x1080, but your images can be any size and can be scaled, shifted, etc. as needed.
+The image that is displayed on the chapter complete screen is generally referred to as an "endscreen". Endscreens are made up of layers that are drawn in sequence to create a single image. The endscreen canvas is 1920x1080, but your images can be any size and can be scaled, shifted, etc. as needed.
 
-If you want a static image as an endscreen, you can create a 1920x1080 image and add the following to your `meta.yaml`:
+To configure an endscreen, add a `CompleteScreen` section to the `meta.yaml` file for the map. Here's an example of a very basic endscreen using a static image:
 
 ```yaml
 CompleteScreen:
@@ -30,6 +30,8 @@ CompleteScreen:
   * **All images** in the atlas folder are loaded at once, so don't include any unnecessary files.
 * `Layers->Type` - the layer type. Use `"layer"` for image layers and `"ui"` for the [title](#title) layer.
 * `Layers->Images` - the list of images.
+
+The following sections show examples of different features and options for endscreens and image layers.
 
 ---
 
