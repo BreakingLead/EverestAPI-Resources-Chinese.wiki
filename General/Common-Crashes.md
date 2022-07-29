@@ -34,13 +34,13 @@ This error means that something wasn't initialised properly, and has a variety o
 
 ### When loading a save
 
-Currently, Viv's Helper causes Celeste to crash when you try to load into a save that's loaded into a map that's loaded (a state produced by using the Save and Quit from a map, then later disabling it).
+Currently, Viv's Helper causes Celeste to crash when you try to load into a save that tries to enter a map that isn't loaded (a state produced by using the Save and Quit from a map, then later disabling it).
 Either disable Viv's Helper and load the save, or reenable the mod the map is from.
 
 ### When alt-tabbing to/from Celeste
 
 It seems that Celeste sometimes crashes when its resolution changes while fullscreen, which happens when switching focus.
-You can try switching to the [FNA version](https://github.com/EverestAPI/Resources/wiki/FAQ#user-content-pc) of the game fixes this due to different fullscreen behaviour.
+You can try switching to the [FNA version](https://github.com/EverestAPI/Resources/wiki/FAQ#user-content-pc) of the game, which fixes this due to different fullscreen behaviour.
 
 ### Mentioning `at Celeste.Parallax..ctor`
 
@@ -73,7 +73,7 @@ Something went wrong with the sound engine used by Celeste.
 Possible fixes are:
 - Unplug/replug your speakers/headphones
 - Try a different set of speakers/headphones
-- Restart your audio drivers
+- Restart your audio drivers/your PC
 - Update your audio drivers
 
 
