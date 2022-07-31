@@ -14,7 +14,7 @@
 ## Prerequisites
 
 - Everest: https://everestapi.github.io/
-- Visual Studio 2015 or newer or another IDE with C# language support, or the cross-platform [dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). You need to have the .NET Framework >=4.5.2 targeting pack installed. In Visual Studio 2022 (latest) this will be the .NET Framework 4.6 targeting pack.
+- Visual Studio 2015 or newer or another IDE with C# language support, or the cross-platform [dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). You need to have the .NET Framework >=4.5.2 targeting pack installed. If you are using Visual Studio 2022 (latest), either install the [.NET Framework 4.5.2 Targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=42637) manually or install the .NET Framework 4.6 targeting pack and make your library target that instead (if you are using a template, this may require manually editing the `TargetFramework` in your .csproj file).
 
 
 ----
