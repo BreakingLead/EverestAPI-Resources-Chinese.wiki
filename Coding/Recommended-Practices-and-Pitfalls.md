@@ -23,12 +23,12 @@ if (level.Tracker.GetEntity<Player>() == null) {
 ```
 In this example, `Warn` is higher than our tag's minimum level, so the log will be printed:
 
-`(07/30/2022 21:09:02) [Everest] [Error] [MyMod/MyCustomEntity] Oh no, can't find the player!`
+`(07/30/2022 21:09:02) [Everest] [Warn] [MyMod/MyCustomEntity] Oh no, can't find the player!`
 
 Here is a quick reference for common `Logger` features:
 
 ```cs
-Logger.Log(LogLevel level, string tag, string str)          // Logs a message.
+Logger.Log(LogLevel level, string tag, string str)          // Logs a message (if minimum level met).
 Logger.Log(string tag, string str)                          // Logs a message at Verbose level.
 
 Logger.LogDetailed(LogLevel level, string tag, string str)  // Logs a message with a stack trace.
