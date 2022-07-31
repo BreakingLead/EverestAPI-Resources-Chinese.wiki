@@ -42,7 +42,7 @@ Note that `SetLogLevel` expects a tag prefix. A common setup is to have a single
 
 ## Other Logging Tools
 * Use the `logdetours` [debug command](Debug-Mode) to print all active [hooks](Making-Code-Mods#onceleste-hooks).
-* Use the `setloglevel [tag] [level]` debug command to override a tag's minimum log level.
+* Use the `setloglevel [tagPrefix] [level]` debug command to override a tag's minimum log level.
   * This can also be set persistently by editing the `LogLevels` key in the Everest settings file.
 * `Console.WriteLine()` will print directly to the log file.
   * :warning: Handy for quick debugging, but **do not use in a release build of your mod**.
