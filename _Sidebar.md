@@ -1,6 +1,6 @@
 ## Meta
-[**Home**](Home)  
-[**Contributing**](Home#Contributing)  
+[**Home**](wiki)  
+[**Contributing**](wiki#Contributing)  
 [**FAQ**](FAQ)  
 [**Useful Links**](Useful-Links)  
 
