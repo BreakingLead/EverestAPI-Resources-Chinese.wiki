@@ -20,6 +20,7 @@ Settings will be saved to and loaded from `Saves/modsettings-[modname].celeste`.
 - [**Attributes**](#attributes)
   - [**SettingName**](#SettingName)
   - [**SettingSubText**](#SettingSubText)
+  - [**SettingSubHeader**](#SettingSubHeader)
   - [**SettingNeedsRelauch**](#SettingNeedsRelauch)
   - [**SettingRange**](#SettingRange)
   - [**SettingNumberInput**](#SettingNumberInput)
@@ -101,6 +102,14 @@ If `SettingName` is not added, or the dialog id does not exist, the name of the 
 ```
 Adding the `SettingSubText` attribute to a property will add a description that will show when the option is selected.  
 If `description` is a dialog id, the associated dialog will be displayed.
+
+## SettingSubHeader
+```csharp
+[SettingSubHeader(string subheader)]
+```
+Adding the `SettingSubHeader` attribute to a property will add a subheader before that setting. The text of the subheader will be determined by using the `subheader` argument as a dialog ID, or the string itself if the dialog ID cannot be found.
+
+ℹ️ Requires Everest version 3505 or later.
 
 ## SettingNeedsRelauch
 ```csharp
