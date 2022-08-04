@@ -222,3 +222,12 @@ DecalRegistry.AddPropertyHandler("depth", delegate(Decal decal, XmlAttributeColl
         decal.Depth = int.Parse(attrs["value"].Value);
 });
 ```
+
+Make sure to factor in the decal scale for any custom properties. For example, the `solid` attribute has to adjust the width, height, and origin to make sure the hitbox is placed appropriately. The following extension methods can be used to make this easier.
+
+```cs
+public static Vector2 GetScaledOffset(this Decal self, float x, float y);
+public static float GetScaledRadius(this Decal self, float radius);
+public static void ScaleRectangle(this Decal self, ref float x, ref float y, ref float width, ref float height);
+public static void ScaleRectangle(this Decal self, ref int x, ref int y, ref int width, ref int height);
+```
