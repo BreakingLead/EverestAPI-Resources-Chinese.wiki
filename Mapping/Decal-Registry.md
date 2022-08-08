@@ -157,7 +157,7 @@ Everest currently supports these properties:
 * `<overlay>` Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret. 
   * No attributes. Ignores all other properties.
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
-  * Requires Everest version 3399 or higher (beta)
+  * Requires Everest version 3473 or higher (beta)
 * `<scale>` Multiplies the scale of the decal by the values provided. Applies after any manual scale set in Ahorn or Loenn.
   * `multiplyX(float)` and `multiplyY(float)` - the values to multiply the decal scale by (default: `1.0`).
   * Other Everest properties will automatically be adjusted based on the decal scale where necessary (e.g. offsets).
