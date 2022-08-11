@@ -22,8 +22,8 @@ https://github.com/dnSpyEx/dnSpy
 - Uses the ILSpy decompilation engine, but will not always be fully up to date.
 
 ### ILSpy (Cross-Platform)
-https://github.com/icsharpcode/ILSpy  
-https://github.com/icsharpcode/AvaloniaILSpy
+https://github.com/icsharpcode/ILSpy (Windows only)  
+https://github.com/icsharpcode/AvaloniaILSpy (cross-platform)
 - Decompilation engine used by Visual Studio and [Visual Studio Code C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
 - Includes a commandline tool for decompiling assemblies: [ILSpyCMD](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd)
 
