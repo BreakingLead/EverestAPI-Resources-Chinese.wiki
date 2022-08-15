@@ -149,7 +149,7 @@ If `UseActualDeltaTime` is true, the particle will be updated based on `Engine.R
 
 The `ParticleType` class contains a few enums that describe different particle behaviours:
 ```csharp
-pubic enum ColorModes {
+public enum ColorModes {
    Static, // Particle color will be set to `Color`.  
    Choose, // Particle color will be randomly chosen from `Color` and `Color2`.  
    Blink, // Particle color will be swap between `Color` and `Color2` every second.  
