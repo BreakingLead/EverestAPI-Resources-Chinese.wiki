@@ -77,7 +77,12 @@ Everest currently supports these properties:
   * This property can be applied to a decal multiple times.
 * `<coreSwap>` Uses a different texture path for the decal depending on the core mode.
   * `coldPath(string)` - the path to use for cold mode.
-  * `hotPath(string)` - the path to use for hot mode.
+  * `hotPath(string)` - the path to use for hot mode. Note: both of these paths are relative to the `Gameplay` atlas, not the `decals` folder, so the paths have to be prefixed with `decals/` if the textures are placed in that folder.
+* `<flagSwap>` Uses a different texture path for the decal depending on the state of a specified flag.
+  * `flag(string)` - the flag used to determine the state.
+  * `offPath(string)` - the path to use when the flag is off.
+  * `onPath(string)` - the path to use when the flag is on. Note: both of these paths are relative to the `Gameplay` atlas, not the `decals` folder, so the paths have to be prefixed with `decals/` if the textures are placed in that folder.
+  * Requires the most recent dev version of Everest.
 * `<mirror>` Adds a reflection to the decal. Used in vanilla for the mirror decals in 5A.
   * `keepOffsetsClose(bool)` - whether or not the reflection should appear slightly closer to the player (default: `false`).
   * To use, create a folder named `mirrormasks` on the same level as your `decals` folder, and create all the subfolders corresponding to the decal's original file path. Create a texture file with the same name as the original decal in this path (for example, `decals/modname/mytexture.png` will have a corresponding `mirrormasks/modname/mytexture.png` texture file). 
