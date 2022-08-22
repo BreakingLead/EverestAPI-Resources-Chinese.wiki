@@ -99,6 +99,16 @@ You can specify the colours of the banner and text that appear behind your icon 
 
 </details>
 
+You can also customize the texture used for the banner and the accent (the differently colored shape to the left of the banner) by placing it in the appropriate folder as follows (requires the latest dev version of Everest):
+
+If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
+- if you want a banner specific to your campaign, drop the textures in `Mods/yourmod/Graphics/Atlases/Gui/areaselect/foldername/title.png` and `accent.png`.
+- if you want a banner specific to one of your maps, drop the textures in `Mods/yourmod/Graphics/Atlases/Gui/areaselect/foldername/mapname_title.png` and `mapname_accent.png`.
+
+If you want the textures to be displayed as is, set the appropriate color to `ffffff` in Metadata.
+
+You will find the vanilla banner in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areaselect`.
+
 ## Map Scarf
 
 The scarf that appears behind your map's icon can also be changed by placing the texture for it in a folder that matches your campaign/map's path.
