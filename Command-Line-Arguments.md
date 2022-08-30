@@ -2,7 +2,7 @@ A list of all currently available arguments when running Celeste.exe from the co
 
 Some arguments can also be set through [Environment Variables](https://github.com/EverestAPI/Resources/wiki/Environment-Variables).
 
-For commands with options like `--graphics [driver]`, replace the word in brackets with the actual option, e.g. `--graphics OpenGL`.
+For commands with options, replace the brackets with the chosen option, e.g. `--graphics OpenGL`.
 
 ## Celeste (Vanilla)
 <pre>
@@ -37,6 +37,10 @@ For commands with options like `--graphics [driver]`, replace the word in bracke
 --nolog
     Launches Everest without writing to a log.txt.
 
+--loglevel [level]
+    Dev branch-only: Changes the default printed log level (verbose will print all logs).
+    options: error, warn, info, debug, verbose
+
 --debug
     Launches Everest in Debug mode.
 
@@ -50,8 +54,7 @@ For commands with options like `--graphics [driver]`, replace the word in bracke
     Dumps all graphics into ModDUMP folder.
 
 --headless
-    Launches Everest in headless mode.
-    * Currently causes Everest to crash ([#381](https://github.com/EverestAPI/Everest/issues/381)).
+    Launches Everest in headless mode (*currently crashes*).
 
 --whitelist [file]
     Sets the mod whitelist file.
@@ -72,5 +75,7 @@ For commands with options like `--graphics [driver]`, replace the word in bracke
 --everest-disabled
     Launches Celeste without Everest (not usable for speedruns).
 </pre>
+
+Headless mode currently crashes Everest ([#381](https://github.com/EverestAPI/Everest/issues/381)).
 
 For questions and feedback, please contact @coloursofnoise on the Celeste discord.
