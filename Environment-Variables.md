@@ -1,4 +1,4 @@
-Environment variables can be used to affect Everest, sometimes overlapping with in-game Settings or [Commandline Arguments](https://github.com/EverestAPI/Resources/wiki/Commandline-Arguments).  
+Environment variables can be used to affect Everest, sometimes overlapping with in-game Settings or [Command Line Arguments](https://github.com/EverestAPI/Resources/wiki/Command-Line-Arguments).  
 Variables can also be added to an `everest-env.txt` file next to `everest-launch.txt`, and will be loaded automatically by Everest.
 
 Note that some of these variables are not maintained/tested, and may not work as intended. Please [open an issue](https://github.com/EverestAPI/Everest/issues) and update this page if a broken variable is not already documented as such.
