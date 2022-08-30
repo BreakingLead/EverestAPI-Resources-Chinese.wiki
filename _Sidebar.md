@@ -7,7 +7,7 @@
 ## General
 [**Mod Structure**](Mod-Structure)  
 [**Debug Mode**](Debug-Mode)  
-[**Commandline Arguments**](Commandline-Arguments)  
+[**Command Line Arguments**](Command-Line-Arguments)  
 [**Environment Variables**](Environment-Variables)  
 [**Install Issues**](Everest-Install-Issues)  
 [**Common Crashes**](common-crashes)  
