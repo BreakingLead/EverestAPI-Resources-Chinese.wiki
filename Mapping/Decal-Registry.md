@@ -8,7 +8,7 @@ To start using it, first create a `DecalRegistry.xml` file in your Mod's root (n
   </decal>
 </decals>
 ```
-You can add as many `<decal>` tags as you want. The `path` attribute of `<decal>` is the path to your decal sprite relative to `Graphics/Atlases/Gameplay/decals/`. Inside of a `<decal>`, you can specify as many properties as you want, although not all of them are compatible with each other. If you run into a compatibility issue that you would like addressed, reach out an Everest Team member.
+You can add as many `<decal>` tags as you want. The `path` attribute of `<decal>` is the path to your decal sprite relative to `Graphics/Atlases/Gameplay/decals/` (for an animated decal, use the name of the texture without the frame number). Inside of a `<decal>`, you can specify as many properties as you want, although not all of them are compatible with each other. If you run into a compatibility issue that you would like addressed, reach out an Everest Team member.
 
 Most properties have attributes which let you configure them. Some attributes must be included for the property to be applied, but others are optional and will be given default values if not included. Each attribute has a data type that defines what values you can use:
 * `string` - a sequence of characters, e.g. `name="mystring"`
