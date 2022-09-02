@@ -75,3 +75,8 @@ Creating a `DynamicData` instance with a struct containing getters/properties wi
 Before it gets fixed, you need to use [reflections](#private-methods) to access the members.
 
 Just Don't Use Them:tm:
+
+## Tuple Deconstruction
+
+The tuple deconstruction syntax `(int a, int b) = (1, 2);`, including when used to deconstruct tuples of values in loops, **crashes on mono**.
+Instead, retrieve the tuple's members individually.
