@@ -74,7 +74,7 @@ Creating a `DynamicData` instance with a struct containing getters/properties wi
 
 Before it gets fixed, you need to use [reflections](#private-methods) to access the members.
 
-Just Don't Use Them:tm:
+Just Don't Use Them™
 
 ## Tuple Deconstruction
 
