@@ -69,12 +69,6 @@ The `dynamic` type can be used to bypass static type checking, which is useful f
 
 Use [`DynamicData`](../Making-Code-Mods#accessing-private-fieldspropertiesmethods) or [Reflection](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/reflection) instead.
 
-## [Tuple Types](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/value-tuples) (`ValueTuple`)
-*Not to be confused with [`Tuple`](https://docs.microsoft.com/en-us/dotnet/api/system.tuple).*
-
-Tuple types are convenient ways to group multiple pieces of data in a simple, lightweight structure.  
-**This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
-
 ## [`DynamicData`](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs) on [`struct`](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct) with getters
 Creating a `DynamicData` instance with a struct containing getters/properties will throw a `System.InvalidProgramException` on mono, this might be a [MonoMod bug](https://github.com/MonoMod/MonoMod/issues/84).
 
