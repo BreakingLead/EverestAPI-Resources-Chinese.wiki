@@ -28,8 +28,8 @@ https://github.com/icsharpcode/AvaloniaILSpy (cross-platform)
 - Includes a commandline tool for decompiling assemblies: [ILSpyCMD](https://github.com/icsharpcode/ILSpy/tree/master/ICSharpCode.ILSpyCmd)
 
 All of the above programs (dnSpy, ILSpy, ILSpyCMD) can be used to export the decompiled source for the game, which can then be opened and browsed with any editor. This code is unlikely to compile without modifications, as the decompilation process is not perfect and some compiler-generated types are included directly.
-### :warning: DO NOT UPLOAD THE DECOMPILED SOURCE CODE ANYWHERE
 
+### :warning: DO NOT UPLOAD THE DECOMPILED SOURCE CODE ANYWHERE :warning:
 
 # Executing code when specific events occur
 
