@@ -1,5 +1,15 @@
 There are some situations where you may want to use or extend functionality from another mod. This page will describe some of the common methods and recommendations based on your use case.
 
+# Table of contents
+* [Dependency Management](#dependency-management)
+* [Code Safety](#code-safety)
+* [Techniques](#techniques)
+  * [Direct Addition](#direct-addition)
+  * [ModInterop](#mod-interop)
+  * [Assembly Reference](#assembly-reference)
+  * [Reflection](#reflection)
+  * [Hooks](#hooks)
+
 # Dependency Management
 Before dealing with other mods, it's helpful to understand how Everest handles dependency loading. Dependencies are defined in a mod's [everest.yaml](everest.yaml-Setup) file. They can be specified as **required** or **optional** depending on the tags used. Required dependencies must be loaded before your mod will be loaded. Optional dependencies will be ignored if not enabled, but will be treated as required if they are enabled (more detailed info [here](Mod-Structure#optional-dependencies-for-everestyaml-advanced)). 
 
