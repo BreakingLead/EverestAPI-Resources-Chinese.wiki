@@ -42,7 +42,7 @@
 [**Mod Settings**](Mod-Settings)  
 [**Everest Events**](Everest-Events)  
 [**Understanding Input**](Understanding-Input)  
-[**Logging**](Logging)
+[**Logging**](Logging)  
 [**Recommended Practices**](Recommended-Practices-and-Pitfalls)  
 
 ## Code Additions
