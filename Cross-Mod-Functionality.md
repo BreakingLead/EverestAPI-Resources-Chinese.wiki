@@ -44,7 +44,7 @@ It may seem obvious, but the easiest, safest way to implement any new feature in
 ## ModInterop
 [ModInterop](https://github.com/MonoMod/MonoMod/blob/master/README-ModInterop.md) is a MonoMod feature and the closest thing we have to an "official" API. One mod creates a set of methods to export, and then other mods can import them as delegates using `MonoMod.Interop`. If the dependency is disabled, the delegate will be null, otherwise you can invoke it to access the other mod's features without adding a direct dependency. 
 
-Of course, a mod must first create the API for others to use it. Consider reaching out to a mod creator about adding a ModInterop API if there are fields, methods, or objects that you need to access inside of your mod. You can also consider it for your own mod! Just remember, an **API is a contract**. Modders who use your API will expect it to work until at least the next major version of your mod. It's also recommended to document your API, at minimum with the version each method was added.
+Of course, a mod must first create the API for others to use it. Consider reaching out to a mod creator about adding a ModInterop API if there are fields or methods that you need to access inside of your mod. You can also consider it for your own mod! Just remember, an **API is a contract**. Modders who use your API will expect it to work until at least the next major version of your mod. It's also recommended to document your API, at minimum with the version each method was added.
 
 Here is an example using an excerpt from the [Communal Helper API](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/ModInterop.cs) vs. how we could use it in another mod:
 ```csharp
