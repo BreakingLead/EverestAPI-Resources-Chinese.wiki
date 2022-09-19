@@ -1,4 +1,3 @@
-# Logging
 Logging is a great resource for debugging, but care should be taken to control the amount of logs you are sending in release builds. Writing to the log file consumes game resources, and spamming messages to a log makes it harder to read and less useful for other users and developers.
 
 ## Using the `Logger` class
