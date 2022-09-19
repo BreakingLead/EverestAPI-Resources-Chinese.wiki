@@ -18,7 +18,7 @@ if (Everest.Loader.TryGetDependency(communalHelper, out _) {
   communalHelperLoaded = true;
 }
 ```
-If we add Communal Helper as an optional dependency, `MyModule.Load()` will be called after Communal Helper loads. We can then set `communalHelperLoaded` and use that as a wrapper for any direct references we make. However, this only works if you design your mod to function with or without the dependency. If your mod breaks without it, it should be a required dependency.
+If we add Communal Helper as an optional dependency, `MyModule.Load()` will be called after Communal Helper loads. We can then use `communalHelperLoaded` as a wrapper for any direct references we make. However, this only works if you design your mod to function with or without the dependency. If your mod breaks without it, it should be set as required.
 
 # Code Safety
 An important thing to note about Celeste modding is that the usual convention of [access modifiers](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/access-modifiers) to mark code as accessible or extensible does not apply. Just because a method is marked as `public` does not mean that it is safe to be used outside of the mod -- in many cases, the access modifiers are holdovers from the original game, which was not designed to be referenced from other assemblies. In the same way, marking a method as `private` does not mean another mod cannot access it. Tools like [reflection](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/reflection) can be used to get around these restrictions.
@@ -65,9 +65,9 @@ The most straightforward way to use a mod interface is to reference the other mo
 // using namespace Celeste.Mod.CommunalHelper.DashStates;
 bool inDreamTunnelState = player.StateMachine.State == DreamTunnelDash.StDreamTunnelDash;
 ```
-This is the same example as before, except it references the original field directly. The code is simpler, but requires us to add an assembly reference for Communal Helper to the project. If your source is public, anyone who builds the project (including any autobuild workflow) would need the dependency as well. Distributing a dependency directly is generally discouraged (and, depending on the license, illegal) unless you use a tool like [mono-cil-strip](https://linux.die.net/man/1/mono-cil-strip), which removes the source code but still allows you to build against the DLL. If the interface you use is changed in a future update, you will have to update your code and the stripped DLL.
+This is the same example as before, except it references the original field directly. The code is simpler, but requires us to add an assembly reference for Communal Helper to the project. If your source is public, anyone who builds the project (including any autobuild workflow) would need the dependency as well. Distributing a dependency directly is discouraged (and, depending on the license, illegal) unless you use a tool like [mono-cil-strip](https://linux.die.net/man/1/mono-cil-strip) to remove the source code but still allow building against the DLL. If the interface is changed in a future update, you will have to update your code and the stripped DLL.
 
-If you want to use something that is not marked as `public` (or `protected` from a derived class), you will have to use reflection.
+If you want to use something not marked as `public` (or `protected` from a derived class), you will have to use reflection.
 
 ## Reflection
 [Reflection](https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/reflection) is a tool that lets you dynamically create and use types, methods, etc. at runtime. ModInterop and [DynamicData](https://github.com/EverestAPI/Resources/wiki/Making-Code-Mods#accessing-private-fieldspropertiesmethods) use reflection internally.
