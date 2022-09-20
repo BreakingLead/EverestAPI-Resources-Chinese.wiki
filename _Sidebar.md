@@ -43,6 +43,7 @@
 [**Everest Events**](Everest-Events)  
 [**Understanding Input**](Understanding-Input)  
 [**Logging**](Logging)  
+[**Cross-Mod Functionality**](Cross-Mod-Functionality)  
 [**Recommended Practices**](Recommended-Practices-and-Pitfalls)  
 
 ## Code Additions
