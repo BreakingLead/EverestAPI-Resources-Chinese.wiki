@@ -50,7 +50,7 @@ bool inDreamTunnelState = player.StateMachine.State == (CommunalHelperImports.Ge
 ```
 Communal Helper exports the field as a method, which lets our mod import it as a delegate. We can then use some logic to return a default value if Communal Helper was not loaded and the delegate is null, but otherwise we can call the delegate to get the original field. 
 
-To use a ModInterop API, you should add an **optional dependency** for the mod with the version that the interface was added. In the above example, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
+ℹ️  To use a ModInterop API, you should add an **optional dependency** for the mod with the version that the interface was added. In the above example, `GetDreamTunnelDashState` was added in Communal Helper 1.13.3, so that would be the minimum version we use in our everest.yaml.
 
 Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Achievement Helper](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
@@ -71,7 +71,7 @@ This is the same example as before, except it references the original field dire
 
 The code is simpler, but requires us to add an assembly reference for Communal Helper to the project. If your source is public, anyone who builds the project (including any autobuild workflow) will need the added dependency as well. Distributing a dependency directly is discouraged (and, depending on the license, illegal) unless you use a tool like [mono-cil-strip](https://linux.die.net/man/1/mono-cil-strip) to remove the source code but still allow building against the DLL. If the interface is changed in a future update, you will have to update your code and the stripped DLL.
 
-If your code references a dependency that isn't loaded, **the game will hard crash**. You can avoid this by making it a required dependency, or adding a check for optional dependencies to see if they are loaded before you reference them.
+⚠️ If your code references a dependency that isn't loaded, **the game will hard crash**. You can avoid this by making it a required dependency, or adding a check for optional dependencies to see if they are loaded before you reference them.
 
 A common implementation of this check looks like this:
 ```csharp
