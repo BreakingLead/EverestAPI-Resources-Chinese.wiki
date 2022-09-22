@@ -54,7 +54,7 @@ Communal Helper exports the field as a method, which lets our mod import it as a
 
 Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Achievement Helper](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
-- [BGswitch](https://github.com/CommunalHelper/BGswitch/blob/dev/Code/BGswitchInterop.cs)
+- [BGswitch](https://github.com/CommunalHelper/BGswitch#api)
 - [Communal Helper](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/ModInterop.cs)
 - [Frost Helper](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
 - [Gravity Helper](https://gist.github.com/swoolcock/c0d2a708a393c2c762ad8abf614a941b)
