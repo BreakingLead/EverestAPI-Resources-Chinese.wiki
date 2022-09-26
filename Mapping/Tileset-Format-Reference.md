@@ -90,5 +90,4 @@ To add an AnimatedTile to a tileset mask, add the `name` of the AnimatedTile to 
 ```
 Multiple AnimatedTiles can be added to a mask, separated by commas, and will be chosen from randomly.
 
-:information_source: AnimatedTiles are only displayed for Solid Tiles by default, and will not show up on most tile entities (DashBlock, CoverupWall, etc...)  
-:warning: AnimatedTiles currently do not work with BackgroundTiles, however this may be added by Everest in a future update.
+:information_source: AnimatedTiles are only displayed for terrain tiles by default, and will not show up on most tile entities (DashBlock, CoverupWall, etc...) 
