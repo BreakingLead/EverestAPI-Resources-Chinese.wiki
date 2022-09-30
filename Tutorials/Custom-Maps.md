@@ -13,6 +13,7 @@
 *    [Adding Custom Entities](#adding-custom-entities)
 *    [Changing in-game text](#changing-the-in-game-text)
 *    [Adding Custom Graphics](#adding-custom-graphics)
+*    [Additional Metadata](#additional-metadata)
 
 </details>
 
@@ -144,6 +145,7 @@ The process for adding custom graphics to your map depends on what those graphic
 *    [Decals and Stylegrounds](#decals-and-stylegrounds-backgrounds)
 *    [Entities](#entities-vanilla-and-modded)
 *    [Overworld UI](#overworld-ui)
+*    [Endscreens](#endscreens)
 
 </details>
 
@@ -180,3 +182,20 @@ Celeste
 ```
 
 A full reference for the UI elements that can be customized is available in the [UI Customization Guide](Customizing-the-UI).
+
+
+### Endscreens
+Endscreens must be defined in your map's `.meta.yaml` file. Please see the [Additional Metadata](#additional-metadata) section for details.
+
+
+## Additional Metadata
+Custom Endscreens, your map's position on the overworld mountain, as well as some other customization for your map, need to be defined in your map's metadata. However, adding fields for every bit of customization to Lönn would be cluttered and very difficult to use.
+
+For these features, we can use a special metadata file that uses the [YAML:link:](https://en.wikipedia.org/wiki/YAML) format, similar to the `everest.yaml` file.
+
+**This file must be placed next to your map `.bin` file. It must have the same name, but with the `.meta.yaml` extension instead of `.bin`.**
+
+For example, a map file called `MyAwesomeMap.bin` would need a metadata file called `MyAwesomeMap.meta.yaml`.
+
+A full list of the currently available options for the metadata file are available on the [Map Metadata Page](map-metadata).  
+If you are looking to replicate a vanilla chapter's metadata, they are available in the `.meta.yaml` format on the [Vanilla Metadata Reference](vanilla-metadata).

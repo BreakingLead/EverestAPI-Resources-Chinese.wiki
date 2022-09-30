@@ -4,10 +4,11 @@
 [**Useful Links**](Useful-Links)  
 
 ## Tutorials
-[**Custom Maps**]()  
+[**Custom Maps**](Custom-Maps)  
 [**Cutscenes**]()  
 [**Texture Packs**]()  
 [**Code Mods**]()  
+[**Publishing Mods**]()  
 
 ## How-To Guides
 
