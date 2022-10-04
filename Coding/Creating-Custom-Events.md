@@ -22,7 +22,7 @@ If an Event Trigger is placed on the edge of a screen, it may be necessary to se
 
 
 ## `OnCustomEvent`
-Hooking [`EventTrigger.OnCustomEvent`](Everest-Events#EventTrigger) provides a way to execute nearly any action when an EventTrigger is entered.
+Hooking [`EventTrigger.OnEventTrigger`](Everest-Events#EventTrigger) provides a way to execute nearly any action when an EventTrigger is entered.
 Simply check that the eventID matches the desired event, and return `true` if it does, to notify the game that an appropriate event has been found.
 
 :warning: While this can be a convenient way to test code, it is only recommended if there are no other predefined options.  
