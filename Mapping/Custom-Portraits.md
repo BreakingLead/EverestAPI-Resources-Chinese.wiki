@@ -1,5 +1,7 @@
 Create a file named Portraits.xml in your Graphics folder (see [here](Mod-Structure) for how to set that up).
 
+ℹ️ If your `Portraits.xml` file is *not* in the top level of the Graphics folder (giving it a unique path is recommended for maps) then it needs to be added to your map's metadata. 
+
 Follow this example, replacing {yourportrait} with the name of your portrait:
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
