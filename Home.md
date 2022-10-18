@@ -38,7 +38,7 @@ If you want to modify this wiki using git, follow the instructions [here:link:](
 If you plan on moving or renaming files, please use [`git filter-repo --path-rename`:link:](https://github.com/newren/git-filter-repo) to change their paths in history. GitHub wikis cannot handle renamed files. For prominent pages that may be linked to often, keep the original page with a link to the renamed one.  
 Note that all relative links to other wiki pages should be treated as if all files are in the same folder.
 
-If you are working on a page, add it to the [In Progress](#In-Progress) section of this article.
+If you are working on a page, add it to the [In Progress](#in-progress) section of this article.
 
 For any questions, join the celeste [Discord:link:](https://discord.gg/6qjaePQ) and ask under #modding_help
 
