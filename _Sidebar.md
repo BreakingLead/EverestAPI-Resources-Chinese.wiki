@@ -1,8 +1,20 @@
-## Meta
 [**Home**](Home)  
 [**Contributing**](Home#Contributing)  
 [**FAQ**](FAQ)  
 [**Useful Links**](Useful-Links)  
+
+## Tutorials
+[**Custom Maps**](Custom-Maps)  
+<!--[**Cutscenes**]()  
+[**Texture Packs**]()  
+[**Code Mods**]()  
+[**Publishing Mods**]()  
+
+## How-To Guides
+
+<!--## Explanation-->
+
+## Reference
 
 ## General
 [**Mod Structure**](Mod-Structure)  
