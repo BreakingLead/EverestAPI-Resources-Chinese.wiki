@@ -11,6 +11,8 @@ Enabling Debug Mode gives you access to some debug functions hidden in the game.
 
 :information_source: The `~`/`` ` `` key(s) may not be present on all keyboard layouts. Most layouts will have corresponding keys for `OemTilde` and `Oem8`, but due to the inconsistency the use of the rebindable key (default `.`) is recommended.
 
+:information_source: `F1`, `F2`, and `F3` are used by vanilla Celeste to reload various assets within levels, but are made redundant by the `F5` reload in Everest.
+
 ## Keys available in the debug map
 
 This debug map is especially useful to teleport around in the game.  
@@ -42,3 +44,5 @@ Debug mode also gives access to a `~DEBUG~` option in the main menu: this is the
 
 * Everything is unlocked by default.
 * When you start a level, all your collected strawberries for that level are reset.
+
+
