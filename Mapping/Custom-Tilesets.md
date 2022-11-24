@@ -54,7 +54,7 @@ At the end of the `ForegroundTiles.xml` file, just before the `</Data>` line, co
 ```xml
 <Tileset id="w" copy="z" path="yournickname/campaignname/tilesetname" sound="8"/>
 ```
-* Replace `w` by the id you want, that is not one already used (so do not use 1, 3 to 9, a to o, y and z). **This id has to be 1 character long.**
+* Replace `w` by the id you want, that is not one already used (so do not use 1, 3 to 9, G, a to o, y and z). **This id has to be 1 character long.**
 * The `copy` value sets which template the tileset uses. **Use `y` for 0x0ade's template**, or use `z` for the vanilla template.
 * Replace `yournickname/campaignname/tilesetName` by your nickname, your map or campaign name, and what you want to call your tileset. Remember those names, you will need them in the next step.
 * Replace `8` by whatever sound you want (see [below](#Tileset-sound-IDs) for the list).
