@@ -34,7 +34,7 @@
     *   [Water](#water)
     *   [Spinning/Moving Blades/Dust Bunnies/Stars](#spinningmoving-bladesdust-bunniesstars)
     *   [Keys](#keys)
-    *   [Locked Doors](#locked-doors)
+    *   [Lock Blocks (Locked Doors)](#lock-blocks-locked-doors)
     *   [Sinking Platforms](#sinking-platforms)
     *   [Moving Platforms](#moving-platforms)
     *   [Trigger Spikes / Dust](#trigger-spikes--dust)
@@ -251,7 +251,7 @@ They follow across a set path, whether it be circular or a straight line back an
 
 Once you collect one, it will remain with you unless you use it, even if you die. They serve no other purpose than open a Locked Door.
 
-### Locked Doors
+### Lock Blocks (Locked Doors)
 
 These doors can only be opened with a Key, once you get close enough. Once it's opened, it will remain that way, even if you die.
 
