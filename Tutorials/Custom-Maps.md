@@ -126,7 +126,7 @@ For example:
 - `MyName/MyExampleMod` becomes `MyName_MyExampleMod`
 - `Words with spaces` becomes `Words_with_spaces`
 
-As a general rule, whenever there is text in-game surrounded by braces (`{}`) or square brackets (`[]`) it can be added to the Dialog File as a Dialog Key.
+As a general rule, whenever there is text in-game surrounded by braces (`{}`) or square brackets (`[]`) it can be added (without the brackets) to the Dialog File as a Dialog Key.
 
 For example, if your map name is displayed as `{MyName_MyExampleMod_MyMapName}` it can be customized like this:
 ```
