@@ -60,3 +60,10 @@ https://github.com/EverestAPI/Everest/blob/dev/Celeste.Mod.mm/Mod/Module/Everest
 ### EverestModuleSettings SubMenus
 https://github.com/EverestAPI/Everest/pull/325  
 (should be added to the [Mod Settings](Mod-Settings) page)
+
+### CustomTextVignette Improvements
+https://github.com/EverestAPI/Everest/pull/531
+
+### Unpause Everest Event
+https://github.com/EverestAPI/Everest/pull/558  
+(should be added to the [Everest Events](Everest-Events) page)
