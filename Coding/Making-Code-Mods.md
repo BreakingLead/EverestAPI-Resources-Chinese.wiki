@@ -53,7 +53,7 @@ Once you found the method you want to modify, you can use `On.Celeste` or `IL.Ce
 
 Those hooks allow to "replace" a method in vanilla with your own method. You can call the original method when/if you want, by using the `orig` parameter passed to the hook.
 
-For example, [Extended Variants:link:](https://github.com/max4805/Everest-ExtendedVariants) use the following to make the game think wall-jumping is always impossible:
+For example, [Extended Variants:link:](https://github.com/max4805/ExtendedVariantMode) use the following to make the game think wall-jumping is always impossible:
 ```cs
 public void Load() {
     On.Celeste.Player.WallJumpCheck += modPlayerWallJumpCheck;
@@ -161,7 +161,7 @@ dashAttackTimer = 0.3f * determineDashLengthFactor();
 ```
 The dash attack timer (determining dash length) is now multiplied with an arbitrary factor, pulled from mod settings.
 
-[Extended Variants:link:](https://github.com/max4805/Everest-ExtendedVariants/tree/master/ExtendedVariantMode/Variants) rely a lot on IL hooks, to slightly alter game mechanics (like gravity and maximum fall speed, for example), so it has a lot of examples of these.
+[Extended Variants:link:](https://github.com/max4805/Everest-ExtendedVariants/tree/master/Variants) rely a lot on IL hooks, to slightly alter game mechanics (like gravity and maximum fall speed, for example), so it has a lot of examples of these.
 
 **Please note that IL code is slightly different between the XNA and FNA versions, at least on Steam**. Testing IL hooks against both versions is highly recommended.
 
