@@ -53,11 +53,11 @@ Everest currently supports these properties:
     Seeker = -200
     Particles = -8000
     Above = -8500
+    Spinners = -8500
     Solids = -9000
     FGTerrain = -10000
     FGDecals = -10500
     DreamBlocks = -11000
-    CrystalSpinners = -11500
     PlayerDreamDashing = -12000
     Enemy = -12500
     FakeWalls = -13000
