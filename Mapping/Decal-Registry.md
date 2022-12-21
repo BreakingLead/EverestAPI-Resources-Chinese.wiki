@@ -82,7 +82,6 @@ Everest currently supports these properties:
   * `flag(string)` - the flag used to determine the state.
   * `offPath(string)` - the path to use when the flag is off.
   * `onPath(string)` - the path to use when the flag is on. Note: both of these paths are relative to the `Gameplay` atlas, not the `decals` folder, so the paths have to be prefixed with `decals/` if the textures are placed in that folder.
-  * Requires the most recent dev version of Everest.
 * `<mirror>` Adds a reflection to the decal. Used in vanilla for the mirror decals in 5A.
   * `keepOffsetsClose(bool)` - whether or not the reflection should appear slightly closer to the player (default: `false`).
   * To use, create a folder named `mirrormasks` on the same level as your `decals` folder, and create all the subfolders corresponding to the decal's original file path. Create a texture file with the same name as the original decal in this path (for example, `decals/modname/mytexture.png` will have a corresponding `mirrormasks/modname/mytexture.png` texture file). 
@@ -92,7 +91,7 @@ Everest currently supports these properties:
   * `width(float)` and `height(float)` - the dimensions of the solid (default: `16`).
   * `index(int)` - the sound surface index to use for e.g. footstep sounds (default: `14` [Resort Roof]). See the table below for reference.
   * `blockWaterfalls(bool)` - whether or not this surface blocks waterfalls (default: `true`).
-  * `safe(bool)` - whether or not berries will collect on this surface (default: `true`). Requires Everest version 3442 or higher (beta).
+  * `safe(bool)` - whether or not berries will collect on this surface (default: `true`).
   * This property can be applied to a decal multiple times.
 
 <details>
@@ -139,7 +138,7 @@ Everest currently supports these properties:
   * `x(int)` and `y(int)` - the top-left corner of the static mover relative to the center of the decal (default: `0`).
   * `width(int)` and `height(int)` - the dimensions of the static mover (default: `16`).
   * Note that some solid entities, e.g. crumble blocks, may not work with static mover decals. 
-  * As of Everest version 3455 (beta), static mover decals attached to persistent solids like dash blocks will get removed when they do.
+  * Static mover decals attached to persistent solids like dash blocks will get removed when they do.
 * `<scared>` Makes a decal play certain animations depending on how close a player is to it. Used for certain plants in Farewell.
   * `hideRange(int)` - if the player gets within `hideRange` pixels, "hide" the decal (default: `32`).
   * `showRange(int)` - if the player moves further away than `showRange` pixels while we're hiding, "show" the decal (default: `48`).
@@ -162,13 +161,10 @@ Everest currently supports these properties:
 * `<overlay>` Overrides a tile entity's texture with the decal's texture (including transparency) where they overlap. Equivalent to object tiles. Allows you to e.g. add a "crack" decal to the edge of a dash block to indicate a secret. 
   * No attributes. Ignores all other properties.
   * Supports any tile entity with a Tile Interceptor component. Supported vanilla entities are: Coverup Wall, Crumble Wall On Rumble, Dash Block, Exit Block, Fake Wall, Falling Block, Badeline Boss Moving Block, and Intro Crusher.
-  * Requires Everest version 3473 or higher (beta)
 * `<scale>` Multiplies the scale of the decal by the values provided. Applies after any manual scale set in Ahorn or Loenn.
   * `multiplyX(float)` and `multiplyY(float)` - the values to multiply the decal scale by (default: `1.0`).
   * Other Everest properties will automatically be adjusted based on the decal scale where necessary (e.g. offsets).
-  * Requires Everest version 3442 or higher (beta)
 * `<randomizeFrame>` Chooses a random starting frame for animated decals. No attributes.
-  * Requires Everest version 3442 or higher (beta)
 
 ### Applying properties to multiple decals at once
 If you need have multiple decals in your mod that need the same properties, you can apply properties to all of them, without having to duplicate the same `<decal>` element. There are two ways to do so:
