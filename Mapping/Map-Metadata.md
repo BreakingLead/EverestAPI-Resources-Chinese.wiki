@@ -139,9 +139,9 @@ You will find the vanilla chapter card in the graphics dump (check the [Useful L
 
 First you need to mask your checkpoint images to look like vanilla ones: [follow the instructions to do that here](Mapping-FAQ#how-do-i-add-a-checkpoint-mask-onto-my-custom-checkpoints).
 
-Then, if your map is in Mods/yourmodname/Maps/**mapfolder/mapname**.bin, you should drop your checkpoint images to this location for them to work:
+Then, if your map is in Mods/yourmodname/Maps/**yournickname/campaignname/mapname**.bin, you should drop your checkpoint images to this location for them to work:
 
-Mods/yourmodname/Graphics/Atlases/Checkpoints/**mapfolder/mapname**/side/roomname.png
+Mods/yourmodname/Graphics/Atlases/Checkpoints/**yournickname/campaignname/mapname**/side/roomname.png
 
 Replace `side` with A, B or C, and `roomname` with the name of the room the checkpoint is in, or `start` for the starting checkpoint.
 
