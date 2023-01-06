@@ -78,7 +78,7 @@ Do also note that if you want your level to end upon collecting the heart you'll
 
 You can define the map icon in Ahorn, in the Title Banner Icon field of the Map > Metadata menu.
 
-If you want to use a custom icon, place it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/campaignname/mymapicon.png` (and `mymapicon_back.png` for the icon's back), then use `areas/yournickname/campaignname/mymapicon` as the map's icon.
+If you want to use a custom icon, place it in `Mods/yourmodname/Graphics/Atlases/Gui/areas/yournickname/campaignname/mymapicon.png` (and `mymapicon_back.png` for the icon's back), then use `areas/yournickname/campaignname/mymapicon` as the map's icon. The icon should be 180x180.
 
 ## Map Banner
 
