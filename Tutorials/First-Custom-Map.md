@@ -15,6 +15,7 @@ This page assumes that you have already set up [Everest:link:](https://everestap
 *    [Playing your map](#playing-your-map)
 *    [Adding more rooms](#adding-more-rooms)
 *    [Changing the name](#changing-the-name)
+*    [Packaging your mod](#packaging-your-mod)
 *    [Tips and tricks](#tips-and-tricks)
 
 </details>
@@ -112,6 +113,12 @@ MyName_MyExampleMod_MyMap= My First Map
 ```
 
 This will set both the name of the map and the name of the campaign in the level select menu.
+
+# Packaging your mod
+Since you already have the `everest.yaml` set up for your mod, all that is needed to package it is to compress it into a zip archive.
+
+:warning: Make sure to zip the *contents* of your mod folder, not the folder itself
+![Archive the mod folder](https://media.discordapp.net/attachments/482966716352299040/1011002493607608340/zip.png)
 
 # Tips and tricks
 ## Ending the level
