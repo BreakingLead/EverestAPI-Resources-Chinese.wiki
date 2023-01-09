@@ -49,7 +49,7 @@ _(By the way, if you want to replace Madeline with some other character, you wil
 
 
 ## Modifying Animation Data
-Configuration for dirrent textures are stored in the `.xml` files that are located in the *game's* `Content/Graphics/` folder (not the graphics dump):
+Configuration for different textures are stored in the `.xml` files that are located in the *game's* `Content/Graphics/` folder (not the graphics dump):
 - `ForegroundTiles.xml`, `BackgroundTiles.xml` and `AnimatedTiles.xml` [define how tilesets are drawn](Tileset-Format-Reference.md).
 - `CompleteScreens.xml` defines how chapter complete screen components are arranged.
 - `Sprites.xml`, `SpritesGui.xml`, and `Portraits.xml` define animation data for some animated sprites (others are defined in code).
@@ -63,7 +63,7 @@ A guide is available on the [Adding Custom Audio](Adding-Custom-Audio#overwritin
 
 
 ## SkinModHelper
-In order to make managing multiple installed skin mods easier, it is encouraged to configure them to make use of the [SkinModHelper mod](https://github.com/bigkahuna443/SkinModHelper).
+In order to make managing multiple installed skin mods easier, it is encouraged to configure them to make use of the [SkinModHelper mod](https://github.com/bigkahuna443/SkinModHelper). If you do so, make sure to add SkinModHelper as a dependency in your everest.yaml file.
 
 This mod provides an in-game setting that can be used to easily toggle between skin mods, instead of requiring the player to disable and enable each mod to avoid conflicts.
 
