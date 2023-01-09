@@ -18,13 +18,7 @@
 </details>
 
 
-## Required Software
-- [Everest:link:](https://everestapi.github.io) for loading and playing custom maps and other mods.
-- [Lönn:link:](https://github.com/CelestialCartographers/Loenn) for creating maps.
-- Any text editor
-- Any program that can create `.zip` archive files ([7zip:link:](http://7-zip.org/) is a free and reliable option).
-- (*Optional*) [FMOD Studio **Version 1**:link:](http://studio.fmod.com/download#fmodstudio) for adding custom music.
-- (*Optional*) Any art program suitable for pixel art ([LibreSprite:link:](https://libresprite.github.io) is a good free option).
+## [Required Software](Required-Software)
 
 
 ## Mod Setup

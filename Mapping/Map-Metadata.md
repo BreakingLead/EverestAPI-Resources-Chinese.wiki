@@ -36,7 +36,6 @@ To set up a meta.yaml file, either create a blank `mapname.meta.yaml`, or grab o
 
 </details>
 
-</div>
 
 # Overworld
 

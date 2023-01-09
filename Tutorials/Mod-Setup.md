@@ -1,4 +1,7 @@
 # Setting up a Mod
+
+## [Required Software](Required-Software)
+
 ## Mod Setup
 After installing Everest, open the folder on your computer where Celeste is installed. This page has some information on how to find it if you are unsure: <https://www.pcgamingwiki.com/wiki/Glossary:Game_data#Installation_folder>
 
