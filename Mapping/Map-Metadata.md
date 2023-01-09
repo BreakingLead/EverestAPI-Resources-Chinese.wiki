@@ -107,7 +107,7 @@ If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
 
 If you want the textures to be displayed as is, set the appropriate color to `ffffff` in Metadata.
 
-You will find the vanilla banner in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areaselect`.
+You will find the vanilla banner in the graphics dump (check the [Useful Links](Useful-Links) page), in `Graphics/Atlases/Gui/areaselect`.
 
 ## Map Scarf
 
@@ -117,7 +117,7 @@ If your map is in `Mods/yourmod/Maps/foldername/mapname.bin`:
 - if you want a scarf specific to your campaign, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/foldername/hover.png` 
 - if you want a scarf specific to one of your maps, drop it in `Mods/yourmod/Graphics/Atlases/Gui/areas/foldername/mapname_hover.png`
 
-You will find the vanilla scarf in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areas/hover.png`.
+You will find the vanilla scarf in the graphics dump (check the [Useful Links](Useful-Links) page), in `Graphics/Atlases/Gui/areas/hover.png`.
 
 ## Chapter Card
 
@@ -133,7 +133,7 @@ Here is an example setup for a map in `Mods/CardTestMod/Maps/SSM24/cardtest/test
 
 ![image](https://cdn.discordapp.com/attachments/429775439423209472/748488914138038282/unknown.png)
 
-You will find the vanilla chapter card in the graphics dump (check the [Useful Links](Useful-links) page), in `Graphics/Atlases/Gui/areaselect`.
+You will find the vanilla chapter card in the graphics dump (check the [Useful Links](Useful-Links) page), in `Graphics/Atlases/Gui/areaselect`.
 
 ## Checkpoint Images
 

@@ -13,16 +13,16 @@ private void Your_OnLoadLevel_Method(Level level, Player.IntroTypes playerIntro,
 ```
 
 # Event Types
-- [Celeste](#Celeste)
-- [Main Menu](#MainMenu)
-- [Level](#Level)
-- [Player](#Player)
-- [Input](#Input)
-- [Journal](#Journal)
-- [Decal](#Decal)
-- [FileSelectSlot](#FileSelectSlot)
-- [EventTrigger](#EventTrigger)
-- [CustomBirdTutorial](#CustomBirdTutorial)
+- [Celeste](#celeste)
+- [Main Menu](#mainmenu)
+- [Level](#level)
+- [Player](#player)
+- [Input](#input)
+- [Journal](#journal)
+- [Decal](#decal)
+- [FileSelectSlot](#fileselectslot)
+- [EventTrigger](#eventtrigger)
+- [CustomBirdTutorial](#custombirdtutorial)
 
 
 # Events
