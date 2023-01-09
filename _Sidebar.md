@@ -19,7 +19,7 @@
 <!--## Explanation-->
 
 ## Reference
-[**Generated Dialog Keys**](Generated-Dialog-Keys)
+[**Generated Dialog Keys**](Generated-Dialog-Keys)  
 [**Reference Code Mod**:link:](https://github.com/EverestAPI/ExampleMod)  
 [**Vanilla Audio IDs**](Audio-ID-Dump)  
 [**Character Portraits**](Character-Dialogues)  

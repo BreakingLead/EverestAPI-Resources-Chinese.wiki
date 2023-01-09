@@ -120,6 +120,8 @@ Since you already have the `everest.yaml` set up for your mod, all that is neede
 :warning: Make sure to zip the *contents* of your mod folder, not the folder itself
 ![Archive the mod folder](https://media.discordapp.net/attachments/482966716352299040/1011002493607608340/zip.png)
 
+:warning: Don't keep a zipped version of your mod alongside the folder version, since it will cause issues with asset conflicts. Only zip your mod to send it to others.
+
 # Tips and tricks
 ## Ending the level
 A level can be ended using a `Complete Area` trigger, or with a `Crystal Heart` when `End Level on Heart` is enabled in the map metadata.
