@@ -3,6 +3,9 @@
 [**FAQ**](FAQ)  
 [**Useful Links**](Useful-Links)  
 
+## Tutorials
+[**Your First Custom Map**](First-Custom-Map)
+
 ## Guides
 [**Mod Setup**](Mod-Setup)  
 [**Custom Maps**](Custom-Maps)  
