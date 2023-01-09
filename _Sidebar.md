@@ -3,7 +3,7 @@
 [**FAQ**](FAQ)  
 [**Useful Links**](Useful-Links)  
 
-## Tutorials
+## Guides
 [**Mod Setup**](Mod-Setup)  
 [**Custom Maps**](Custom-Maps)  
 [**Texture Packs**](Texture-Packs)  
@@ -16,6 +16,9 @@
 <!--## Explanation-->
 
 ## Reference
+[**Reference Code Mod**:link:](https://github.com/EverestAPI/ExampleMod)  
+[**Vanilla Audio IDs**](Audio-ID-Dump)  
+[**Character Portraits**](Character-Dialogues)  
 
 ## General
 [**Mod Structure**](Mod-Structure)  
