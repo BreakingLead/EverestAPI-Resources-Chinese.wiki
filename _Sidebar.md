@@ -4,9 +4,10 @@
 [**Useful Links**](Useful-Links)  
 
 ## Tutorials
+[**Mod Setup**](Mod-Setup)  
 [**Custom Maps**](Custom-Maps)  
+[**Texture Packs**](Texture-Packs)  
 <!--[**Cutscenes**]()  
-[**Texture Packs**]()  
 [**Code Mods**]()  
 [**Publishing Mods**]()  
 
