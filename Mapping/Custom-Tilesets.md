@@ -44,8 +44,8 @@ Celeste stores information about each tileset in an xml file, which can be opene
 
 If you are using [0x0ade's template](#Using-the-improved-template-by-0x0ade) you will need to add some lines to your xml. If you are using the vanilla template, skip this step.
 
-Open the `ForegroundTiles.xml` file you just downloaded. Just below `<Data>` at the beginning of the file, copy-paste the entirety of [this text](https://gist.github.com/0x0ade/3beb5eb3008f3f25be0b3204d1ee585a). Then edit the path to be correct for your mod `yournickname/campaignname/tilesetname`.
-Note that you can define the first tileset you add with this, rather than defining the template separately to save space. 
+Open the `ForegroundTiles.xml` file you just downloaded. Just below `<Data>` at the beginning of the file, copy-paste the entirety of [this text](https://gist.github.com/0x0ade/3beb5eb3008f3f25be0b3204d1ee585a). 
+If you wish you can edit the path to be for the first tileset in your mod `yournickname/campaignname/tilesetname`. 
 
 ### Step 3 - Adding a tileset to the xml
 
