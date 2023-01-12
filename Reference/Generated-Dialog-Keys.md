@@ -1,5 +1,5 @@
 Setting values for generated dialog keys requires having a Dialog File in your mod.
-Setup instructions can be found on the [Mod Structure page](mod-structure#dialog-file).
+Setup instructions can be found on the [Mod Structure page](mod-structure#adding-dialogue).
 
 ## Table of Contents:
 

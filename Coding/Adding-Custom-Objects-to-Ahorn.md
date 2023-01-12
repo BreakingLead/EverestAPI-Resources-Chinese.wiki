@@ -37,7 +37,7 @@ or
 @mapdef Trigger "YourMod/YourTrigger" YourTrigger(x::Integer, y::Integer, 
    width::Integer=Maple.defaultTriggerWidth, height::Integer=Maple.defaultTriggerHeight)
 ```
-The string (in quotes) should be the name of your [Custom Entity](Your-First-Code-Mod#creating-custom-entities-and-triggers).
+The string (in quotes) should be the name of your [Custom Entity](Custom-Entities-and-Triggers#customentity).
 
 The Entity/Trigger constructor can take any number of arguments, which are then accessible from the EntityData object that is passed to your C# object's constructor.
 Depending on the Type of the argument, it will automatically be displayed in the configuration panel for your entity/trigger within Ahorn.
@@ -145,7 +145,7 @@ function Ahorn.render(ctx::Ahorn.Cairo.CairoContext, entity::YourEntity, room::M
 end
 ```
 
-A .zip file containing all graphics currently in the base game can be found [here](Useful-Links#Dumped-graphics).
+A .zip file containing all graphics currently in the base game can be found [here](Useful-Links#Graphics).
 
 
 ## Examples

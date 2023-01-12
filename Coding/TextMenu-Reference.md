@@ -13,7 +13,7 @@ Examples in Celeste can be found on the Options screen, Pause screen, and more.
 - [**TextMenuExt (Everest)**](#textmenuext)
    - [**ButtonExt**](#buttonext)
    - [**SubHeaderExt**](#subheaderext)
-   - [**EaseSubHeaderExt**](#easesubheaderext)
+   - [**EaseSubHeaderExt**](#easeinsubheaderext)
    - [**HeaderImage**](#headerimage)
    - [**IntSlider**](#intslider)
    - [**SubMenu**](#submenu)

@@ -141,7 +141,7 @@ Celeste
         - Gui
 ```
 
-A full reference for the UI elements that can be customized is available in the [UI Customization Guide](Customizing-the-UI).
+A full reference for the UI elements that can be customized is available in the [UI Customization Guide](Overworld-Customisation).
 
 
 ### Endscreens

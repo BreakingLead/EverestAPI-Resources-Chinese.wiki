@@ -121,7 +121,7 @@ Mountain:
 ```
 Note that both are optional: if you want custom music but the default ambience, you can omit `BackgroundAmbience`.
 
-Check the [custom audio tutorial](Audio:-How-Tos) to make the game load your custom music.
+Check the [custom audio tutorial](Adding-Custom-Audio) to make the game load your custom music.
 
 You can also set _music params_ through metadata, following the following format:
 ```yaml

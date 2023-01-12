@@ -160,7 +160,7 @@ If you want a custom event to play, [import your music in FMOD](Adding-Custom-Au
 ## Using Vanilla Endscreens
 
 1. If you want to use the same endscreen as a vanilla chapter, you can just copy the `CompleteScreen` section from the corresponding chapter in the [**Vanilla Metadata**](Vanilla-Metadata). No need to make a new atlas folder or copy the images.
-2. If you want to use the vanilla endscreen images to create a new endscreen, you can get the layers from the [Graphics Dump](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet) and then follow the [normal steps](#Graphics) for making a custom endscreen.
+2. If you want to use the vanilla endscreen images to create a new endscreen, you can get the layers from the [Graphics Dump](https://drive.google.com/open?id=1ITwCI2uJ7YflAG0OwBR4uOUEJBjwTCet) and then follow the normal steps for making a custom endscreen.
 3. If you want to globally replace vanilla endscreens from your mod, you won't be able to use `meta.yaml` files. Make a copy of `Content/Graphics/CompleteScreens.xml` and adjust the settings based on your edited images. It has some differences in syntax, but the fields and their usage are the same. Follow the instructions on the [texture pack](Texture-Packs) page to make sure the files are overridden correctly.
 
 Note that the endscreen images in the Graphics Dump have padding added to them, so if you want to use them with the vanilla metadata settings you may have to manually adjust offsets and positions.

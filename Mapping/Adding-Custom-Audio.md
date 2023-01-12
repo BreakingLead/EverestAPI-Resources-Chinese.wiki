@@ -1,7 +1,7 @@
 # Adding Custom Audio
 
 *   [Setting Yourself Up](#setting-yourself-up)
-*   [Audio Compression](#audio-compression)
+*   [Audio Compression](#audio-compression-options)
 *   [Creating Banks](#creating-banks)
 *   [Custom Sounds](#custom-sounds)
 *   [Overwriting Vanilla Events](#overwriting-vanilla-events)

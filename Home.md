@@ -16,7 +16,7 @@ If you're having trouble *installing* Everest, check the [Install Issues](Everes
 ## The Essentials:
 - [Frequently Asked Questions](FAQ).
 - [How to use mods on PC:link:](https://everestapi.github.io/#installing-everest).
-- [How to make a map](FAQ#making-maps) ([additional guide](Mapping-on-PC)).
+- [How to make a map](First-Custom-Map) ([general guide](Custom-Maps)).
 - [How to make a texture pack/skin mod](Texture-Packs).
 - [How to modify the game's code](Making-Code-Mods).
 - [How to package your mod for release](Mod-Structure).

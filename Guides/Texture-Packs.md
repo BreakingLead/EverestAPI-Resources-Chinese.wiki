@@ -50,7 +50,7 @@ _(By the way, if you want to replace Madeline with some other character, you wil
 
 ## Modifying Animation Data
 Configuration for dirrent textures are stored in the `.xml` files that are located in the *game's* `Content/Graphics/` folder (not the graphics dump):
-- `ForegroundTiles.xml`, `BackgroundTiles.xml` and `AnimatedTiles.xml` [define how tilesets are drawn](Tileset-Format-Reference.md).
+- `ForegroundTiles.xml`, `BackgroundTiles.xml` and `AnimatedTiles.xml` [define how tilesets are drawn](Tileset-Format-Reference).
 - `CompleteScreens.xml` defines how chapter complete screen components are arranged.
 - `Sprites.xml`, `SpritesGui.xml`, and `Portraits.xml` define animation data for some animated sprites (others are defined in code).
 

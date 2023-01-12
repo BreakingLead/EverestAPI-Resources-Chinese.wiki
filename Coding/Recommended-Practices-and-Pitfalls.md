@@ -17,12 +17,12 @@ The recommended practice is to make use of the `MonoModLinkTo` attribute as show
 The `dynamic` type can be used to bypass static type checking, which is useful for accessing private types and members.  
 **This crashes on unix because it is not supported by [mono](https://www.mono-project.com/)**
 
-Use [`DynamicData`](../Making-Code-Mods#accessing-private-fieldspropertiesmethods) or [Reflection](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/reflection) instead.
+Use [`DynamicData`](Making-Code-Mods#accessing-private-fieldspropertiesmethods) or [Reflection](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/reflection) instead.
 
 ## [`DynamicData`](https://github.com/MonoMod/MonoMod/blob/master/MonoMod.Utils/DynamicData.cs) on [`struct`](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/struct) with getters
 Creating a `DynamicData` instance with a struct containing getters/properties will throw a `System.InvalidProgramException` on mono, this might be a [MonoMod bug](https://github.com/MonoMod/MonoMod/issues/84).
 
-Before it gets fixed, you need to use [reflections](#private-methods) to access the members.
+Until it gets fixed, you need to use [reflection](https://learn.microsoft.com/en-us/dotnet/api/system.reflection) to access the members.
 
 Just Don't Use Them™
 

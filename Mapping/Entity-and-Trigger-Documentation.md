@@ -69,7 +69,7 @@
     *   [Fire Barriers](#fire-barriers)
     *   [Ice Blocks](#ice-blocks)
     *   [Rising Lava/Ice](#rising-lavaice)
-    *   [Sandwich Lava/Ice](#sandwich-lava-ice)
+    *   [Sandwich Lava/Ice](#sandwich-lavaice)
     *   [Floaty Space Blocks](#floaty-space-blocks)
     *   [Refills (Two Dashes)](#refills-two-dashes)
     *   [Lightning](#lightning)

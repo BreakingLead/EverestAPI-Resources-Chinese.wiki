@@ -1,3 +1,4 @@
+<!--TESTSKIP-->
 Celeste uses the [Monocle Engine](https://bitbucket.org/MattThorson/monocle-engine/src/default/), 
 an open-source game engine developed by Matt Thorson. For information on how the engine works, especially in
 relation to Celeste, see the [Monocle Reference](https://github.com/EverestAPI/Resources/wiki/Monocle-Reference).

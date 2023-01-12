@@ -13,7 +13,10 @@ For questions or feedback, contact @coloursofnoise on the Celeste [Discord](http
 - [**Badeline**](#badeline)  
 - [**Granny**](#granny)  
 - [**Oshiro**](#oshiro)  
-- [**Others**](#others)
+- [**Others**](#others)  
+  - [**Mom**](#mom)  
+  - [**Ex**](#ex)  
+  - [**???**](#secret-character)
 
 
 ## Madeline
@@ -59,7 +62,7 @@ actual range: 1-11
 10. concerned
 11. angryAlt
 
-## Granny 1-3
+## Granny
 path: `granny`  
 actual range: 1-3
 1. normal
@@ -80,7 +83,7 @@ actual range: 1-9
 9. worried
 
 ## Others
-### Mom 1-2
+### Mom
 path: `mom`  
 actual range: 1-2
 1. normal

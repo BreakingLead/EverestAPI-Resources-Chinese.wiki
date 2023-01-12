@@ -2,7 +2,7 @@ This is a guide on how to define a custom Entity or Trigger in a code mod. This 
  in Visual Studio, and then compiled into a .dll file. For information on integrating a _pre-existing_ Entity or Trigger with Ahorn for use in maps, please see [here](Adding-Custom-Objects-to-Ahorn).
 
 ## Contents
-* [Attributes](#creating-custom-entities-and-triggers)
+* Attributes
   * [[CustomEntity]](#customentity)
   * [[Tracked]](#tracked)
   * [[TrackedAs]](#trackedas)
