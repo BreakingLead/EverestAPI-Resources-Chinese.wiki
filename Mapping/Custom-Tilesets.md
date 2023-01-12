@@ -46,7 +46,7 @@ If you are using [0x0ade's template](#Using-the-improved-template-by-0x0ade) you
 
 Open the `ForegroundTiles.xml` file you just downloaded. Just below `<Data>` at the beginning of the file, copy-paste the entirety of [this text](https://gist.github.com/0x0ade/3beb5eb3008f3f25be0b3204d1ee585a).
 
-
+If you want you can edit the path to be for the first tileset in your mod `yournickname/campaignname/tilesetname`. 
 
 ### Step 3 - Adding a tileset to the xml
 
