@@ -67,11 +67,19 @@ check_local_links() {
 		fi
 
 		if [ "$anchor" ]; then
-			awk --assign ANCHOR="$anchor" '/^#+\s*.+/ {
+			awk --assign ANCHOR="$anchor" '
+			match($0, /\<a .*id="([^"]+)".*\>/, m) {
+				# special case for <a id="..."/> anchors
+				if (tolower(m[1]) == tolower(ANCHOR)) {
+					SUCCESS=1
+					exit
+				}
+			}
+			/^#+\s*.+/ {
 				# Remove links (`[^]` used instead of `.` for non-greedy matching)
 				$0 = gensub(/\[([^)]+)]\(([^)]*))/, "\\1", "g")
 				# Remove special characters
-				gsub(/[,.'\''`:"#&?![\]{}()<>]/, "")
+				gsub(/[\\/,.'\''`:"#&?![\]{}()<>]/, "")
 				# Trim whitespace
 				gsub(/(^\s|\s$)/, "")
 				gsub(/ /, "-")
@@ -79,7 +87,8 @@ check_local_links() {
 					SUCCESS=1
 					exit
 				}
-			} END { if (!SUCCESS) exit 1}' "$current_file" \
+			} 
+			END { if (!SUCCESS) exit 1}' "$current_file" \
 				|| { echo "$FILENAME:$ln: [error] anchor not found: $link"; CHECK_SUCCESS=0; }
 		fi
 	done
@@ -87,11 +96,17 @@ check_local_links() {
 
 while read -r file; do
 	FILENAME="${file#./}"
+	[[ "<!--TESTSKIP-->" == "$(head -1 "$file")"* ]] && continue
 
-	# Convert from github markdown to html, then retrieve all links
-	LINKS="$(pandoc --from gfm "$file" --to html | \
-		xmllint --html --xpath "//a[not(contains(@aria-hidden, 'true'))]/@href" - 2>/dev/null | \
-		grep --only-matching --perl-regexp '(?<=href=").+(?=")')"
+	# Convert from github markdown to html, then retrieve all links.
+	# xml prolog is required to get xmllint to output the correct escape characters
+	# for unicode, although it still won't just output the unicode character.
+	# sed turns `&#x__;` into `\u__` which can be unescaped using `echo -e`
+	LINKS="$(echo -e "$( (echo '<?xml version="1.0" encoding="UTF-8"?>'; \
+		pandoc --from gfm "$file" --to html) | \
+		xmllint --html --xpath "//a[not(contains(@aria-hidden, 'true'))]/@href|@id" - 2>/dev/null | \
+		grep --only-matching --perl-regexp '(?<=href=").+(?=")' | \
+		sed 's/&#x\([^;]*\);/\\u\1/')")"
 
 	# We could sort this to re-order line numbers appropriately but eh
 	[[ "$CHECK_ONLY" == "local" ]]    || check_external_links "$file"
