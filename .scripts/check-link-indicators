@@ -1,0 +1,32 @@
+#!/bin/sh
+
+requirements="find grep cut wc pr"
+
+for req in $requirements; do
+	if ! command -v "$req" 1> /dev/null 2>&1; then
+		>&2 echo "Missing required program: $req"
+		MISSING_REQUIREMENT=1
+	fi
+done
+[ -n "$MISSING_REQUIREMENT" ] && exit 2
+
+MISSING="$(
+    find . -type f -name '*.md' -exec \
+        grep \
+            --perl-regexp --only-matching --with-filename --line-number \
+            '(?<!!)\[((?!:link:)[^][])*?\]\(https?://.*?\)'  \
+            {} \;
+)"
+
+if [ -n "$MISSING" ]; then
+    FILES=$(echo "$MISSING" | cut -c3- | cut -d: -f-2)
+    LINKS=$(echo "$MISSING" | cut -d: -f3-)
+
+    # `pr` PAGE_LENGTH defaults to 56
+    len=$(echo "$FILES" | wc -l)
+
+    printf "%s\n" "$FILES" "$LINKS" | \
+        pr -2 -l"$len" -JTS": [warning] external link indicator missing: "
+    exit 1
+fi
+exit 0

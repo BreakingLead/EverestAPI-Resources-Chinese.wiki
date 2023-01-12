@@ -1,0 +1,19 @@
+#!/bin/sh
+
+requirements="find sort uniq"
+
+for req in $requirements; do
+	if ! command -v "$req" 1> /dev/null 2>&1; then
+		>&2 echo "Missing required program: $req"
+		MISSING_REQUIREMENT=1
+	fi
+done
+[ -n "$MISSING_REQUIREMENT" ] && exit 2
+
+git-filter-repo --analyze --force 1>/dev/null
+if [ ! -s .git/filter-repo/analysis/renames.txt ]; then
+    echo "::error ::Renamed files are present in the repo!"
+    cat .git/filter-repo/analysis/renames.txt
+    exit 1
+fi
+exit 0

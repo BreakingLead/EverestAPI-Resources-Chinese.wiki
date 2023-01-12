@@ -1,0 +1,45 @@
+#!/bin/sh
+
+CHECK_SUCCESS=0
+
+# unnecessary QOL, pass `$!` as first arg
+spinner() {
+    job="$1"; shift
+    while kill -0 "$job" 2>/dev/null; do 
+        for s in / - \\ \|; do
+            printf "\r%s %s" "$@" "$s"
+            sleep .1
+        done
+    done
+    RES=Y
+    wait "$job" || { RES=N; CHECK_SUCCESS=1; }
+    printf "\r%s %s\n" "$@" "$RES"
+}
+
+# set -e  # fail fast
+
+logfile=$(mktemp --suffix "-everest_wiki_precommit.log")
+
+./.scripts/check-duplicate-files >"$logfile" &
+spinner $! "Checking for duplicate files"
+cat "$logfile"
+
+./.scripts/check-link-indicators >"$logfile" &
+spinner $! "Checking indicators on external links"
+cat "$logfile"
+
+./.scripts/check-markdown-links local >"$logfile" &
+spinner $! "Validating links in markdown"
+cat "$logfile"
+
+./.scripts/lint-code-blocks >"$logfile" &
+spinner $! "Linting markdown code blocks"
+cat "$logfile"
+
+./.scripts/check-renamed-files >"$logfile" &
+spinner $! "Checking for renamed files"
+cat "$logfile"
+
+[ "$CHECK_SUCCESS" = "1" ] && echo "Checks failed!"
+
+exit "$CHECK_SUCCESS"

@@ -1,0 +1,17 @@
+#!/bin/sh
+
+requirements="find sort uniq"
+
+for req in $requirements; do
+	if ! command -v "$req" 1> /dev/null 2>&1; then
+		>&2 echo "Missing required program: $req"
+		MISSING_REQUIREMENT=1
+	fi
+done
+[ -n "$MISSING_REQUIREMENT" ] && exit 2
+
+# use `head` to strip the trailing null byte, supresses shell warning
+DUPS="$(find . -type f -name '*.md' -printf "[error] duplicate file names: %f\0" | \
+	sort -z | uniq -diz --skip-fields=4 | head --bytes -1)"
+[ -n "$DUPS" ] && { echo "$DUPS"; exit 1; }
+exit 0

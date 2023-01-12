@@ -1,0 +1,102 @@
+#!/usr/bin/env bash
+
+requirements="find pandoc xmllint grep parallel curl gawk"
+
+# Properly interrupt `parallel` processes
+trap "kill 0" SIGINT
+
+for req in $requirements; do
+	if ! command -v "$req" &> /dev/null; then
+		>&2 echo "Missing required program: $req"
+		MISSING_REQUIREMENT=1
+	fi
+done
+[[ -n "$MISSING_REQUIREMENT" ]] && exit 2
+
+# Can be set to "external" or "local".
+# Any other value will check all links.
+CHECK_ONLY="$1"
+
+# Set to 1 if any check fails
+CHECK_SUCCESS=0
+
+FILENAME=
+
+check_external_links() {
+	local external_links
+	mapfile -t external_links < <(echo "${LINKS[@]}" | \
+		grep --line-number --extended-regexp '^https?://.+')
+	
+	if [[ -v external_links[@] ]]; then
+		#shellcheck disable=2016
+		printf "$FILENAME:%s\n" "${external_links[@]}" | \
+			parallel 'link={}; file=$(echo "$link" | cut -d: -f1,2); link=${link#"$file":}
+				curl --head --fail --silent --connect-timeout 3 --output /dev/null $link || \
+				curl --fail --silent --connect-timeout 3 --range 0-0 --output /dev/null $link || \
+				{ echo $file: [error] link not found: $link; exit 1; }' \
+			|| CHECK_SUCCESS=1
+	fi
+}
+
+# args: "current file"
+check_local_links() {
+	local local_links
+	mapfile -t local_links < <(echo "${LINKS[@]}" | \
+		grep --line-number --extended-regexp --invert-match '^https?://')
+
+	local file
+	local anchor
+	local ln
+	for link in "${local_links[@]}"; do
+		file=
+		anchor=
+		ln=$(echo "$link" | cut -d: -f1)
+		link=${link#"$ln":}
+
+		file="${link%%\#*}"
+		[ "$file" != "$link" ] && anchor="${link#*\#}"
+
+		current_file="$1"
+		if [ "$file" ]; then
+			current_file="$(find . -type f -iname "$file".md)"
+			if [ -z "$current_file" ]; then
+				echo "$FILENAME:$ln: [error] file not found: $file"
+				CHECK_SUCCESS=1
+				continue
+			fi
+		fi
+
+		if [ "$anchor" ]; then
+			awk --assign ANCHOR="$anchor" '/^#+\s*.+/ {
+				# Remove links (`[^]` used instead of `.` for non-greedy matching)
+				$0 = gensub(/\[([^)]+)]\(([^)]*))/, "\\1", "g")
+				# Remove special characters
+				gsub(/[,.'\''`:"#&?![\]{}()<>]/, "")
+				# Trim whitespace
+				gsub(/(^\s|\s$)/, "")
+				gsub(/ /, "-")
+				if (tolower($0) == tolower(ANCHOR)) {
+					SUCCESS=1
+					exit
+				}
+			} END { if (!SUCCESS) exit 1}' "$current_file" \
+				|| { echo "$FILENAME:$ln: [error] anchor not found: $link"; CHECK_SUCCESS=0; }
+		fi
+	done
+}
+
+while read -r file; do
+	FILENAME="${file#./}"
+
+	# Convert from github markdown to html, then retrieve all links
+	LINKS="$(pandoc --from gfm "$file" --to html | \
+		xmllint --html --xpath "//a[not(contains(@aria-hidden, 'true'))]/@href" - 2>/dev/null | \
+		grep --only-matching --perl-regexp '(?<=href=").+(?=")')"
+
+	# We could sort this to re-order line numbers appropriately but eh
+	[[ "$CHECK_ONLY" == "local" ]]    || check_external_links "$file"
+	[[ "$CHECK_ONLY" == "external" ]] || check_local_links "$file"
+
+done < <(find . -type f -name '*.md')
+
+exit $CHECK_SUCCESS

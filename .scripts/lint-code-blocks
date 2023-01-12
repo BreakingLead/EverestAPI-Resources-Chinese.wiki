@@ -1,0 +1,47 @@
+#!/usr/bin/env bash
+
+requirements="find grep cut sed yamllint"
+
+for req in $requirements; do
+	if ! command -v "$req" 1> /dev/null 2>&1; then
+		>&2 echo "Missing required program: $req"
+		MISSING_REQUIREMENT=1
+	fi
+done
+[ -n "$MISSING_REQUIREMENT" ] && exit 2
+
+CHECK_SUCCESS=0
+
+while read -r file; do
+	# preliminary scan for line numbers, grep is also much faster than sed here
+	LNS=$(grep -nF '```yaml' "$file") || continue
+	mapfile -t LNS < <(echo "$LNS" | cut -f1 -d:)
+
+	# iterator
+	declare -i i=0
+
+	# extract code blocks
+	# remove ```yaml lines
+	# reduce ``` separator to single `
+	# shellcheck disable=SC2016
+	CODE=$(sed -sn '/```yaml/,/```/ p' "$file" | \
+		sed '/```yaml/ d' | \
+		sed 's/```/`/')
+
+	while read -rd '`' block; do
+		ERR=$(echo "$block" | \
+			yamllint --no-warnings --format parsable --config-data relaxed -)
+		
+		if [ -n "$ERR" ]; then
+			declare -i ln
+			ln=$(echo "$ERR" | cut -f2 -d:)
+			ln=$((ln + ${LNS[$i]} - 1))
+			shopt -s extglob
+			echo "$file:$ln:${ERR#stdin:+(?):}"
+			CHECK_SUCCESS=1
+		fi
+		i+=1
+	done < <(echo "$CODE")
+done < <(find . -type f -name '*.md')
+
+exit $CHECK_SUCCESS
