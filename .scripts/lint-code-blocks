@@ -31,13 +31,15 @@ while read -r file; do
 	while read -rd '`' block; do
 		ERR=$(echo "$block" | \
 			yamllint --no-warnings --format parsable --config-data relaxed -)
-		
+
 		if [ -n "$ERR" ]; then
-			declare -i ln
-			ln=$(echo "$ERR" | cut -f2 -d:)
-			ln=$((ln + ${LNS[$i]} - 1))
-			shopt -s extglob
-			echo "$file:$ln:${ERR#stdin:+(?):}"
+			while read -r line; do
+				declare -i ln
+				ln=$(echo "$line" | cut -f2 -d:)
+				ln=$((ln + ${LNS[$i]} - 1))
+				shopt -s extglob
+				echo "$file:$ln:${line#stdin:+(?):}"
+			done <<< "$ERR"
 			CHECK_SUCCESS=1
 		fi
 		i+=1
