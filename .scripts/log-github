@@ -1,0 +1,84 @@
+#!/bin/sh
+
+helptext() { printf "%s" "\
+Accepts a file with lines formatted as below and outputs in the
+format understood by github actions.
+
+Options:
+  --level   LOGLEVEL        Set the log level (debug, notice, warning, error)
+  --group                   Group lines from the same file (must be sorted)
+
+
+FILENAME:LN:COL: [error] ...
+::error file=FILENAME,line=LN,col=COL::...
+
+FILENAME:LN: [error] ...
+::error file=FILENAME,line=LN::...
+
+FILENAME: [error] ...
+::error file=FILENAME::...
+
+[error] ...
+::error::...
+
+
+"
+}
+
+while [ $# -gt 0 ]; do
+    case $1 in
+        --help)
+            helptext
+            exit 1
+            ;;
+        --level)
+            LEVEL="$2"
+            shift; shift
+            ;;
+        --group)
+            GROUP=1
+            shift
+            ;;
+        *)
+            INFILE="$1"
+            shift
+            ;;
+    esac
+done
+
+CURRENT_GROUP=
+
+format_line() {
+    ERR="$*"
+    TYPE="$(echo "$ERR" | grep -oP "\[.+?\]" | head -1 | tr -d "[]")"
+    [ -z "$TYPE" ] && { echo "$ERR"; exit; }
+
+    MSG="$(echo "$ERR" | cut -d] -f2-)"
+
+    PRELUDE="$(echo "$ERR" | grep -oP "^.*?(?=\[$TYPE\])")"
+    if [ -n "$PRELUDE" ]; then
+        FILENAME="$(echo "$PRELUDE" | cut -d: -f1)"
+        LN="$(echo "$PRELUDE" | cut -d: -f2)"
+        COL="$(echo "$PRELUDE" | cut -d: -f3)"
+    fi
+
+    if [ -n "$GROUP" ] && [ "$CURRENT_GROUP" != "$FILENAME" ]; then
+        [ -n "$CURRENT_GROUP" ] && echo "::endgroup::"
+        CURRENT_GROUP="$FILENAME"
+        echo "::group::$FILENAME"
+    fi
+
+    OUTPUT="::${LEVEL:-$TYPE}"
+    [ -n "$FILENAME" ] && OUTPUT="$OUTPUT file=$FILENAME"
+    [ -n "$LN" ] && OUTPUT="$OUTPUT,line=$LN"
+    [ -n "$COL" ] && OUTPUT="$OUTPUT,col=$COL"
+    echo "$OUTPUT::$MSG"
+}
+
+INFILE=${INFILE:-/dev/stdin}
+
+while read -r line; do
+    format_line "$line"
+done < "$INFILE"
+
+[ -n "$CURRENT_GROUP" ] && echo "::endgroup::"
