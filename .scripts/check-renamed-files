@@ -1,6 +1,6 @@
 #!/bin/sh
 
-requirements="find sort uniq"
+requirements="git-filter-repo paste nl cut sed column"
 
 for req in $requirements; do
 	if ! command -v "$req" 1> /dev/null 2>&1; then
@@ -10,10 +10,15 @@ for req in $requirements; do
 done
 [ -n "$MISSING_REQUIREMENT" ] && exit 2
 
+# --force flag is to override any existing analysis
 git-filter-repo --analyze --force 1>/dev/null
-if [ ! -s .git/filter-repo/analysis/renames.txt ]; then
-    echo "::error ::Renamed files are present in the repo!"
-    cat .git/filter-repo/analysis/renames.txt
-    exit 1
+if [ -s .git/filter-repo/analysis/renames.txt ]; then
+	# print every two lines together, compress whitespace around `->`,
+	# columnate, then add prefix.
+	paste -d " " - - < .git/filter-repo/analysis/renames.txt | \
+		sed 's/[[:space:]]*->[[:space:]]*/\t->\t/g' | column -td -s"	" | \
+		nl -s "[warning] Renamed file: " | cut -c7-
+
+	exit 1
 fi
 exit 0
