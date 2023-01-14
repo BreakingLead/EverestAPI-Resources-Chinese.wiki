@@ -82,3 +82,4 @@ while read -r line; do
 done < "$INFILE"
 
 [ -n "$CURRENT_GROUP" ] && echo "::endgroup::"
+exit 0
