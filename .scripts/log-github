@@ -51,27 +51,27 @@ CURRENT_GROUP=
 format_line() {
     ERR="$*"
     TYPE="$(echo "$ERR" | grep -oP "\[.+?\]" | head -1 | tr -d "[]")"
-    [ -z "$TYPE" ] && { echo "$ERR"; exit; }
+    [ -z "$TYPE" ] && { echo "$ERR"; return; }
 
     MSG="$(echo "$ERR" | cut -d] -f2-)"
 
-    PRELUDE="$(echo "$ERR" | grep -oP "^.*?(?=\[$TYPE\])")"
-    if [ -n "$PRELUDE" ]; then
+    PRELUDE="$(echo "$ERR" | grep -oP "^.*?(?=\s*\[$TYPE\])")"
+    if [ "$PRELUDE" ]; then
         FILENAME="$(echo "$PRELUDE" | cut -d: -f1)"
         LN="$(echo "$PRELUDE" | cut -d: -f2)"
         COL="$(echo "$PRELUDE" | cut -d: -f3)"
     fi
 
-    if [ -n "$GROUP" ] && [ "$CURRENT_GROUP" != "$FILENAME" ]; then
-        [ -n "$CURRENT_GROUP" ] && echo "::endgroup::"
+    if [ "$GROUP" ] && [ "$FILENAME" ] && [ "$CURRENT_GROUP" != "$FILENAME" ]; then
+        [ "$CURRENT_GROUP" ] && echo "::endgroup::"
         CURRENT_GROUP="$FILENAME"
-        echo "::group::$FILENAME"
+        echo "::group::$CURRENT_GROUP"
     fi
 
     OUTPUT="::${LEVEL:-$TYPE}"
-    [ -n "$FILENAME" ] && OUTPUT="$OUTPUT file=$FILENAME"
-    [ -n "$LN" ] && OUTPUT="$OUTPUT,line=$LN"
-    [ -n "$COL" ] && OUTPUT="$OUTPUT,col=$COL"
+    [ "$FILENAME" ] && OUTPUT="$OUTPUT file=$FILENAME"
+    [ "$LN" ] && OUTPUT="$OUTPUT,line=$LN"
+    [ "$COL" ] && OUTPUT="$OUTPUT,col=$COL"
     echo "$OUTPUT::$MSG"
 }
 
