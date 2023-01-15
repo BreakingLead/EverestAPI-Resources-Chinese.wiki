@@ -179,7 +179,7 @@ Alters how dark the map is, and ranges from 0.0 to 1.0, with 1.0 being the darke
 
 ## Colourgrades
 
-To create a colourgrade for yourself, you'll want to open up `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in yourmodname/Graphics/ColorGrading. It should now appear as an option in the Colour Grade dropdown.
+To create a colourgrade for yourself, you'll want to open up `none.png` colourgrade from your Celeste installation, and either edit it manually or apply a colour filter to shift colours to appear closer to the colour of your filter (for example, if you wanted a colourgrade for an ice map, you might apply a blue filter). You should then export the image, give it an appropriate name (for our blue example, it might be `yournicknameblue`), and then place the exported image in `yourmodname/Graphics/ColorGrading/yournname/campaignname`. It should now appear as an option in the Colour Grade dropdown.
 
 ### How Colourgrades work
 
