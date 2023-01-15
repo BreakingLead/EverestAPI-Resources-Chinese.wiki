@@ -271,7 +271,7 @@ A surface covered with trigger spikes will become deadly after the player has to
 
 There are 3 types of clutter blocks, each one with its Clutter Switch. Clutter Blocks on their own serve to block off paths or form platforms.
 
-Once a Clutter Switch is activated, all the clutter blocks tied to it will collect, clearing anything it was blocking. Clutter Switch presses remain until the chapter ends or is reset.
+Once a Clutter Switch is activated, all the clutter blocks tied to it will collect, clearing anything it was blocking. Clutter Switch presses remain until the chapter ends or is reset. If there isn't a Clutter Cabinet in the room, then activating a Clutter Switch will cause the game to crash.
 
 Clutter Cabinets are where all clutter blocks get sucked into once a Clutter Switch is activated.
 
