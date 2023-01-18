@@ -31,7 +31,7 @@ It may seem obvious, but the easiest, safest way to implement any new feature in
 
 Of course, a mod must first create the API for others to use it. Consider reaching out to a mod creator about adding a ModInterop API if there are fields or methods that you need to access inside of your mod. You can also consider it for your own mod! Just remember, an **API is a contract**. Modders who use your API will expect it to work until at least the next major version of your mod. It's also recommended to document your API, at minimum with the version each method was added.
 
-Here is an example using an excerpt from the [Communal Helper API](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/ModInterop.cs) vs. how we could use it in another mod:
+Here is an example using an excerpt from the [Communal Helper API](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs) vs. how we could use it in another mod:
 ```csharp
 // Communal Helper Interop
 [ModExportName("CommunalHelper.DashStates")]
@@ -56,7 +56,7 @@ Here is a list of public ModInterop APIs (feel free to add or update your own):
 - [Achievement Helper](https://github.com/Brokemia/AchievementHelper/blob/master/AchievementHelperExports.cs)
 - [BGswitch](https://github.com/CommunalHelper/BGswitch#api)
 - [Cavern Helper](https://github.com/CommunalHelper/CavernHelper#api)
-- [Communal Helper](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/ModInterop.cs)
+- [Communal Helper](https://github.com/CommunalHelper/CommunalHelper/blob/dev/src/Exports.cs)
 - [Frost Helper](https://github.com/JaThePlayer/FrostHelper/blob/master/Code/FrostHelper/API/API.cs)
 - [Gravity Helper](https://gist.github.com/swoolcock/c0d2a708a393c2c762ad8abf614a941b)
 - [Head 2 Head](https://github.com/corkr900/Head2Head/wiki/API-Reference)
