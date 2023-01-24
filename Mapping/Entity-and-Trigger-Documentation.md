@@ -554,7 +554,7 @@ Entering this trigger will cause all Crumble Wall on Rumble entities positioned 
 
 ### Detach Followers
 
-This trigger will detach any entities following the player (Strawberries, Golden Strawberries, Keys), and move them to its node position.
+This trigger will detach any entities following the player (Strawberries, Golden Strawberries, Keys), and move them to its node position. Evidence suggests that carrying a jellyfish into a detach followers trigger will crash the game.
 
 ## Other Triggers:
 
