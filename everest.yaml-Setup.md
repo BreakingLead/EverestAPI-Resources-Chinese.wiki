@@ -12,7 +12,7 @@ The version number of your mod - this should usually start out at 1.0.0 and be i
 
 ## DLL
 
-This field tells Everest where your DLL file is located within your mod structure - it should look like the path from the `Code` folder all the way up to `YourCode.dll`.
+If your mod contains custom code, this field tells Everest where your DLL file is located within your mod structure - it should look like the path from the `Code` folder all the way up to `YourCode.dll`. If you don't have a DLL, omit this field.
 
 ## Dependencies
 
