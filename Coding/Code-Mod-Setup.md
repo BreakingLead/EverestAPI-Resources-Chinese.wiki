@@ -2,10 +2,10 @@
 
 * [项目设置](#项目设置)
   * [前置要求](#前置要求)
-  * [Templates](#templates)
-  * [Manual Setup](#manual-setup)
-* [Module class](#module-class)
-* [Mod settings, session and save data](#mod-settings-session-and-save-data)
+  * [模板](#模板)
+  * [手动安装](#手动安装)
+* [模组类](#模组类)
+* [设置,session和存档数据](#设置-session和存档数据)
 
 
 
@@ -120,11 +120,11 @@ For an up-to-date list, check the [list of precompiled MonoKickstart libraries:l
 
 ----
 
-## Module class
+## 模组类
 
-For your mod to load, you **have** to create a class extending `EverestModule` in your project. (You can leave `Load()` and `Unload()` methods empty if you don't need them though.)
+为了让你的模组运行, 你**必须**在你的工程中创建一个继承`EverestModule`类的类. (如果你不需要, 可以留着 `Load()` and `Unload()` 方法不实现.)
 
-Your module class should look similar to the example.
+你的模组类应该与示例中的相似.
 
 ----
 
@@ -200,17 +200,16 @@ namespace Celeste.Mod.Example {
 }
 ```
 
-## Mod settings, session and save data
+## 设置,session和存档数据
 
-Mods can define several classes to save extra data:
-* **Mod settings** (`EverestModuleSettings`): for _global_ data (for example settings). Those can appear in Mod Options, and are saved in `Saves/modsettings-[modname].celeste`.
-* **Mod save data** (`EverestModuleSaveData`): for data that is specific to a save file (if the player loads another save, other save data will be used). Can be useful to save stats or the player's progress for example. Saved in `Saves/[savenumber]-modsave-[modname].celeste`.
-* **Mod session** (`EverestModuleSession`): for data that is specific to a play session. This is reset each time the player starts a level, so this is reset if the player restarts the chapter, but is saved if they choose to save & quit. Can be useful to save the state of an entity for example. Saved in `Saves/[savenumber]-modsession-[modname].celeste`.
+模组可以定义这些类来存储额外数据:
+* **全局设置** (`EverestModuleSettings`): 存储_全局_数据  (例如设置). 其保存在`Saves/modsettings-[modname].celeste`.
+* **存档数据** (`EverestModuleSaveData`): 存储一个存档中的数据. 可以用于保存玩家的成就进度等. 其保存在 `Saves/[savenumber]-modsave-[modname].celeste`.
+* **模组 session** (`EverestModuleSession`): 存储一个 session 中的数据. 每次玩家开始关卡时都会重置，所以如果玩家重新开始这一章，这个就会被重置，但如果他们选择保存并退出，就会被保存。例如，在保存一个实体的状态时可能很有用. 存储在 `Saves/[savenumber]-modsession-[modname].celeste`.
 
-Your settings class should look similar to the example.
+你的设置类应该与该例子类似。
 
-Save data and session classes are very similar, but inherit from `EverestModuleSaveData` / `EverestModuleSession` and the `Setting*` attributes are ignored.
-
+保存数据和会话类非常相似，但继承自 `EverestModuleSaveData`/`EverestModuleSession`, 但`Setting*`属性是没有的.
 ----
 
 <div>
