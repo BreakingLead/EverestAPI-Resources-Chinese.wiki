@@ -1,7 +1,7 @@
 # Table of Contents
 
-* [Project setup](#project-setup)
-  * [Prerequisites](#prerequisites)
+* [项目设置](#项目设置)
+  * [前置要求](#前置要求)
   * [Templates](#templates)
   * [Manual Setup](#manual-setup)
 * [Module class](#module-class)
@@ -9,28 +9,28 @@
 
 
 
-# Project setup
+# 项目设置
 
-## Prerequisites
+## 前置要求
 
 - Everest: https://everestapi.github.io/
-- Visual Studio 2015 or newer or another IDE with C# language support, or the cross-platform [dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). You need to have the .NET Framework >=4.5.2 targeting pack installed. If you are using Visual Studio 2022 (latest), either install the [.NET Framework 4.5.2 Targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=42637) manually or install the .NET Framework 4.6 targeting pack and make your library target that instead (if you are using a template, this may require manually editing the `TargetFramework` in your .csproj file).
-
-
-----
-
-Every Everest code mod starts out as a C# (.NET Framework) class library targeting the .NET Framework 4.5.2 (same as Celeste itself).
+- Visual Studio 2015 及以上版本或 Jetbrains Rider, 或其他 C# IDE. 你也可以用跨平台的[dotnet cli:link:](https://docs.microsoft.com/en-us/dotnet/core/tools/). 请安装 .NET Framework >=4.5.2 版本, 如果你在用最新的 VS 2022, 也请手动安装[.NET Framework 4.5.2 Targeting Pack](https://www.microsoft.com/en-us/download/details.aspx?id=42637)或安装.NET Framework 4.6目标包，并使你的库以其为目标。（如果你使用的是下文所述的模板，这可能需要手动编辑 .csproj 文件中的`TargetFramework`）。
 
 ----
 
-## Templates
-The simplest way to set up a code mod is using a template.
-Some community created options include:
+每一个Everest 的 Code Mod 开始都是一个 C# 类库，目标是.NET 4.5.2（与Celeste本身相同）.
+
+----
+
+## 模板
+最简单的设置 Code Mod 开发环境的方式是用模板.
+一些社区创建的可选项包括:
 - [CelesteMod.Templates - `swoolcock`:link:](https://github.com/swoolcock/CelesteModTemplate) (for use with the dotnet cli - `dotnet new --install CelesteMod.Templates`)
 - [Everest Code Mod Template - `coloursofnoise`:link:](https://github.com/coloursofnoise/TemplateMod)
 - [aridai's Celeste Code Mod Template - `aridai-shi`:link:](https://github.com/aridai-shi/CelesteCodeModTemplate)
 
-## Manual Setup
+## 手动安装
+略
 
 This setup doesn't require NuGet or git, but if you're a Windows user, you'll need to switch to the OpenGL branch. Linux and macOS users are already using FNA. **Everest will relink your mod from FNA to XNA at runtime.**
 - In Steam, right-click the game in your library, select "Properties" and select the `opengl` "beta".
