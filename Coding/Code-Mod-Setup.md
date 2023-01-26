@@ -32,27 +32,29 @@
 ## 手动安装
 略
 
-This setup doesn't require NuGet or git, but if you're a Windows user, you'll need to switch to the OpenGL branch. Linux and macOS users are already using FNA. **Everest will relink your mod from FNA to XNA at runtime.**
-- In Steam, right-click the game in your library, select "Properties" and select the `opengl` "beta".
-- In itch, simply install the Celeste Windows OpenGL version.
-- Epic Games is already using FNA
 
-Note that it is not necessary to *play* on the OpenGL version to use mods, so a copy of the game files can be used solely for building mods.
 
-After the update has finished, make sure to reinstall Everest.
+这个设置不需要 NuGet 或 git，但如果你是 Windows 用户，你需要切换到 OpenGL 分支。Linux 和 macOS 用户已经在使用 FNA 所以就不用了。**Everest 会在运行时将你的 Mod 从 FNA 重新链接到 XNA 。
+- 在 Steam 版本中，右键点击你库中的游戏，选择 "属性"，并选择`opengl beta`。
+- 在 tch.io 版本中，只需安装 Celeste Windows OpenGL 版本。
+- Epic Games已经在使用 FNA 了.
 
-- Open your C# IDE (f.e. Visual Studio 2015).
-- Create a new project.
-- In the top bar, select `.NET Framework 4.5.2`
-- In the left bar, select `Installed` > `Visual C#`
-- Select the template `Class Library` or `Class Library (.NET Framework)` (**not** `Standard`, `Core`, `Portable`, `Universal Windows`, ...).
-- Create your mod in Celeste/Mods
+注意，不需要在 OpenGL 版本上，就可以使用MOD，所以游戏文件的副本可以完全用于构建MOD。
 
-The dialog should look similar to this:
+更新完成后，请确保重新安装Everest。
+
+- 打开你的C# IDE（例如Visual Studio 2015）
+- 创建一个新项目
+- 在顶栏中，选择".NET框架4.5.2"
+- 在左侧栏中，选择 "已安装">"Visual C#"
+- 选择模板`类库`或`类库（.NET框架）`（**不是**`standard`、`core`、`portable`、`通用Windows`，...）
+- 在Celeste/Mods中创建你的mod
+
+对话框应该与此类似。
 
 ![1-newproj](https://user-images.githubusercontent.com/1200380/55094149-1a7a3f80-50b6-11e9-89bc-939573f4b578.png)
 
-- Create a new `everest.yaml` text file with the following content:
+创建一个新的`everest.yaml`文本文件，内容如下。
 
 ```yaml
 - Name: YourMod
@@ -66,29 +68,29 @@ The dialog should look similar to this:
 ----
 
 <div>
-<h5>NOTE</h5>
+<h5>注意</h5>
 <p>
 
-For more info about the mod structure, the `everest.yaml` format, how to add extra content and on how to zip up your mod, [read the mod structure page](Mod-Structure).
+更多关于MOD结构、`everest.yaml`格式、如何添加额外内容以及如何压缩你的MOD的信息，请阅读[MOD结构页面](Mod-Structure)。
 
 </p>
 </div>
 
 ----
 
-- Right-click your project's "References" and select "Add Reference...", then "Browse..." into your Celeste installation directory and setup your references like on the following screenshot (add the relevant references and remove extra ones that got added automatically):
+右键点击你的项目的 "引用"，选择 "添加引用..."，然后 "浏览... "到你的Celeste安装目录，像下面的截图那样设置你的引用（添加相关的引用并删除自动添加的额外的引用）。
 
 ![2-refs](https://user-images.githubusercontent.com/1200380/55094153-1bab6c80-50b6-11e9-8135-2d484d589ab4.png)
 
-You'll find most of those references as dlls in your Celeste installation directory. "Celeste" is Celeste.exe itself.
+你可以在你的Celeste安装目录中找到大多数这些引用的 dll. "Celeste "就是 Celeste.exe 本身.
 
 ----
 
 <div>
-<h5>IMPORTANT</h5>
+<h5>重要</h5>
 <p>
 
-Make sure to select all those references, right-click > "Properties" and set "Copy Local" to "False", or you will accidentally include copies of those files in your mod!
+确定选中这些引用, 右键 > "Properties" 然后设置 "Copy Local" 成 "False", 不然你会把这些文件的复制给意外包括进来.
 
 </p>
 </div>
@@ -98,10 +100,11 @@ Make sure to select all those references, right-click > "Properties" and set "Co
 ----
 
 <div>
-<h5>IMPORTANT</h5>
+<h5>重要</h5>
 <p>
 
-If you want to maintain cross-platform compatibility, make sure to only use .NET Framework system libraries (dependencies, not namespaces) from this list.
+如果你想保持跨平台的兼容性，确保只使用这个列表中的.NET框架系统库（依赖关系，而不是命名空间）
+
 - System
 - System.Configuration
 - System.Core
@@ -112,8 +115,8 @@ If you want to maintain cross-platform compatibility, make sure to only use .NET
 - System.Xml
 - System.Xml.Linq
 
-This means: Microsoft.CSharp, System.Windows.Anything, System.IO.Compression and other libraries must be removed from your references.  
-For an up-to-date list, check the [list of precompiled MonoKickstart libraries:link:](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), as Celeste uses them for Linux / macOS.
+这意味着: Microsoft.CSharp, System.Windows.Anything, System.IO.Compression 等库必须从你的引用中移除了.
+请看 [list of precompiled MonoKickstart libraries:link:](https://github.com/flibitijibibo/MonoKickstart/tree/master/precompiled), 蔚蓝用这些库在 Linux / MacOS 上运行.
 
 </p>
 </div>
@@ -129,11 +132,12 @@ For an up-to-date list, check the [list of precompiled MonoKickstart libraries:l
 ----
 
 <div>
-<h5>NOTE</h5>
+<h5>注意</h5>
 <p>
 
-This example only shows a subset of Everest's capabilities.  
-[**See `ExampleMod/ExampleModule` for more of what Everest can do.**:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
+这个例子只显示了Everest的部分能力。 
+
+[**`ExampleMod/ExampleModule` 这个例子里面有更多信息.**:link:](https://github.com/EverestAPI/ExampleMod/blob/master/ExampleModule.cs)
 
 </p>
 </div>
