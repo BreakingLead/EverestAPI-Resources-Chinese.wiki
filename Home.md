@@ -16,13 +16,13 @@
 
 
 ## 问题速查:
-- [常见问题](FAQ).
-- [如何玩 mod:link:](https://everestapi.github.io/#installing-everest).
-- [如何作图](First-Custom-Map) ([指南](Custom-Maps))。
-- [如何制作材质包/皮肤 mod](Texture-Pack)。
-- [如何修改游戏的代码](Making-Code-Mods)。
-- [如何打包你的 mod 以便传图](Mod-Structure)。
-- [如何添加自定义音乐音频](Adding-Custom-Audio)。
+- [常见问题](FAQ)
+- [如何玩 mod:link:](https://everestapi.github.io/#installing-everest)
+- [如何作图](First-Custom-Map) ([指南](Custom-Maps))
+- [如何制作材质包/皮肤 mod](Texture-Pack)
+- [如何修改游戏的代码](Making-Code-Mods)
+- [如何打包你的 mod 以便传图](Mod-Structure)
+- [如何添加自定义音乐音频](Adding-Custom-Audio)
 - [Debug 模式是做什么的](Debug-Mode)
 
 ## [其他有用链接](Useful-Links)
