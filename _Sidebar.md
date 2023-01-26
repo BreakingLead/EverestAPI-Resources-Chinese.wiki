@@ -15,7 +15,7 @@
 [**Code mod 制作**]()  
 [**发表 mod**]()  
 
-## How-To Guides（暂缺）
+## 手把手指南（暂缺）
 
 <!--## Explanation-->
 
@@ -53,11 +53,11 @@
 [**自定义章节结束屏幕**](Chapter-Complete-Screen)  
 [**自定义肖像**](Custom-Portraits)  
 
-## Audio
+## 音频
 [**加入自定义音频**](Adding-Custom-Audio)  
 [**自定义音频进阶**](Advanced-Custom-Audio)  
 
-## Code Mods
+## Code Mod 制作
 [**Code Mod 基础设置**](Code-Mod-Setup)  
 [**制作 Code Mod**](Making-Code-Mods)  
 [**模组设置**](Mod-Settings)  
