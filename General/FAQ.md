@@ -1,4 +1,4 @@
-## Sections:
+## 小节目录:
 - [**Playing Mods**](#playing-mods)
 - [**Making Maps**](#making-maps)
 - [**Making Code Mods**](#making-code-mods)
@@ -75,12 +75,12 @@ The easiest to play around with flags is with the Lever and Lamp from the Pandor
 
 ## Making Code Mods
 
-### What are you using to look inside Celeste's code?
-There are many different [decompilers](https://en.wikipedia.org/wiki/Decompiler) that can be used to look at Celeste's code, commonly used are [dnSpy](https://github.com/dnSpyEx/dnSpy) and [ILSpy](https://github.com/icsharpcode/ILSpy).
+### 如何查看蔚蓝源码？
+有很多 [反编译器](https://en.wikipedia.org/wiki/Decompiler)可以用，一般用 [ILSpy](https://github.com/icsharpcode/ILSpy).
 
-### What are you using to modify Celeste's code?
-While dnSpy lets you modify Celeste's code directly, it's not really a feasible way to distribute mods to others.  
-Everest uses [MonoMod](https://github.com/MonoMod/MonoMod), which allows methods to be "hooked", or detoured, at runtime. If you do find something that _must_ be patched by Everest, ask for help in the `#modding_help` channel on the Discord server.
+### 如何更改蔚蓝源码？
+虽然 dnSpy 可以让你直接修改蔚蓝的代码，但它并不是一个真正可行的向他人分发 Mod 的方法。 
+Everest 使用 [MonoMod](https://github.com/MonoMod/MonoMod), 它允许方法在运行时被钩子钩住。如果你确实发现了必须由 Everest 做的东西，请在 Discord 中的`#modding_help`频道中寻求帮助。
 
-### How do I start making code mods?
-[Set up your code mod](Code-Mod-Setup), then try [modifying vanilla code](Making-Code-Mods), making [custom entities](Custom-Entities-and-Triggers), or [writing your own cutscenes](Creating-Custom-Events). This wiki assumes an existing knowledge of the C# programming language. 
+### 如何开始做 Code Mod？
+[设置 Code Mod](Code-Mod-Setup), 然后尝试[改原版游戏的源码](Making-Code-Mods), 制作[自定义 Entity](Custom-Entities-and-Triggers), 或[写一些 cutscene](Creating-Custom-Events). 本维基假定你有 C# 编程语言的基础知识。
